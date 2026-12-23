@@ -1,0 +1,529 @@
+# Retrieval benchmark for encode/httpx.
+#
+# Each question lists the sources that answer it: the qualified name of a symbol,
+# or `path::Heading > Sub-heading` for a documentation section. Several entries
+# mean that any one of them is a correct answer (for example the sync and the
+# async variant of the same method).
+#
+# Categories:
+#   identifier   the query is just a name, as typed into a "go to symbol" box
+#   named        a question that mentions the name it is asking about
+#   concept      a question in plain words, with no identifier from the code
+#   hard         names that are easy to miss: short, similar to others, re-exported,
+#                private, misspelled, or written as separate words
+#   docs         the answer is in the documentation, not in the code
+
+repository = "https://github.com/encode/httpx"
+ref = "0.28.1"
+commit = "26d48e0634e6ee9cdc0533996db289ce4b430177"
+
+# --- identifier -------------------------------------------------------------
+
+[[questions]]
+id = "id-asyncclient"
+category = "identifier"
+question = "AsyncClient"
+expected = ["httpx._client.AsyncClient"]
+
+[[questions]]
+id = "id-digestauth"
+category = "identifier"
+question = "DigestAuth"
+expected = ["httpx._auth.DigestAuth"]
+
+[[questions]]
+id = "id-raise-for-status"
+category = "identifier"
+question = "raise_for_status"
+expected = ["httpx._models.Response.raise_for_status"]
+
+[[questions]]
+id = "id-create-ssl-context"
+category = "identifier"
+question = "create_ssl_context"
+expected = ["httpx._config.create_ssl_context"]
+
+[[questions]]
+id = "id-httptransport-handle-request"
+category = "identifier"
+question = "HTTPTransport.handle_request"
+expected = ["httpx._transports.default.HTTPTransport.handle_request"]
+
+[[questions]]
+id = "id-get-environment-proxies"
+category = "identifier"
+question = "get_environment_proxies"
+expected = ["httpx._utils.get_environment_proxies"]
+
+[[questions]]
+id = "id-queryparams"
+category = "identifier"
+question = "QueryParams"
+expected = ["httpx._urls.QueryParams"]
+
+[[questions]]
+id = "id-linedecoder"
+category = "identifier"
+question = "LineDecoder"
+expected = ["httpx._decoders.LineDecoder"]
+
+[[questions]]
+id = "id-toomanyredirects"
+category = "identifier"
+question = "TooManyRedirects"
+expected = ["httpx._exceptions.TooManyRedirects"]
+
+[[questions]]
+id = "id-multipartstream"
+category = "identifier"
+question = "MultipartStream"
+expected = ["httpx._multipart.MultipartStream"]
+
+[[questions]]
+id = "id-urlparse-qualified"
+category = "identifier"
+question = "httpx._urlparse.urlparse"
+expected = ["httpx._urlparse.urlparse"]
+
+[[questions]]
+id = "id-wsgitransport"
+category = "identifier"
+question = "WSGITransport"
+expected = ["httpx._transports.wsgi.WSGITransport"]
+
+# --- named ------------------------------------------------------------------
+
+[[questions]]
+id = "named-basicauth"
+category = "named"
+question = "Where is the BasicAuth class defined?"
+expected = ["httpx._auth.BasicAuth"]
+
+[[questions]]
+id = "named-encode-request"
+category = "named"
+question = "What does encode_request do?"
+expected = ["httpx._content.encode_request"]
+
+[[questions]]
+id = "named-iter-lines"
+category = "named"
+question = "Show me the implementation of Response.iter_lines"
+expected = ["httpx._models.Response.iter_lines"]
+
+[[questions]]
+id = "named-urlpattern-matches"
+category = "named"
+question = "How does URLPattern decide whether a URL matches?"
+expected = ["httpx._utils.URLPattern.matches", "httpx._utils.URLPattern"]
+
+[[questions]]
+id = "named-default-max-redirects"
+category = "named"
+question = "What is the value of DEFAULT_MAX_REDIRECTS?"
+expected = ["httpx._config.DEFAULT_MAX_REDIRECTS", "httpx._config"]
+
+[[questions]]
+id = "named-map-httpcore-exceptions"
+category = "named"
+question = "What does map_httpcore_exceptions raise?"
+expected = ["httpx._transports.default.map_httpcore_exceptions"]
+
+[[questions]]
+id = "named-timeout-constructor"
+category = "named"
+question = "What arguments does the Timeout constructor accept?"
+expected = ["httpx._config.Timeout.__init__", "httpx._config.Timeout"]
+
+[[questions]]
+id = "named-asgitransport"
+category = "named"
+question = "Where is ASGITransport implemented?"
+expected = [
+    "httpx._transports.asgi.ASGITransport",
+    "httpx._transports.asgi.ASGITransport.handle_async_request",
+]
+
+[[questions]]
+id = "named-normalize-path"
+category = "named"
+question = "What does the normalize_path function do with dot segments?"
+expected = ["httpx._urlparse.normalize_path"]
+
+[[questions]]
+id = "named-extract-cookies"
+category = "named"
+question = "Explain the Cookies.extract_cookies method"
+expected = ["httpx._models.Cookies.extract_cookies"]
+
+# --- concept ----------------------------------------------------------------
+
+[[questions]]
+id = "concept-redirect-limit"
+category = "concept"
+question = "Where does the client give up after following too many redirects?"
+expected = [
+    "httpx._client.Client._send_handling_redirects",
+    "httpx._client.AsyncClient._send_handling_redirects",
+]
+
+[[questions]]
+id = "concept-redirect-method"
+category = "concept"
+question = "How is the HTTP method changed when following a 303 See Other response?"
+expected = ["httpx._client.BaseClient._redirect_method"]
+
+[[questions]]
+id = "concept-redirect-strip-auth"
+category = "concept"
+question = "Which headers are dropped when a redirect points to a different origin?"
+expected = ["httpx._client.BaseClient._redirect_headers"]
+
+[[questions]]
+id = "concept-base-url-merge"
+category = "concept"
+question = "How is a relative request path combined with the base address configured on the client?"
+expected = ["httpx._client.BaseClient._merge_url"]
+
+[[questions]]
+id = "concept-env-proxies"
+category = "concept"
+question = "Where are proxy settings read from environment variables?"
+expected = ["httpx._utils.get_environment_proxies", "httpx._client.BaseClient._get_proxy_map"]
+
+[[questions]]
+id = "concept-digest-hash"
+category = "concept"
+question = "How is the response hash for digest authentication computed?"
+expected = ["httpx._auth.DigestAuth._build_auth_header"]
+
+[[questions]]
+id = "concept-challenge-parsing"
+category = "concept"
+question = "Where is the WWW-Authenticate challenge from the server parsed?"
+expected = ["httpx._auth.DigestAuth._parse_challenge"]
+
+[[questions]]
+id = "concept-basic-credentials"
+category = "concept"
+question = "How are the username and password encoded into the Authorization header for basic authentication?"
+expected = ["httpx._auth.BasicAuth._build_auth_header"]
+
+[[questions]]
+id = "concept-transport-selection"
+category = "concept"
+question = "How does the client pick which transport or proxy handles a given request address?"
+expected = [
+    "httpx._client.Client._transport_for_url",
+    "httpx._client.AsyncClient._transport_for_url",
+]
+
+[[questions]]
+id = "concept-text-encoding"
+category = "concept"
+question = "How is the character set used to decode a response body into text determined?"
+expected = ["httpx._models.Response.encoding", "httpx._models.Response.charset_encoding"]
+
+[[questions]]
+id = "concept-error-status"
+category = "concept"
+question = "What error is raised when a response comes back with a 4xx or 5xx status?"
+expected = ["httpx._models.Response.raise_for_status", "httpx._exceptions.HTTPStatusError"]
+
+[[questions]]
+id = "concept-gzip"
+category = "concept"
+question = "How are gzip compressed response bodies decompressed?"
+expected = ["httpx._decoders.GZipDecoder", "httpx._decoders.GZipDecoder.decode"]
+
+[[questions]]
+id = "concept-multiple-encodings"
+category = "concept"
+question = "What happens when a response was compressed with several encodings one after another?"
+expected = [
+    "httpx._decoders.MultiDecoder",
+    "httpx._decoders.MultiDecoder.decode",
+    "httpx._models.Response._get_content_decoder",
+]
+
+[[questions]]
+id = "concept-line-splitting"
+category = "concept"
+question = "Where is streamed text split into lines when a line break falls between two chunks?"
+expected = ["httpx._decoders.LineDecoder.decode", "httpx._decoders.LineDecoder"]
+
+[[questions]]
+id = "concept-upload-content-type"
+category = "concept"
+question = "How is the content type of an uploaded file guessed from its filename?"
+expected = ["httpx._multipart._guess_content_type", "httpx._multipart.FileField.__init__"]
+
+[[questions]]
+id = "concept-tls-verification"
+category = "concept"
+question = "Where is TLS certificate verification configured for outgoing connections?"
+expected = ["httpx._config.create_ssl_context"]
+
+[[questions]]
+id = "concept-exception-translation"
+category = "concept"
+question = "How are errors from the underlying networking library turned into this library's own exception types?"
+expected = [
+    "httpx._transports.default.map_httpcore_exceptions",
+    "httpx._transports.default._load_httpcore_exceptions",
+]
+
+[[questions]]
+id = "concept-mask-secrets"
+category = "concept"
+question = "Where are credentials hidden when headers are printed or logged?"
+expected = ["httpx._models._obfuscate_sensitive_headers", "httpx._models.Headers.__repr__"]
+
+[[questions]]
+id = "concept-store-cookies"
+category = "concept"
+question = "How do cookies set by a server response end up in the client's cookie jar?"
+expected = ["httpx._models.Cookies.extract_cookies"]
+
+[[questions]]
+id = "concept-idna"
+category = "concept"
+question = "Where are international domain names converted to their ASCII form?"
+expected = ["httpx._urlparse.encode_host"]
+
+[[questions]]
+id = "concept-json-body"
+category = "concept"
+question = "How is a JSON request body serialized and which content type is sent with it?"
+expected = ["httpx._content.encode_json"]
+
+[[questions]]
+id = "concept-callbacks"
+category = "concept"
+question = "Where are the user's registered callbacks run before a request is sent and after a response arrives?"
+expected = [
+    "httpx._client.Client._send_handling_redirects",
+    "httpx._client.AsyncClient._send_handling_redirects",
+]
+
+[[questions]]
+id = "concept-elapsed"
+category = "concept"
+question = "How is the time between sending a request and finishing the response measured?"
+expected = [
+    "httpx._client.BoundSyncStream.close",
+    "httpx._client.BoundAsyncStream.aclose",
+    "httpx._client.BoundSyncStream",
+    "httpx._client.BoundAsyncStream",
+    "httpx._client.Client._send_single_request",
+    "httpx._client.AsyncClient._send_single_request",
+]
+
+[[questions]]
+id = "concept-cli-download"
+category = "concept"
+question = "How does the command line tool save a response body to a file?"
+expected = ["httpx._main.download_response"]
+
+[[questions]]
+id = "concept-in-process-wsgi"
+category = "concept"
+question = "How is a Python web application called directly, without opening a network connection?"
+expected = [
+    "httpx._transports.wsgi.WSGITransport.handle_request",
+    "httpx._transports.wsgi.WSGITransport",
+    "httpx._transports.asgi.ASGITransport.handle_async_request",
+    "httpx._transports.asgi.ASGITransport",
+]
+
+[[questions]]
+id = "concept-cookie-conflict"
+category = "concept"
+question = "What happens when two cookies share a name but belong to different domains?"
+expected = ["httpx._models.Cookies.get", "httpx._exceptions.CookieConflict"]
+
+[[questions]]
+id = "concept-default-port"
+category = "concept"
+question = "Where is the port dropped from an address when it is the standard one for the scheme?"
+expected = ["httpx._urlparse.normalize_port"]
+
+[[questions]]
+id = "concept-pagination-links"
+category = "concept"
+question = "How are the next and previous page references in a response's Link header parsed?"
+expected = ["httpx._models._parse_header_links", "httpx._models.Response.links"]
+
+# --- hard -------------------------------------------------------------------
+
+[[questions]]
+id = "hard-short-url"
+category = "hard"
+question = "URL"
+expected = ["httpx._urls.URL"]
+
+[[questions]]
+id = "hard-short-codes"
+category = "hard"
+question = "codes"
+expected = ["httpx._status_codes.codes"]
+
+[[questions]]
+id = "hard-short-auth"
+category = "hard"
+question = "Auth"
+expected = ["httpx._auth.Auth"]
+
+[[questions]]
+id = "hard-similar-client"
+category = "hard"
+question = "Client"
+expected = ["httpx._client.Client"]
+
+[[questions]]
+id = "hard-similar-timeout"
+category = "hard"
+question = "Timeout"
+expected = ["httpx._config.Timeout"]
+
+[[questions]]
+id = "hard-reexport-client"
+category = "hard"
+question = "httpx.Client"
+expected = ["httpx._client.Client"]
+
+[[questions]]
+id = "hard-reexport-get"
+category = "hard"
+question = "httpx.get"
+expected = ["httpx._api.get"]
+
+[[questions]]
+id = "hard-reexport-statuserror"
+category = "hard"
+question = "httpx.HTTPStatusError"
+expected = ["httpx._exceptions.HTTPStatusError"]
+
+[[questions]]
+id = "hard-typo-raise-for-status"
+category = "hard"
+question = "raise_for_staus"
+expected = ["httpx._models.Response.raise_for_status"]
+
+[[questions]]
+id = "hard-typo-digestauth"
+category = "hard"
+question = "DigestAuht"
+expected = ["httpx._auth.DigestAuth"]
+
+[[questions]]
+id = "hard-lowercase-asyncclient"
+category = "hard"
+question = "asyncclient"
+expected = ["httpx._client.AsyncClient"]
+
+[[questions]]
+id = "hard-private-same-origin"
+category = "hard"
+question = "_same_origin"
+expected = ["httpx._client._same_origin"]
+
+[[questions]]
+id = "hard-similar-headers-get"
+category = "hard"
+question = "Headers.get"
+expected = ["httpx._models.Headers.get"]
+
+[[questions]]
+id = "hard-similar-aiter-lines"
+category = "hard"
+question = "aiter_lines"
+expected = ["httpx._models.Response.aiter_lines"]
+
+[[questions]]
+id = "hard-constant-supported-decoders"
+category = "hard"
+question = "SUPPORTED_DECODERS"
+expected = ["httpx._decoders.SUPPORTED_DECODERS", "httpx._decoders"]
+
+[[questions]]
+id = "hard-words-byte-chunker"
+category = "hard"
+question = "byte chunker"
+expected = ["httpx._decoders.ByteChunker"]
+
+# --- docs -------------------------------------------------------------------
+
+[[questions]]
+id = "docs-http2"
+category = "docs"
+question = "How do I turn on HTTP/2 support?"
+expected = ["docs/http2.md::HTTP/2 > Enabling HTTP/2", "docs/http2.md::HTTP/2"]
+
+[[questions]]
+id = "docs-disable-timeouts"
+category = "docs"
+question = "How can I switch timeouts off completely?"
+expected = [
+    "docs/advanced/timeouts.md::Setting and disabling timeouts",
+    "docs/quickstart.md::QuickStart > Timeouts",
+]
+
+[[questions]]
+id = "docs-client-certificate"
+category = "docs"
+question = "How do I present a client certificate to the server?"
+expected = ["docs/advanced/ssl.md::Client side certificates"]
+
+[[questions]]
+id = "docs-no-proxy"
+category = "docs"
+question = "Which environment variable makes some hosts bypass the proxy?"
+expected = [
+    "docs/environment_variables.md::Environment Variables > Proxies > `NO_PROXY`",
+    "docs/advanced/transports.md::Mounting transports > No-proxy support",
+]
+
+[[questions]]
+id = "docs-socks"
+category = "docs"
+question = "How do I send requests through a SOCKS proxy?"
+expected = ["docs/advanced/proxies.md::SOCKS"]
+
+[[questions]]
+id = "docs-mocking"
+category = "docs"
+question = "How can I test my code without making real network calls?"
+expected = [
+    "docs/advanced/transports.md::Mock transports",
+    "docs/compatibility.md::Requests Compatibility Guide > Mocking",
+]
+
+[[questions]]
+id = "docs-requests-redirects"
+category = "docs"
+question = "How does redirect behaviour differ from the requests library?"
+expected = ["docs/compatibility.md::Requests Compatibility Guide > Redirects"]
+
+[[questions]]
+id = "docs-download-progress"
+category = "docs"
+question = "How do I show a progress bar while downloading a large file?"
+expected = ["docs/advanced/clients.md::Monitoring download progress"]
+
+[[questions]]
+id = "docs-trio"
+category = "docs"
+question = "Can I use the async client with trio?"
+expected = [
+    "docs/async.md::Async Support > Supported async environments > [Trio](https://github.com/python-trio/trio)",
+]
+
+[[questions]]
+id = "docs-multipart-upload"
+category = "docs"
+question = "How do I upload a file as multipart form data?"
+expected = [
+    "docs/quickstart.md::QuickStart > Sending Multipart File Uploads",
+    "docs/advanced/clients.md::Multipart file encoding",
+]

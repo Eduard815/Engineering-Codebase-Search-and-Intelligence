@@ -1,0 +1,1951 @@
+{
+  "repository": "https://github.com/django/django",
+  "ref": "5.2.1",
+  "commit": "bc833e8883db4a333a6485d91637b78c85e2b13b",
+  "details": {
+    "Embedding model": "Qwen/Qwen3-Embedding-0.6B",
+    "Reranker": "BAAI/bge-reranker-v2-m3",
+    "Date": "2026-10-06"
+  },
+  "modes": {
+    "symbol": {
+      "median_seconds": 0.0194,
+      "overall": {
+        "questions": 36,
+        "recall": {
+          "1": 0.4166666666666667,
+          "5": 0.4166666666666667,
+          "10": 0.4722222222222222
+        },
+        "mrr": 0.42592592592592593,
+        "file_recall": {
+          "1": 0.4166666666666667,
+          "5": 0.4166666666666667,
+          "10": 0.4722222222222222
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 15,
+          "recall": {
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.0
+          },
+          "mrr": 0.0,
+          "file_recall": {
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.0
+          }
+        },
+        "hard": {
+          "questions": 7,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "identifier": {
+          "questions": 8,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 6,
+          "recall": {
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.3333333333333333
+          },
+          "mrr": 0.05555555555555555,
+          "file_recall": {
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.3333333333333333
+          }
+        }
+      },
+      "questions": {
+        "id-get-object-or-404": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/shortcuts.py:69-94 django.shortcuts.get_object_or_404",
+            "tests/get_object_or_404/__init__.py:1-1 get_object_or_404",
+            "tests/get_object_or_404/tests.py:10-86 get_object_or_404.tests.GetObjectOr404Tests.test_get_object_or_404"
+          ]
+        },
+        "id-jsonresponse": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:721-752 django.http.response.JsonResponse",
+            "tests/httpwrappers/tests.py:650-687 httpwrappers.tests.JsonResponseTests",
+            "tests/view_tests/tests/test_json.py:6-20 view_tests.tests.test_json.JsonResponseTests"
+          ]
+        },
+        "id-bulk-create": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query.py:745-843 django.db.models.query.QuerySet.bulk_create",
+            "tests/bulk_create/__init__.py:1-1 bulk_create",
+            "tests/model_fields/test_generatedfield.py:277-282 model_fields.test_generatedfield.GeneratedFieldTestMixin.test_bulk_create"
+          ]
+        },
+        "id-paginator": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/paginator.py:27-178 django.core.paginator.Paginator",
+            "django/contrib/sitemaps/__init__.py:71-73 django.contrib.sitemaps.Sitemap.paginator",
+            "django/core/paginator.py:1-238 django.core.paginator"
+          ]
+        },
+        "id-slugify": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/utils/text.py:452-470 django.utils.text.slugify",
+            "django/template/defaultfilters.py:265-273 django.template.defaultfilters.slugify",
+            "tests/template_tests/filter_tests/test_slugify.py:9-33 template_tests.filter_tests.test_slugify.SlugifyTests"
+          ]
+        },
+        "id-csrfviewmiddleware": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/middleware/csrf.py:165-483 django.middleware.csrf.CsrfViewMiddleware",
+            "tests/csrf_tests/tests.py:1057-1339 csrf_tests.tests.CsrfViewMiddlewareTests",
+            "tests/csrf_tests/tests.py:215-1054 csrf_tests.tests.CsrfViewMiddlewareTestMixin"
+          ]
+        },
+        "id-check-password": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:72-83 django.contrib.auth.hashers.check_password",
+            "django/contrib/auth/handlers/modwsgi.py:7-26 django.contrib.auth.handlers.modwsgi.check_password",
+            "django/contrib/auth/models.py:569-572 django.contrib.auth.models.AnonymousUser.check_password"
+          ]
+        },
+        "id-migrationautodetector": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/migrations/autodetector.py:42-1963 django.db.migrations.autodetector.MigrationAutodetector",
+            "django/core/checks/commands.py:4-28 django.core.checks.commands.migrate_and_makemigrations_autodetector",
+            "django/db/migrations/autodetector.py:1-1963 django.db.migrations.autodetector"
+          ]
+        },
+        "hard-models-model": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/base.py:461-2528 django.db.models.base.Model",
+            "django/contrib/postgres/fields/array.py:50-53 django.contrib.postgres.fields.array.ArrayField.model",
+            "django/contrib/postgres/fields/array.py:41-48 django.contrib.postgres.fields.array.ArrayField.model"
+          ]
+        },
+        "hard-http-redirect": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:655-657 django.http.response.HttpResponseRedirect",
+            "django/http/response.py:627-652 django.http.response.HttpResponseRedirectBase",
+            "django/http/response.py:660-662 django.http.response.HttpResponsePermanentRedirect"
+          ]
+        },
+        "hard-render-to-string-typo": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/template/loader.py:52-62 django.template.loader.render_to_string",
+            "django/template/engine.py:183-197 django.template.engine.Engine.render_to_string",
+            "tests/forms_tests/widget_tests/test_selectdatewidget.py:114-187 forms_tests.widget_tests.test_selectdatewidget.SelectDateWidgetTest.test_render_string"
+          ]
+        },
+        "hard-q": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query_utils.py:39-197 django.db.models.query_utils.Q",
+            "tests/queries/test_q.py:21-293 queries.test_q.QTests",
+            "tests/queries/test_q.py:296-333 queries.test_q.QCheckTests"
+          ]
+        },
+        "hard-f": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/expressions.py:875-920 django.db.models.expressions.F",
+            "django/utils/dateformat.py:221-223 django.utils.dateformat.DateFormat.F",
+            "tests/migrations/test_state.py:553-557 migrations.test_state.StateTests.test_render_project_dependencies.F"
+          ]
+        },
+        "hard-atomic": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/transaction.py:316-323 django.db.transaction.atomic",
+            "django/db/migrations/migration.py:53-53 django.db.migrations.migration.Migration.atomic",
+            "django/db/migrations/operations/base.py:40-40 django.db.migrations.operations.base.Operation.atomic"
+          ]
+        },
+        "hard-login-required-words": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/decorators.py:71-85 django.contrib.auth.decorators.login_required",
+            "tests/auth_tests/urls.py:128-130 auth_tests.urls.protected_view_with_login_required_decorator",
+            "tests/auth_tests/test_decorators.py:141-146 auth_tests.test_decorators.LoginNotRequiredTestCase.test_decorator_marks_view_as_login_not_required"
+          ]
+        },
+        "named-get-or-create": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/generic_relations/tests.py:140-154 generic_relations.tests.GenericRelationsTests.test_generic_get_or_create_when_exists",
+            "tests/generic_relations/tests.py:130-138 generic_relations.tests.GenericRelationsTests.test_generic_get_or_create_when_created"
+          ]
+        },
+        "named-login-required": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/async/test_async_auth.py:88-106 async.test_async_auth.AsyncAuthTest.test_alogin_without_user_anonymous_request"
+          ]
+        },
+        "named-make-password": {
+          "rank": 6,
+          "file_rank": 6,
+          "top": [
+            "tests/auth_tests/test_management.py:753-754 auth_tests.test_management.CreatesuperuserManagementCommandTestCase.test_default_username.return_passwords",
+            "tests/auth_tests/test_management.py:1045-1046 auth_tests.test_management.CreatesuperuserManagementCommandTestCase.test_invalid_username.return_passwords",
+            "tests/auth_tests/test_management.py:1092-1093 auth_tests.test_management.CreatesuperuserManagementCommandTestCase.test_existing_username.return_passwords"
+          ]
+        },
+        "named-send-mail": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "named-cache-page": {
+          "rank": 6,
+          "file_rank": 6,
+          "top": [
+            "tests/decorators/test_gzip.py:26-35 decorators.test_gzip.GzipPageTests.test_gzip_page_decorator",
+            "tests/decorators/test_cache.py:93-102 decorators.test_cache.CacheControlDecoratorTest.test_cache_control_full_decorator",
+            "tests/decorators/test_cache.py:77-83 decorators.test_cache.CacheControlDecoratorTest.test_cache_control_empty_decorator"
+          ]
+        },
+        "named-call-command": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-csrf-compare": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-url-matching": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-filter-to-sql": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-detect-model-changes": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-password-check": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/auth_tests/test_handlers.py:41-59 auth_tests.test_handlers.ModWsgiHandlerTestCase.test_check_password_custom_user"
+          ]
+        },
+        "concept-form-validation": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/forms_tests/field_tests/test_multivaluefield.py:201-213 forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest.test_form_cleaned_data"
+          ]
+        },
+        "concept-session-saved": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/sessions_tests/tests.py:1187-1190 sessions_tests.tests.SessionMiddlewareTests.test_empty_session_saved.response_set_session"
+          ]
+        },
+        "concept-upload-saved": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/file_uploads/views.py:88-98 file_uploads.views.file_upload_echo_content",
+            "tests/file_uploads/views.py:162-171 file_uploads.views.file_upload_content_type_extra"
+          ]
+        },
+        "concept-test-client": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/auth_tests/test_login.py:65-72 auth_tests.test_login.TestLogin.test_without_user_authenticated_request",
+            "tests/auth_tests/test_login.py:30-47 auth_tests.test_login.TestLogin.test_without_user_no_request_user",
+            "tests/test_client_regress/tests.py:1389-1392 test_client_regress.tests.RequestFactoryStateTest.test_request_after_client"
+          ]
+        },
+        "concept-template-variable": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-transaction-exit": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-signal-dispatch": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-pagination": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-admin-search": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-collectstatic": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        }
+      }
+    },
+    "keyword": {
+      "median_seconds": 0.0044,
+      "overall": {
+        "questions": 36,
+        "recall": {
+          "1": 0.08333333333333333,
+          "5": 0.3611111111111111,
+          "10": 0.4444444444444444
+        },
+        "mrr": 0.20319664902998236,
+        "file_recall": {
+          "1": 0.2777777777777778,
+          "5": 0.5555555555555556,
+          "10": 0.6388888888888888
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 15,
+          "recall": {
+            "1": 0.0,
+            "5": 0.2,
+            "10": 0.26666666666666666
+          },
+          "mrr": 0.06174603174603175,
+          "file_recall": {
+            "1": 0.2,
+            "5": 0.3333333333333333,
+            "10": 0.4666666666666667
+          }
+        },
+        "hard": {
+          "questions": 7,
+          "recall": {
+            "1": 0.14285714285714285,
+            "5": 0.42857142857142855,
+            "10": 0.42857142857142855
+          },
+          "mrr": 0.2619047619047619,
+          "file_recall": {
+            "1": 0.14285714285714285,
+            "5": 0.5714285714285714,
+            "10": 0.5714285714285714
+          }
+        },
+        "identifier": {
+          "questions": 8,
+          "recall": {
+            "1": 0.0,
+            "5": 0.25,
+            "10": 0.5
+          },
+          "mrr": 0.13194444444444445,
+          "file_recall": {
+            "1": 0.375,
+            "5": 0.75,
+            "10": 0.875
+          }
+        },
+        "named": {
+          "questions": 6,
+          "recall": {
+            "1": 0.3333333333333333,
+            "5": 0.8333333333333334,
+            "10": 0.8333333333333334
+          },
+          "mrr": 0.5833333333333334,
+          "file_recall": {
+            "1": 0.5,
+            "5": 0.8333333333333334,
+            "10": 0.8333333333333334
+          }
+        }
+      },
+      "questions": {
+        "id-get-object-or-404": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/get_object_or_404/tests.py:9-124 get_object_or_404.tests.GetObjectOr404Tests",
+            "tests/get_object_or_404/tests.py:1-124 get_object_or_404.tests",
+            "tests/get_object_or_404/models.py:20-22 get_object_or_404.models.ArticleManager"
+          ]
+        },
+        "id-jsonresponse": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:735-752 django.http.response.JsonResponse.__init__",
+            "django/http/response.py:721-752 django.http.response.JsonResponse",
+            "tests/httpwrappers/tests.py:664-666 httpwrappers.tests.JsonResponseTests.test_json_response_text"
+          ]
+        },
+        "id-bulk-create": {
+          "rank": 9,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query.py:673-689 django.db.models.query.QuerySet._prepare_for_bulk_create",
+            "tests/bulk_create/tests.py:116-144 bulk_create.tests.BulkCreateTests.test_proxy_inheritance_supported",
+            "tests/bulk_create/tests.py:50-66 bulk_create.tests.BulkCreateTests.test_simple"
+          ]
+        },
+        "id-paginator": {
+          "rank": null,
+          "file_rank": 2,
+          "top": [
+            "tests/pagination/tests.py:168-187 pagination.tests.PaginationTests.test_paginate_misc_classes",
+            "django/core/paginator.py:182-185 django.core.paginator.Page.__init__",
+            "tests/pagination/tests.py:24-33 pagination.tests.PaginationTests.check_paginator"
+          ]
+        },
+        "id-slugify": {
+          "rank": 9,
+          "file_rank": 9,
+          "top": [
+            "tests/template_tests/filter_tests/test_slugify.py:28-33 template_tests.filter_tests.test_slugify.SlugifyTests.test_slugify02",
+            "tests/template_tests/filter_tests/test_slugify.py:15-26 template_tests.filter_tests.test_slugify.SlugifyTests.test_slugify01",
+            "tests/template_tests/filter_tests/test_slugify.py:9-33 template_tests.filter_tests.test_slugify.SlugifyTests"
+          ]
+        },
+        "id-csrfviewmiddleware": {
+          "rank": null,
+          "file_rank": 2,
+          "top": [
+            "django/views/decorators/csrf.py:1-69 django.views.decorators.csrf",
+            "django/middleware/csrf.py:174-179 django.middleware.csrf.CsrfViewMiddleware.csrf_trusted_origins_hosts",
+            "django/middleware/csrf.py:209-219 django.middleware.csrf.CsrfViewMiddleware._reject"
+          ]
+        },
+        "id-check-password": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "tests/auth_tests/test_handlers.py:21-39 auth_tests.test_handlers.ModWsgiHandlerTestCase.test_check_password",
+            "tests/auth_tests/test_hashers.py:234-251 auth_tests.test_hashers.TestUtilsHashPass.test_unusable",
+            "django/contrib/auth/base_user.py:100-112 django.contrib.auth.base_user.AbstractBaseUser.check_password"
+          ]
+        },
+        "id-migrationautodetector": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "django/db/migrations/autodetector.py:1736-1737 django.db.migrations.autodetector.MigrationAutodetector.generate_altered_unique_together",
+            "django/db/migrations/autodetector.py:1717-1718 django.db.migrations.autodetector.MigrationAutodetector.generate_removed_altered_unique_together",
+            "django/db/migrations/autodetector.py:55-59 django.db.migrations.autodetector.MigrationAutodetector.__init__"
+          ]
+        },
+        "hard-models-model": {
+          "rank": null,
+          "file_rank": 3,
+          "top": [
+            "tests/field_defaults/models.py:1-70 field_defaults.models",
+            "tests/inspectdb/models.py:1-163 inspectdb.models",
+            "django/db/models/base.py:1-2582 django.db.models.base"
+          ]
+        },
+        "hard-http-redirect": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:655-657 django.http.response.HttpResponseRedirect",
+            "tests/httpwrappers/tests.py:598-612 httpwrappers.tests.HttpResponseSubclassesTests.test_invalid_redirect_repr",
+            "tests/admin_views/admin.py:408-412 admin_views.admin.redirect_to"
+          ]
+        },
+        "hard-render-to-string-typo": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/contrib/gis/shortcuts.py:24-29 django.contrib.gis.shortcuts.render_to_kml",
+            "tests/template_loader/tests.py:7-182 template_loader.tests.TemplateLoaderTests",
+            "tests/test_utils/tests.py:482-497 test_utils.tests.AssertTemplateUsedContextManagerTests.test_usage"
+          ]
+        },
+        "hard-q": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "hard-f": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "hard-atomic": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/transactions/tests.py:249-251 transactions.tests.AtomicInsideTransactionTests.setUp",
+            "django/db/transaction.py:316-323 django.db.transaction.atomic",
+            "tests/transactions/tests.py:318-386 transactions.tests.AtomicErrorsTests"
+          ]
+        },
+        "hard-login-required-words": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "tests/auth_tests/test_decorators.py:141-146 auth_tests.test_decorators.LoginNotRequiredTestCase.test_decorator_marks_view_as_login_not_required",
+            "tests/auth_tests/urls.py:128-130 auth_tests.urls.protected_view_with_login_required_decorator",
+            "django/contrib/auth/decorators.py:71-85 django.contrib.auth.decorators.login_required"
+          ]
+        },
+        "named-get-or-create": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/generic_relations/tests.py:140-154 generic_relations.tests.GenericRelationsTests.test_generic_get_or_create_when_exists",
+            "django/db/models/query.py:936-959 django.db.models.query.QuerySet.get_or_create",
+            "django/contrib/auth/backends.py:265-293 django.contrib.auth.backends.RemoteUserBackend.authenticate"
+          ]
+        },
+        "named-login-required": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/decorators.py:71-85 django.contrib.auth.decorators.login_required",
+            "tests/auth_tests/test_mixins.py:220-239 auth_tests.test_mixins.LoginRequiredMixinTests.test_login_required",
+            "tests/auth_tests/test_decorators.py:85-109 auth_tests.test_decorators.LoginRequiredTestCase.test_login_required_async_view"
+          ]
+        },
+        "named-make-password": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:28-33 django.contrib.auth.hashers.is_password_usable",
+            "django/contrib/auth/hashers.py:94-113 django.contrib.auth.hashers.make_password",
+            "django/contrib/auth/hashers.py:36-69 django.contrib.auth.hashers.verify_password"
+          ]
+        },
+        "named-send-mail": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/mail/tests.py:1752-1764 mail.tests.BaseEmailBackendTests.test_plaintext_send_mail",
+            "django/core/mail/__init__.py:59-92 django.core.mail.send_mail",
+            "django/utils/log.py:137-140 django.utils.log.AdminEmailHandler.send_mail"
+          ]
+        },
+        "named-cache-page": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/views/decorators/cache.py:10-28 django.views.decorators.cache.cache_page",
+            "django/utils/decorators.py:99-112 django.utils.decorators.decorator_from_middleware_with_args",
+            "tests/decorators/test_cache.py:117-124 decorators.test_cache.CachePageDecoratorTest.test_cache_page"
+          ]
+        },
+        "named-call-command": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/migrations/test_commands.py:167-193 migrations.test_commands.MigrateTests.test_migrate_initial_false",
+            "tests/migrations/test_commands.py:283-302 migrations.test_commands.MigrateTests.test_migrate_fake_initial",
+            "django/core/management/commands/testserver.py:38-65 django.core.management.commands.testserver.Command.handle"
+          ]
+        },
+        "concept-csrf-compare": {
+          "rank": null,
+          "file_rank": 8,
+          "top": [
+            "django/template/defaulttags.py:1508-1542 django.template.defaulttags.do_with",
+            "django/templatetags/i18n.py:456-574 django.templatetags.i18n.do_block_translate",
+            "tests/auth_tests/test_forms.py:1163-1169 auth_tests.test_forms.PasswordResetFormTest.assertEmailMessageSent"
+          ]
+        },
+        "concept-url-matching": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/contrib/staticfiles/finders.py:256-265 django.contrib.staticfiles.finders.AppDirectoriesFinder.find_in_app",
+            "django/contrib/staticfiles/finders.py:154-170 django.contrib.staticfiles.finders.FileSystemFinder.find",
+            "django/contrib/admindocs/middleware.py:14-33 django.contrib.admindocs.middleware.XViewMiddleware.process_view"
+          ]
+        },
+        "concept-filter-to-sql": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/sql/query.py:2067-2134 django.db.models.sql.query.Query.split_exclude",
+            "django/db/models/sql/constants.py:1-26 django.db.models.sql.constants",
+            "tests/null_queries/tests.py:8-45 null_queries.tests.NullQueriesTests.test_none_as_null"
+          ]
+        },
+        "concept-detect-model-changes": {
+          "rank": 7,
+          "file_rank": 7,
+          "top": [
+            "django/core/management/commands/migrate.py:266-360 django.core.management.commands.migrate.Command.handle",
+            "tests/migrations/test_commands.py:1360-1394 migrations.test_commands.MigrateTests.test_migrate_not_reflected_changes",
+            "django/db/models/fields/__init__.py:724-745 django.db.models.fields.Field.__reduce__"
+          ]
+        },
+        "concept-password-check": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/contrib/auth/forms.py:292-319 django.contrib.auth.forms.UserChangeForm",
+            "django/contrib/auth/__init__.py:387-398 django.contrib.auth.update_session_auth_hash",
+            "django/contrib/auth/tokens.py:98-122 django.contrib.auth.tokens.PasswordResetTokenGenerator._make_hash_value"
+          ]
+        },
+        "concept-form-validation": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "django/forms/formsets.py:43-49 django.forms.formsets.ManagementForm.clean",
+            "django/forms/models.py:803-884 django.forms.models.BaseModelFormSet.validate_unique",
+            "django/forms/models.py:50-92 django.forms.models.construct_instance"
+          ]
+        },
+        "concept-session-saved": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "tests/sessions_tests/tests.py:1181-1220 sessions_tests.tests.SessionMiddlewareTests.test_empty_session_saved",
+            "tests/sessions_tests/tests.py:1008-1220 sessions_tests.tests.SessionMiddlewareTests",
+            "tests/sessions_tests/tests.py:1134-1163 sessions_tests.tests.SessionMiddlewareTests.test_session_delete_on_end_with_custom_domain_and_path"
+          ]
+        },
+        "concept-upload-saved": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/core/files/uploadedfile.py:70-93 django.core.files.uploadedfile.TemporaryUploadedFile",
+            "tests/forms_tests/field_tests/test_filefield.py:89-114 forms_tests.field_tests.test_filefield.FileFieldTest.test_filefield_changed",
+            "tests/file_storage/tests.py:902-928 file_storage.tests.FileFieldStorageTests.test_file_truncation"
+          ]
+        },
+        "concept-test-client": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/test/testcases.py:1767-1773 django.test.testcases.LiveServerThread._create_server",
+            "django/core/servers/basehttp.py:256-282 django.core.servers.basehttp.run",
+            "django/db/backends/postgresql/base.py:579-594 django.db.backends.postgresql.base.ServerSideCursor"
+          ]
+        },
+        "concept-template-variable": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "django/template/base.py:1-627 django.template.base",
+            "django/template/defaulttags.py:101-111 django.template.defaulttags.CycleNode.render",
+            "django/template/context.py:176-217 django.template.context.RenderContext"
+          ]
+        },
+        "concept-transaction-exit": {
+          "rank": 3,
+          "file_rank": 1,
+          "top": [
+            "django/db/transaction.py:142-313 django.db.transaction.Atomic",
+            "django/db/transaction.py:129-134 django.db.transaction.on_commit",
+            "django/db/transaction.py:224-308 django.db.transaction.Atomic.__exit__"
+          ]
+        },
+        "concept-signal-dispatch": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/apps/registry.py:20-59 django.apps.registry.Apps.__init__",
+            "django/db/models/fields/files.py:386-400 django.db.models.fields.files.ImageFileDescriptor.__set__",
+            "tests/apps/tests.py:50-60 apps.tests.AppsTests.test_ready"
+          ]
+        },
+        "concept-pagination": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/multiple_database/tests.py:1442-1503 multiple_database.tests.RouterTestCase.test_database_routing",
+            "docs/conf.py:221-344 conf",
+            "docs/conf.py:342-455 conf"
+          ]
+        },
+        "concept-admin-search": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/admin_widgets/tests.py:1656-1684 admin_widgets.tests.HorizontalVerticalFilterSeleniumTests.test_filter",
+            "django/template/defaulttags.py:1212-1277 django.template.defaulttags.regroup",
+            "tests/admin_widgets/tests.py:1564-1658 admin_widgets.tests.HorizontalVerticalFilterSeleniumTests.test_filter"
+          ]
+        },
+        "concept-collectstatic": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/core/management/commands/makemessages.py:199-769 django.core.management.commands.makemessages.Command",
+            "django/conf/global_settings.py:223-334 django.conf.global_settings",
+            "docs/conf.py:221-344 conf"
+          ]
+        }
+      }
+    },
+    "semantic": {
+      "median_seconds": 0.0795,
+      "overall": {
+        "questions": 36,
+        "recall": {
+          "1": 0.3888888888888889,
+          "5": 0.6388888888888888,
+          "10": 0.8055555555555556
+        },
+        "mrr": 0.4970899470899471,
+        "file_recall": {
+          "1": 0.5833333333333334,
+          "5": 0.8888888888888888,
+          "10": 0.9166666666666666
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 15,
+          "recall": {
+            "1": 0.13333333333333333,
+            "5": 0.4,
+            "10": 0.6
+          },
+          "mrr": 0.26285714285714284,
+          "file_recall": {
+            "1": 0.4666666666666667,
+            "5": 0.8,
+            "10": 0.8666666666666667
+          }
+        },
+        "hard": {
+          "questions": 7,
+          "recall": {
+            "1": 0.7142857142857143,
+            "5": 0.7142857142857143,
+            "10": 0.8571428571428571
+          },
+          "mrr": 0.7346938775510204,
+          "file_recall": {
+            "1": 0.8571428571428571,
+            "5": 0.8571428571428571,
+            "10": 0.8571428571428571
+          }
+        },
+        "identifier": {
+          "questions": 8,
+          "recall": {
+            "1": 0.375,
+            "5": 0.875,
+            "10": 1.0
+          },
+          "mrr": 0.5470238095238096,
+          "file_recall": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 6,
+          "recall": {
+            "1": 0.6666666666666666,
+            "5": 0.8333333333333334,
+            "10": 1.0
+          },
+          "mrr": 0.7388888888888889,
+          "file_recall": {
+            "1": 0.6666666666666666,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "questions": {
+        "id-get-object-or-404": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/shortcuts.py:69-94 django.shortcuts.get_object_or_404",
+            "django/shortcuts.py:97-111 django.shortcuts.aget_object_or_404",
+            "django/views/generic/detail.py:21-59 django.views.generic.detail.SingleObjectMixin.get_object"
+          ]
+        },
+        "id-jsonresponse": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "tests/view_tests/tests/test_json.py:8-20 view_tests.tests.test_json.JsonResponseTests.test_json_response",
+            "tests/view_tests/tests/test_json.py:6-20 view_tests.tests.test_json.JsonResponseTests",
+            "tests/view_tests/views.py:415-424 view_tests.views.json_response_view"
+          ]
+        },
+        "id-bulk-create": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query.py:847-863 django.db.models.query.QuerySet.abulk_create",
+            "django/db/models/query.py:745-825 django.db.models.query.QuerySet.bulk_create",
+            "django/db/models/query.py:927-932 django.db.models.query.QuerySet.abulk_update"
+          ]
+        },
+        "id-paginator": {
+          "rank": 7,
+          "file_rank": 2,
+          "top": [
+            "django/contrib/sitemaps/__init__.py:71-73 django.contrib.sitemaps.Sitemap.paginator",
+            "django/core/paginator.py:87-94 django.core.paginator.Paginator.page",
+            "django/core/paginator.py:181-238 django.core.paginator.Page"
+          ]
+        },
+        "id-slugify": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/utils/text.py:452-470 django.utils.text.slugify",
+            "django/template/defaultfilters.py:265-273 django.template.defaultfilters.slugify",
+            "django/urls/converters.py:38-39 django.urls.converters.SlugConverter"
+          ]
+        },
+        "id-csrfviewmiddleware": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "django/views/decorators/csrf.py:17-20 django.views.decorators.csrf._EnsureCsrfToken",
+            "django/views/decorators/csrf.py:32-40 django.views.decorators.csrf._EnsureCsrfCookie",
+            "django/core/checks/security/csrf.py:25-26 django.core.checks.security.csrf._csrf_middleware"
+          ]
+        },
+        "id-check-password": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:72-83 django.contrib.auth.hashers.check_password",
+            "django/contrib/auth/hashers.py:86-91 django.contrib.auth.hashers.acheck_password",
+            "django/contrib/auth/base_user.py:100-112 django.contrib.auth.base_user.AbstractBaseUser.check_password"
+          ]
+        },
+        "id-migrationautodetector": {
+          "rank": 3,
+          "file_rank": 2,
+          "top": [
+            "tests/migrations/test_autodetector.py:1-5306 migrations.test_autodetector",
+            "django/db/migrations/autodetector.py:1-1963 django.db.migrations.autodetector",
+            "django/db/migrations/autodetector.py:42-1963 django.db.migrations.autodetector.MigrationAutodetector"
+          ]
+        },
+        "hard-models-model": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/base.py:461-2092 django.db.models.base.Model",
+            "django/db/models/base.py:1-2582 django.db.models.base",
+            "django/db/models/__init__.py:1-127 django.db.models"
+          ]
+        },
+        "hard-http-redirect": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:655-657 django.http.response.HttpResponseRedirect",
+            "django/http/response.py:660-662 django.http.response.HttpResponsePermanentRedirect",
+            "django/shortcuts.py:29-53 django.shortcuts.redirect"
+          ]
+        },
+        "hard-render-to-string-typo": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/db/migrations/writer.py:114-115 django.db.migrations.writer.OperationWriter.render",
+            "django/utils/safestring.py:49-50 django.utils.safestring.SafeString.__str__",
+            "django/template/base.py:963-967 django.template.base.Node.render"
+          ]
+        },
+        "hard-q": {
+          "rank": 7,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query_utils.py:52-57 django.db.models.query_utils.Q.__init__",
+            "django/db/models/sql/query.py:1654-1693 django.db.models.sql.query.Query._add_q",
+            "django/db/models/query_utils.py:153-163 django.db.models.query_utils.Q.deconstruct"
+          ]
+        },
+        "hard-f": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/expressions.py:875-920 django.db.models.expressions.F",
+            "tests/expressions/tests.py:1335-1350 expressions.tests.ExpressionsTests.test_F_reuse",
+            "tests/expressions/tests.py:525-535 expressions.tests.BasicExpressionsTests.test_ticket_18375_kwarg_ordering_2"
+          ]
+        },
+        "hard-atomic": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/transaction.py:316-323 django.db.transaction.atomic",
+            "django/db/backends/base/base.py:512-517 django.db.backends.base.base.BaseDatabaseWrapper.validate_no_atomic_block",
+            "tests/transactions/tests.py:249-251 transactions.tests.AtomicInsideTransactionTests.setUp"
+          ]
+        },
+        "hard-login-required-words": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/decorators.py:71-85 django.contrib.auth.decorators.login_required",
+            "tests/auth_tests/test_decorators.py:62-74 auth_tests.test_decorators.LoginRequiredTestCase.test_login_required",
+            "django/contrib/auth/decorators.py:88-93 django.contrib.auth.decorators.login_not_required"
+          ]
+        },
+        "named-get-or-create": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query.py:936-959 django.db.models.query.QuerySet.get_or_create",
+            "django/db/models/query.py:963-967 django.db.models.query.QuerySet.aget_or_create",
+            "tests/get_or_create/tests.py:43-50 get_or_create.tests.GetOrCreateTests.test_get_or_create_method_with_create"
+          ]
+        },
+        "named-login-required": {
+          "rank": 10,
+          "file_rank": 2,
+          "top": [
+            "django/contrib/auth/middleware.py:43-90 django.contrib.auth.middleware.LoginRequiredMiddleware",
+            "django/contrib/auth/decorators.py:88-93 django.contrib.auth.decorators.login_not_required",
+            "tests/auth_tests/test_mixins.py:220-239 auth_tests.test_mixins.LoginRequiredMixinTests.test_login_required"
+          ]
+        },
+        "named-make-password": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:94-113 django.contrib.auth.hashers.make_password",
+            "django/contrib/auth/hashers.py:28-33 django.contrib.auth.hashers.is_password_usable",
+            "tests/auth_tests/test_hashers.py:456-480 auth_tests.test_hashers.TestUtilsHashPass.assertMakePasswordCalled"
+          ]
+        },
+        "named-send-mail": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "django/core/mail/message.py:259-264 django.core.mail.message.EmailMessage.get_connection",
+            "django/core/mail/message.py:301-307 django.core.mail.message.EmailMessage.send",
+            "django/core/mail/__init__.py:59-92 django.core.mail.send_mail"
+          ]
+        },
+        "named-cache-page": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/views/decorators/cache.py:10-28 django.views.decorators.cache.cache_page",
+            "tests/decorators/test_cache.py:117-124 decorators.test_cache.CachePageDecoratorTest.test_cache_page",
+            "django/views/decorators/cache.py:1-84 django.views.decorators.cache"
+          ]
+        },
+        "named-call-command": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/management/__init__.py:83-182 django.core.management.call_command",
+            "django/core/management/__init__.py:246-276 django.core.management.ManagementUtility.fetch_command",
+            "django/core/management/utils.py:56-78 django.core.management.utils.find_command"
+          ]
+        },
+        "concept-csrf-compare": {
+          "rank": 10,
+          "file_rank": 10,
+          "top": [
+            "tests/csrf_tests/views.py:63-71 csrf_tests.views.post_form_view",
+            "django/template/backends/utils.py:7-11 django.template.backends.utils.csrf_input",
+            "tests/csrf_tests/views.py:74-77 csrf_tests.views.token_view"
+          ]
+        },
+        "concept-url-matching": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/core/handlers/base.py:300-315 django.core.handlers.base.BaseHandler.resolve_request",
+            "tests/urlpatterns_reverse/views.py:29-32 urlpatterns_reverse.views.pass_resolver_match_view",
+            "django/contrib/admin/sites.py:454-467 django.contrib.admin.sites.AdminSite.catch_all_view"
+          ]
+        },
+        "concept-filter-to-sql": {
+          "rank": 7,
+          "file_rank": 4,
+          "top": [
+            "django/db/models/query_utils.py:444-494 django.db.models.query_utils.FilteredRelation",
+            "django/db/models/query_utils.py:493-494 django.db.models.query_utils.FilteredRelation.as_sql",
+            "django/db/models/query.py:1518-1533 django.db.models.query.QuerySet.complex_filter"
+          ]
+        },
+        "concept-detect-model-changes": {
+          "rank": null,
+          "file_rank": 5,
+          "top": [
+            "django/db/backends/base/introspection.py:80-89 django.db.backends.base.introspection.BaseDatabaseIntrospection.get_migratable_models",
+            "django/db/utils.py:275-278 django.db.utils.ConnectionRouter.get_migratable_models",
+            "tests/migrations/test_autodetector.py:2152-2167 migrations.test_autodetector.AutodetectorTests.test_renamed_referenced_m2m_model_case"
+          ]
+        },
+        "concept-password-check": {
+          "rank": 6,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:670-673 django.contrib.auth.hashers.MD5PasswordHasher.verify",
+            "django/contrib/auth/hashers.py:86-91 django.contrib.auth.hashers.acheck_password",
+            "django/contrib/auth/hashers.py:246-250 django.contrib.auth.hashers.BasePasswordHasher.verify"
+          ]
+        },
+        "concept-form-validation": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "django/forms/forms.py:352-359 django.forms.forms.BaseForm._clean_form",
+            "django/forms/forms.py:324-339 django.forms.forms.BaseForm.full_clean",
+            "django/forms/forms.py:361-366 django.forms.forms.BaseForm._post_clean"
+          ]
+        },
+        "concept-session-saved": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/sessions/middleware.py:22-77 django.contrib.sessions.middleware.SessionMiddleware.process_response",
+            "django/test/client.py:804-814 django.test.client.ClientMixin.session",
+            "django/test/client.py:903-914 django.test.client.ClientMixin._set_login_cookies"
+          ]
+        },
+        "concept-upload-saved": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/core/files/uploadedfile.py:70-93 django.core.files.uploadedfile.TemporaryUploadedFile",
+            "django/core/files/base.py:144-146 django.core.files.base.ContentFile.write",
+            "django/core/files/uploadedfile.py:132-136 django.core.files.uploadedfile.SimpleUploadedFile.__init__"
+          ]
+        },
+        "concept-test-client": {
+          "rank": null,
+          "file_rank": 2,
+          "top": [
+            "tests/test_client/tests.py:1-1376 test_client.tests",
+            "django/test/client.py:1028-1394 django.test.client.Client",
+            "tests/test_client/tests.py:272-276 test_client.tests.ClientTest.test_insecure"
+          ]
+        },
+        "concept-template-variable": {
+          "rank": 3,
+          "file_rank": 1,
+          "top": [
+            "django/template/base.py:783-953 django.template.base.Variable",
+            "django/template/context.py:176-217 django.template.context.RenderContext",
+            "django/template/base.py:850-866 django.template.base.Variable.resolve"
+          ]
+        },
+        "concept-transaction-exit": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "django/db/backends/base/base.py:332-341 django.db.backends.base.base.BaseDatabaseWrapper.rollback",
+            "django/db/backends/base/base.py:322-330 django.db.backends.base.base.BaseDatabaseWrapper.commit",
+            "django/db/backends/base/base.py:494-500 django.db.backends.base.base.BaseDatabaseWrapper.get_rollback"
+          ]
+        },
+        "concept-signal-dispatch": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "django/dispatch/dispatcher.py:155-157 django.dispatch.dispatcher.Signal.has_listeners",
+            "django/dispatch/dispatcher.py:159-203 django.dispatch.dispatcher.Signal.send",
+            "django/test/runner.py:568-586 django.test.runner.ParallelTestSuite.handle_event"
+          ]
+        },
+        "concept-pagination": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/paginator.py:87-94 django.core.paginator.Paginator.page",
+            "django/core/paginator.py:181-238 django.core.paginator.Page",
+            "django/core/paginator.py:190-191 django.core.paginator.Page.__len__"
+          ]
+        },
+        "concept-admin-search": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/admin/views/main.py:308-346 django.contrib.admin.views.main.ChangeList.get_results",
+            "django/contrib/admin/templatetags/admin_list.py:484-494 django.contrib.admin.templatetags.admin_list.search_form",
+            "tests/admin_views/admin.py:777-789 admin_views.admin.PluggableSearchPersonAdmin.get_search_results"
+          ]
+        },
+        "concept-collectstatic": {
+          "rank": null,
+          "file_rank": 3,
+          "top": [
+            "django/contrib/staticfiles/finders.py:198-265 django.contrib.staticfiles.finders.AppDirectoriesFinder",
+            "tests/staticfiles_tests/cases.py:126-130 staticfiles_tests.cases.TestDefaults.test_app_files",
+            "django/contrib/staticfiles/management/commands/collectstatic.py:1-379 django.contrib.staticfiles.management.commands.collectstatic"
+          ]
+        }
+      }
+    },
+    "hybrid": {
+      "median_seconds": 0.1102,
+      "overall": {
+        "questions": 36,
+        "recall": {
+          "1": 0.7222222222222222,
+          "5": 0.7777777777777778,
+          "10": 0.8055555555555556
+        },
+        "mrr": 0.7447089947089948,
+        "file_recall": {
+          "1": 0.8055555555555556,
+          "5": 0.9166666666666666,
+          "10": 0.9444444444444444
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 15,
+          "recall": {
+            "1": 0.3333333333333333,
+            "5": 0.4666666666666667,
+            "10": 0.5333333333333333
+          },
+          "mrr": 0.3873015873015873,
+          "file_recall": {
+            "1": 0.5333333333333333,
+            "5": 0.8,
+            "10": 0.8666666666666667
+          }
+        },
+        "hard": {
+          "questions": 7,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "identifier": {
+          "questions": 8,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 6,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "questions": {
+        "id-get-object-or-404": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/shortcuts.py:69-94 django.shortcuts.get_object_or_404",
+            "tests/get_object_or_404/__init__.py:1-1 get_object_or_404",
+            "tests/get_object_or_404/tests.py:10-86 get_object_or_404.tests.GetObjectOr404Tests.test_get_object_or_404"
+          ]
+        },
+        "id-jsonresponse": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:721-752 django.http.response.JsonResponse",
+            "tests/httpwrappers/tests.py:650-687 httpwrappers.tests.JsonResponseTests",
+            "tests/view_tests/tests/test_json.py:6-20 view_tests.tests.test_json.JsonResponseTests"
+          ]
+        },
+        "id-bulk-create": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query.py:745-825 django.db.models.query.QuerySet.bulk_create",
+            "tests/bulk_create/__init__.py:1-1 bulk_create",
+            "django/db/models/query.py:847-863 django.db.models.query.QuerySet.abulk_create"
+          ]
+        },
+        "id-paginator": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/paginator.py:27-178 django.core.paginator.Paginator",
+            "django/contrib/sitemaps/__init__.py:71-73 django.contrib.sitemaps.Sitemap.paginator",
+            "django/core/paginator.py:1-238 django.core.paginator"
+          ]
+        },
+        "id-slugify": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/utils/text.py:452-470 django.utils.text.slugify",
+            "django/template/defaultfilters.py:265-273 django.template.defaultfilters.slugify",
+            "tests/template_tests/filter_tests/test_slugify.py:9-33 template_tests.filter_tests.test_slugify.SlugifyTests"
+          ]
+        },
+        "id-csrfviewmiddleware": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/middleware/csrf.py:165-483 django.middleware.csrf.CsrfViewMiddleware",
+            "tests/csrf_tests/tests.py:1057-1339 csrf_tests.tests.CsrfViewMiddlewareTests",
+            "tests/csrf_tests/tests.py:215-1054 csrf_tests.tests.CsrfViewMiddlewareTestMixin"
+          ]
+        },
+        "id-check-password": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:72-83 django.contrib.auth.hashers.check_password",
+            "django/contrib/auth/handlers/modwsgi.py:7-26 django.contrib.auth.handlers.modwsgi.check_password",
+            "django/contrib/auth/models.py:569-572 django.contrib.auth.models.AnonymousUser.check_password"
+          ]
+        },
+        "id-migrationautodetector": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/migrations/autodetector.py:42-1963 django.db.migrations.autodetector.MigrationAutodetector",
+            "django/core/checks/commands.py:4-28 django.core.checks.commands.migrate_and_makemigrations_autodetector",
+            "django/db/migrations/autodetector.py:1-1963 django.db.migrations.autodetector"
+          ]
+        },
+        "hard-models-model": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/base.py:461-2092 django.db.models.base.Model",
+            "django/contrib/postgres/fields/array.py:50-53 django.contrib.postgres.fields.array.ArrayField.model",
+            "django/contrib/postgres/fields/ranges.py:68-75 django.contrib.postgres.fields.ranges.RangeField.model"
+          ]
+        },
+        "hard-http-redirect": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:655-657 django.http.response.HttpResponseRedirect",
+            "django/http/response.py:627-652 django.http.response.HttpResponseRedirectBase",
+            "tests/test_client/views.py:400-401 test_client.views.django_project_redirect"
+          ]
+        },
+        "hard-render-to-string-typo": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/template/loader.py:52-62 django.template.loader.render_to_string",
+            "django/template/engine.py:183-197 django.template.engine.Engine.render_to_string",
+            "tests/forms_tests/widget_tests/test_selectdatewidget.py:114-187 forms_tests.widget_tests.test_selectdatewidget.SelectDateWidgetTest.test_render_string"
+          ]
+        },
+        "hard-q": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query_utils.py:39-197 django.db.models.query_utils.Q",
+            "tests/queries/test_q.py:21-293 queries.test_q.QTests",
+            "django/db/models/query_utils.py:52-57 django.db.models.query_utils.Q.__init__"
+          ]
+        },
+        "hard-f": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/expressions.py:875-920 django.db.models.expressions.F",
+            "django/utils/dateformat.py:221-223 django.utils.dateformat.DateFormat.F",
+            "tests/migrations/test_state.py:553-557 migrations.test_state.StateTests.test_render_project_dependencies.F"
+          ]
+        },
+        "hard-atomic": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/transaction.py:316-323 django.db.transaction.atomic",
+            "django/db/migrations/migration.py:53-53 django.db.migrations.migration.Migration.atomic",
+            "django/db/migrations/operations/base.py:40-40 django.db.migrations.operations.base.Operation.atomic"
+          ]
+        },
+        "hard-login-required-words": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/decorators.py:71-85 django.contrib.auth.decorators.login_required",
+            "tests/auth_tests/urls.py:128-130 auth_tests.urls.protected_view_with_login_required_decorator",
+            "django/contrib/auth/decorators.py:88-93 django.contrib.auth.decorators.login_not_required"
+          ]
+        },
+        "named-get-or-create": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query.py:936-959 django.db.models.query.QuerySet.get_or_create",
+            "tests/multiple_database/models.py:45-46 multiple_database.models.BookManager.get_or_create",
+            "django/db/models/fields/related_descriptors.py:862-866 django.db.models.fields.related_descriptors.create_reverse_many_to_one_manager.RelatedManager.get_or_create"
+          ]
+        },
+        "named-login-required": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/decorators.py:71-85 django.contrib.auth.decorators.login_required",
+            "tests/auth_tests/test_mixins.py:220-239 auth_tests.test_mixins.LoginRequiredMixinTests.test_login_required",
+            "tests/auth_tests/test_decorators.py:85-109 auth_tests.test_decorators.LoginRequiredTestCase.test_login_required_async_view"
+          ]
+        },
+        "named-make-password": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:94-113 django.contrib.auth.hashers.make_password",
+            "django/contrib/auth/hashers.py:28-33 django.contrib.auth.hashers.is_password_usable",
+            "tests/auth_tests/test_hashers.py:482-493 auth_tests.test_hashers.TestUtilsHashPass.test_check_password_calls_make_password_to_fake_runtime"
+          ]
+        },
+        "named-send-mail": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/mail/__init__.py:59-92 django.core.mail.send_mail",
+            "django/utils/log.py:137-140 django.utils.log.AdminEmailHandler.send_mail",
+            "django/contrib/auth/forms.py:411-438 django.contrib.auth.forms.PasswordResetForm.send_mail"
+          ]
+        },
+        "named-cache-page": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/views/decorators/cache.py:10-28 django.views.decorators.cache.cache_page",
+            "tests/decorators/test_cache.py:117-124 decorators.test_cache.CachePageDecoratorTest.test_cache_page",
+            "django/views/decorators/cache.py:1-84 django.views.decorators.cache"
+          ]
+        },
+        "named-call-command": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/management/__init__.py:83-182 django.core.management.call_command",
+            "tests/dbshell/tests.py:10-17 dbshell.tests.DbshellCommandTestCase.test_command_missing",
+            "django/core/management/__init__.py:246-276 django.core.management.ManagementUtility.fetch_command"
+          ]
+        },
+        "concept-csrf-compare": {
+          "rank": null,
+          "file_rank": 2,
+          "top": [
+            "tests/csrf_tests/tests.py:358-376 csrf_tests.tests.CsrfViewMiddlewareTestMixin._check_bad_or_missing_token",
+            "django/middleware/csrf.py:96-114 django.middleware.csrf.get_token",
+            "django/middleware/csrf.py:401-412 django.middleware.csrf.CsrfViewMiddleware.process_request"
+          ]
+        },
+        "concept-url-matching": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/contrib/admindocs/middleware.py:14-33 django.contrib.admindocs.middleware.XViewMiddleware.process_view",
+            "django/core/handlers/base.py:300-315 django.core.handlers.base.BaseHandler.resolve_request",
+            "tests/urlpatterns_reverse/views.py:29-32 urlpatterns_reverse.views.pass_resolver_match_view"
+          ]
+        },
+        "concept-filter-to-sql": {
+          "rank": 7,
+          "file_rank": 4,
+          "top": [
+            "django/db/models/query.py:1518-1533 django.db.models.query.QuerySet.complex_filter",
+            "django/db/models/query_utils.py:444-494 django.db.models.query_utils.FilteredRelation",
+            "django/db/models/query_utils.py:493-494 django.db.models.query_utils.FilteredRelation.as_sql"
+          ]
+        },
+        "concept-detect-model-changes": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "django/db/migrations/autodetector.py:42-1963 django.db.migrations.autodetector.MigrationAutodetector",
+            "django/db/backends/base/introspection.py:80-89 django.db.backends.base.introspection.BaseDatabaseIntrospection.get_migratable_models",
+            "django/db/utils.py:275-278 django.db.utils.ConnectionRouter.get_migratable_models"
+          ]
+        },
+        "concept-password-check": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:36-69 django.contrib.auth.hashers.verify_password",
+            "django/contrib/auth/base_user.py:100-112 django.contrib.auth.base_user.AbstractBaseUser.check_password",
+            "django/contrib/auth/handlers/modwsgi.py:7-26 django.contrib.auth.handlers.modwsgi.check_password"
+          ]
+        },
+        "concept-form-validation": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/forms/forms.py:324-339 django.forms.forms.BaseForm.full_clean",
+            "django/forms/formsets.py:43-49 django.forms.formsets.ManagementForm.clean",
+            "tests/forms_tests/tests/test_forms.py:421-437 forms_tests.tests.test_forms.FormsTestCase.test_cleaned_data_only_fields"
+          ]
+        },
+        "concept-session-saved": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/sessions/middleware.py:22-77 django.contrib.sessions.middleware.SessionMiddleware.process_response",
+            "django/contrib/sessions/backends/signed_cookies.py:39-46 django.contrib.sessions.backends.signed_cookies.SessionStore.save",
+            "django/contrib/messages/storage/cookie.py:109-128 django.contrib.messages.storage.cookie.CookieStorage._update_cookie"
+          ]
+        },
+        "concept-upload-saved": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/core/files/uploadedfile.py:70-93 django.core.files.uploadedfile.TemporaryUploadedFile",
+            "django/core/files/uploadedfile.py:21-67 django.core.files.uploadedfile.UploadedFile",
+            "django/core/files/uploadedfile.py:96-124 django.core.files.uploadedfile.InMemoryUploadedFile"
+          ]
+        },
+        "concept-test-client": {
+          "rank": null,
+          "file_rank": 5,
+          "top": [
+            "tests/test_client/tests.py:1-1376 test_client.tests",
+            "django/test/testcases.py:1767-1773 django.test.testcases.LiveServerThread._create_server",
+            "django/test/testcases.py:1783-1858 django.test.testcases.LiveServerTestCase"
+          ]
+        },
+        "concept-template-variable": {
+          "rank": 3,
+          "file_rank": 2,
+          "top": [
+            "django/template/context.py:176-217 django.template.context.RenderContext",
+            "django/template/base.py:783-953 django.template.base.Variable",
+            "django/template/base.py:874-952 django.template.base.Variable._resolve_lookup"
+          ]
+        },
+        "concept-transaction-exit": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/transaction.py:224-308 django.db.transaction.Atomic.__exit__",
+            "django/db/backends/base/base.py:332-341 django.db.backends.base.base.BaseDatabaseWrapper.rollback",
+            "django/db/backends/base/base.py:502-510 django.db.backends.base.base.BaseDatabaseWrapper.set_rollback"
+          ]
+        },
+        "concept-signal-dispatch": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/dispatch/dispatcher.py:159-203 django.dispatch.dispatcher.Signal.send",
+            "django/dispatch/dispatcher.py:205-261 django.dispatch.dispatcher.Signal.asend",
+            "django/dispatch/dispatcher.py:155-157 django.dispatch.dispatcher.Signal.has_listeners"
+          ]
+        },
+        "concept-pagination": {
+          "rank": 3,
+          "file_rank": 1,
+          "top": [
+            "django/core/paginator.py:105-111 django.core.paginator.Paginator.count",
+            "tests/admin_changelist/tests.py:1665-1700 admin_changelist.tests.ChangeListTests.test_pagination_page_range",
+            "django/core/paginator.py:87-94 django.core.paginator.Paginator.page"
+          ]
+        },
+        "concept-admin-search": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/admin/views/main.py:308-346 django.contrib.admin.views.main.ChangeList.get_results",
+            "django/contrib/admin/templatetags/admin_list.py:484-494 django.contrib.admin.templatetags.admin_list.search_form",
+            "tests/admin_views/admin.py:777-789 admin_views.admin.PluggableSearchPersonAdmin.get_search_results"
+          ]
+        },
+        "concept-collectstatic": {
+          "rank": null,
+          "file_rank": 7,
+          "top": [
+            "django/contrib/staticfiles/finders.py:198-265 django.contrib.staticfiles.finders.AppDirectoriesFinder",
+            "django/views/static.py:71-100 django.views.static.directory_index",
+            "django/contrib/staticfiles/handlers.py:67-81 django.contrib.staticfiles.handlers.StaticFilesHandler"
+          ]
+        }
+      }
+    },
+    "hybrid + rerank": {
+      "median_seconds": 0.5221,
+      "overall": {
+        "questions": 36,
+        "recall": {
+          "1": 0.5833333333333334,
+          "5": 0.75,
+          "10": 0.9166666666666666
+        },
+        "mrr": 0.670326278659612,
+        "file_recall": {
+          "1": 0.6666666666666666,
+          "5": 0.8611111111111112,
+          "10": 0.9722222222222222
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 15,
+          "recall": {
+            "1": 0.13333333333333333,
+            "5": 0.4,
+            "10": 0.8
+          },
+          "mrr": 0.30322751322751323,
+          "file_recall": {
+            "1": 0.3333333333333333,
+            "5": 0.6666666666666666,
+            "10": 0.9333333333333333
+          }
+        },
+        "hard": {
+          "questions": 7,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "identifier": {
+          "questions": 8,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 6,
+          "recall": {
+            "1": 0.6666666666666666,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 0.7638888888888888,
+          "file_recall": {
+            "1": 0.6666666666666666,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "questions": {
+        "id-get-object-or-404": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/shortcuts.py:69-94 django.shortcuts.get_object_or_404",
+            "tests/get_object_or_404/__init__.py:1-1 get_object_or_404",
+            "tests/get_object_or_404/tests.py:10-86 get_object_or_404.tests.GetObjectOr404Tests.test_get_object_or_404"
+          ]
+        },
+        "id-jsonresponse": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:721-752 django.http.response.JsonResponse",
+            "tests/httpwrappers/tests.py:650-687 httpwrappers.tests.JsonResponseTests",
+            "tests/view_tests/tests/test_json.py:6-20 view_tests.tests.test_json.JsonResponseTests"
+          ]
+        },
+        "id-bulk-create": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query.py:745-825 django.db.models.query.QuerySet.bulk_create",
+            "tests/bulk_create/__init__.py:1-1 bulk_create",
+            "django/db/models/query.py:847-863 django.db.models.query.QuerySet.abulk_create"
+          ]
+        },
+        "id-paginator": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/paginator.py:27-178 django.core.paginator.Paginator",
+            "django/contrib/sitemaps/__init__.py:71-73 django.contrib.sitemaps.Sitemap.paginator",
+            "django/core/paginator.py:1-238 django.core.paginator"
+          ]
+        },
+        "id-slugify": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/utils/text.py:452-470 django.utils.text.slugify",
+            "django/template/defaultfilters.py:265-273 django.template.defaultfilters.slugify",
+            "tests/template_tests/filter_tests/test_slugify.py:9-33 template_tests.filter_tests.test_slugify.SlugifyTests"
+          ]
+        },
+        "id-csrfviewmiddleware": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/middleware/csrf.py:165-483 django.middleware.csrf.CsrfViewMiddleware",
+            "tests/csrf_tests/tests.py:1057-1339 csrf_tests.tests.CsrfViewMiddlewareTests",
+            "tests/csrf_tests/tests.py:215-1054 csrf_tests.tests.CsrfViewMiddlewareTestMixin"
+          ]
+        },
+        "id-check-password": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:72-83 django.contrib.auth.hashers.check_password",
+            "django/contrib/auth/handlers/modwsgi.py:7-26 django.contrib.auth.handlers.modwsgi.check_password",
+            "django/contrib/auth/models.py:569-572 django.contrib.auth.models.AnonymousUser.check_password"
+          ]
+        },
+        "id-migrationautodetector": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/migrations/autodetector.py:42-1963 django.db.migrations.autodetector.MigrationAutodetector",
+            "django/core/checks/commands.py:4-28 django.core.checks.commands.migrate_and_makemigrations_autodetector",
+            "django/db/migrations/autodetector.py:1-1963 django.db.migrations.autodetector"
+          ]
+        },
+        "hard-models-model": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/base.py:461-2092 django.db.models.base.Model",
+            "django/contrib/postgres/fields/array.py:50-53 django.contrib.postgres.fields.array.ArrayField.model",
+            "django/contrib/postgres/fields/ranges.py:68-75 django.contrib.postgres.fields.ranges.RangeField.model"
+          ]
+        },
+        "hard-http-redirect": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/http/response.py:655-657 django.http.response.HttpResponseRedirect",
+            "django/http/response.py:627-652 django.http.response.HttpResponseRedirectBase",
+            "tests/test_client/views.py:400-401 test_client.views.django_project_redirect"
+          ]
+        },
+        "hard-render-to-string-typo": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/template/loader.py:52-62 django.template.loader.render_to_string",
+            "django/template/engine.py:183-197 django.template.engine.Engine.render_to_string",
+            "tests/forms_tests/widget_tests/test_selectdatewidget.py:114-187 forms_tests.widget_tests.test_selectdatewidget.SelectDateWidgetTest.test_render_string"
+          ]
+        },
+        "hard-q": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/query_utils.py:39-197 django.db.models.query_utils.Q",
+            "tests/queries/test_q.py:21-293 queries.test_q.QTests",
+            "django/db/models/query_utils.py:52-57 django.db.models.query_utils.Q.__init__"
+          ]
+        },
+        "hard-f": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/expressions.py:875-920 django.db.models.expressions.F",
+            "django/utils/dateformat.py:221-223 django.utils.dateformat.DateFormat.F",
+            "tests/migrations/test_state.py:553-557 migrations.test_state.StateTests.test_render_project_dependencies.F"
+          ]
+        },
+        "hard-atomic": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/transaction.py:316-323 django.db.transaction.atomic",
+            "django/db/migrations/migration.py:53-53 django.db.migrations.migration.Migration.atomic",
+            "django/db/migrations/operations/base.py:40-40 django.db.migrations.operations.base.Operation.atomic"
+          ]
+        },
+        "hard-login-required-words": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/decorators.py:71-85 django.contrib.auth.decorators.login_required",
+            "tests/auth_tests/test_decorators.py:62-74 auth_tests.test_decorators.LoginRequiredTestCase.test_login_required",
+            "tests/auth_tests/test_decorators.py:76-83 auth_tests.test_decorators.LoginRequiredTestCase.test_login_required_next_url"
+          ]
+        },
+        "named-get-or-create": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "tests/generic_relations/tests.py:140-154 generic_relations.tests.GenericRelationsTests.test_generic_get_or_create_when_exists",
+            "tests/get_or_create/tests.py:92-153 get_or_create.tests.GetOrCreateTests.test_get_or_create_on_related_manager",
+            "django/db/models/query.py:936-959 django.db.models.query.QuerySet.get_or_create"
+          ]
+        },
+        "named-login-required": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "tests/auth_tests/test_mixins.py:220-239 auth_tests.test_mixins.LoginRequiredMixinTests.test_login_required",
+            "tests/auth_tests/test_decorators.py:85-109 auth_tests.test_decorators.LoginRequiredTestCase.test_login_required_async_view",
+            "django/contrib/auth/middleware.py:43-90 django.contrib.auth.middleware.LoginRequiredMiddleware"
+          ]
+        },
+        "named-make-password": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/auth/hashers.py:94-113 django.contrib.auth.hashers.make_password",
+            "tests/auth_tests/test_hashers.py:253-258 auth_tests.test_hashers.TestUtilsHashPass.test_unspecified_password",
+            "django/contrib/auth/hashers.py:28-33 django.contrib.auth.hashers.is_password_usable"
+          ]
+        },
+        "named-send-mail": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/mail/__init__.py:59-92 django.core.mail.send_mail",
+            "tests/mail/tests.py:1125-1170 mail.tests.MailTests.test_connection_arg",
+            "django/core/mail/__init__.py:1-159 django.core.mail"
+          ]
+        },
+        "named-cache-page": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/views/decorators/cache.py:10-28 django.views.decorators.cache.cache_page",
+            "tests/cache/tests.py:2620-2699 cache.tests.CacheMiddlewareTest.test_view_decorator",
+            "django/views/decorators/cache.py:63-84 django.views.decorators.cache.never_cache"
+          ]
+        },
+        "named-call-command": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/core/management/__init__.py:83-182 django.core.management.call_command",
+            "django/core/management/__init__.py:1-442 django.core.management",
+            "tests/user_commands/tests.py:56-455 user_commands.tests.CommandTests"
+          ]
+        },
+        "concept-csrf-compare": {
+          "rank": 9,
+          "file_rank": 8,
+          "top": [
+            "tests/csrf_tests/tests.py:358-376 csrf_tests.tests.CsrfViewMiddlewareTestMixin._check_bad_or_missing_token",
+            "tests/template_backends/test_dummy.py:85-99 template_backends.test_dummy.TemplateStringsTests.test_csrf_token",
+            "tests/csrf_tests/tests.py:449-457 csrf_tests.tests.CsrfViewMiddlewareTestMixin.test_csrf_token_in_header"
+          ]
+        },
+        "concept-url-matching": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "django/core/handlers/base.py:300-315 django.core.handlers.base.BaseHandler.resolve_request",
+            "django/views/debug.py:98-105 django.views.debug.get_caller",
+            "django/contrib/admin/sites.py:454-467 django.contrib.admin.sites.AdminSite.catch_all_view"
+          ]
+        },
+        "concept-filter-to-sql": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/db/models/sql/query.py:1460-1561 django.db.models.sql.query.Query.build_filter",
+            "django/db/models/query_utils.py:447-458 django.db.models.query_utils.FilteredRelation.__init__",
+            "django/db/models/fields/related.py:407-425 django.db.models.fields.related.RelatedField.get_reverse_related_filter"
+          ]
+        },
+        "concept-detect-model-changes": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "django/db/migrations/autodetector.py:42-1963 django.db.migrations.autodetector.MigrationAutodetector",
+            "tests/migrations/test_autodetector.py:2152-2167 migrations.test_autodetector.AutodetectorTests.test_renamed_referenced_m2m_model_case",
+            "tests/migrations/test_autodetector.py:1273-1283 migrations.test_autodetector.AutodetectorTests.test_new_model"
+          ]
+        },
+        "concept-password-check": {
+          "rank": 8,
+          "file_rank": 8,
+          "top": [
+            "tests/auth_tests/test_hashers.py:83-105 auth_tests.test_hashers.TestUtilsHashPass.test_pbkdf2",
+            "tests/auth_tests/test_hashers.py:50-61 auth_tests.test_hashers.TestUtilsHashPass.test_simple",
+            "django/contrib/auth/base_user.py:100-112 django.contrib.auth.base_user.AbstractBaseUser.check_password"
+          ]
+        },
+        "concept-form-validation": {
+          "rank": 7,
+          "file_rank": 6,
+          "top": [
+            "django/forms/formsets.py:396-462 django.forms.formsets.BaseFormSet.full_clean",
+            "tests/forms_tests/tests/test_forms.py:421-437 forms_tests.tests.test_forms.FormsTestCase.test_cleaned_data_only_fields",
+            "tests/forms_tests/field_tests/test_multivaluefield.py:201-213 forms_tests.field_tests.test_multivaluefield.MultiValueFieldTest.test_form_cleaned_data"
+          ]
+        },
+        "concept-session-saved": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/sessions_tests/tests.py:1181-1220 sessions_tests.tests.SessionMiddlewareTests.test_empty_session_saved",
+            "django/contrib/sessions/middleware.py:22-77 django.contrib.sessions.middleware.SessionMiddleware.process_response",
+            "django/contrib/messages/storage/cookie.py:109-128 django.contrib.messages.storage.cookie.CookieStorage._update_cookie"
+          ]
+        },
+        "concept-upload-saved": {
+          "rank": 10,
+          "file_rank": 10,
+          "top": [
+            "django/core/files/uploadedfile.py:70-93 django.core.files.uploadedfile.TemporaryUploadedFile",
+            "django/core/files/uploadedfile.py:132-136 django.core.files.uploadedfile.SimpleUploadedFile.__init__",
+            "django/core/files/uploadedfile.py:96-124 django.core.files.uploadedfile.InMemoryUploadedFile"
+          ]
+        },
+        "concept-test-client": {
+          "rank": 9,
+          "file_rank": 2,
+          "top": [
+            "tests/test_client/tests.py:1-1376 test_client.tests",
+            "django/test/client.py:1028-1394 django.test.client.Client",
+            "django/test/client.py:733-779 django.test.client.AsyncRequestFactory.generic"
+          ]
+        },
+        "concept-template-variable": {
+          "rank": 3,
+          "file_rank": 2,
+          "top": [
+            "django/template/context.py:176-217 django.template.context.RenderContext",
+            "django/template/base.py:783-953 django.template.base.Variable",
+            "django/template/base.py:874-952 django.template.base.Variable._resolve_lookup"
+          ]
+        },
+        "concept-transaction-exit": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "django/db/transaction.py:142-313 django.db.transaction.Atomic",
+            "django/db/transaction.py:224-308 django.db.transaction.Atomic.__exit__",
+            "django/db/backends/base/base.py:332-341 django.db.backends.base.base.BaseDatabaseWrapper.rollback"
+          ]
+        },
+        "concept-signal-dispatch": {
+          "rank": 8,
+          "file_rank": 1,
+          "top": [
+            "django/dispatch/dispatcher.py:25-469 django.dispatch.dispatcher.Signal",
+            "tests/dispatch/tests.py:206-215 dispatch.tests.DispatcherTests.test_has_listeners",
+            "django/dispatch/dispatcher.py:50-117 django.dispatch.dispatcher.Signal.connect"
+          ]
+        },
+        "concept-pagination": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "django/views/generic/list.py:53-79 django.views.generic.list.MultipleObjectMixin.paginate_queryset",
+            "django/core/paginator.py:27-178 django.core.paginator.Paginator",
+            "django/core/paginator.py:37-54 django.core.paginator.Paginator.__init__"
+          ]
+        },
+        "concept-admin-search": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "django/contrib/admin/views/main.py:537-598 django.contrib.admin.views.main.ChangeList.get_queryset",
+            "django/contrib/admin/views/main.py:308-346 django.contrib.admin.views.main.ChangeList.get_results",
+            "django/contrib/admin/templatetags/admin_list.py:1-544 django.contrib.admin.templatetags.admin_list"
+          ]
+        },
+        "concept-collectstatic": {
+          "rank": null,
+          "file_rank": 2,
+          "top": [
+            "django/contrib/staticfiles/finders.py:198-265 django.contrib.staticfiles.finders.AppDirectoriesFinder",
+            "django/contrib/staticfiles/management/commands/collectstatic.py:13-379 django.contrib.staticfiles.management.commands.collectstatic.Command",
+            "tests/staticfiles_tests/test_liveserver.py:71-78 staticfiles_tests.test_liveserver.StaticLiveServerView.test_collectstatic_emulation"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,170 @@
+# scripts/seed.py
+symbol    1-14 module seed
+symbol    7-10 function seed.main
+import    1 sys in seed
+import    3 shop.api :: ORDERS in seed
+import    4 shop.models :: Order in seed
+import    4 shop.models :: OrderLine in seed
+import    4 shop.models :: User in seed
+reference 8 call User in seed.main
+reference 9 call Order in seed.main
+reference 9 call OrderLine in seed.main
+reference 14 call main in seed
+reference 14 call sys.exit in seed
+
+# shop/__init__.py
+symbol    1-6 module shop
+symbol    6-6 variable shop.__all__
+import    3 .services.payment :: PaymentService in shop
+import    4 .services.pricing :: calculate_price in shop
+
+# shop/api.py
+symbol    1-27 module shop.api
+symbol    7-7 variable shop.api.ORDERS
+symbol    10-14 function shop.api.checkout
+symbol    17-21 function shop.api.make_app
+symbol    18-19 function shop.api.make_app.health
+symbol    24-27 function shop.api.refresh
+import    3 shop.auth.middleware :: AuthMiddleware in shop.api
+import    4 shop.models :: Order in shop.api
+import    4 shop.models :: User in shop.api
+import    5 shop.services.payment :: Gateway in shop.api
+import    5 shop.services.payment :: PaymentService in shop.api
+import    25 shop.auth.tokens :: create_access_token as issue in shop.api.refresh
+reference 13 call Gateway in shop.api.checkout
+reference 13 call PaymentService in shop.api.checkout
+reference 14 call service.charge in shop.api.checkout
+reference 21 call AuthMiddleware in shop.api.make_app
+reference 27 call issue in shop.api.refresh
+
+# shop/auth/__init__.py
+symbol    1-1 module shop.auth
+
+# shop/auth/middleware.py
+symbol    1-28 module shop.auth.middleware
+symbol    7-7 variable shop.auth.middleware.Handler
+symbol    10-28 class shop.auth.middleware.AuthMiddleware
+symbol    13-13 variable shop.auth.middleware.AuthMiddleware.header
+symbol    15-16 method shop.auth.middleware.AuthMiddleware.__init__
+symbol    18-24 method shop.auth.middleware.AuthMiddleware.process
+symbol    26-28 method shop.auth.middleware.AuthMiddleware._extract_token
+import    3 collections.abc :: Callable in shop.auth.middleware
+import    5 .tokens :: TokenError in shop.auth.middleware
+import    5 .tokens :: validate_access_token in shop.auth.middleware
+reference 19 call self._extract_token in shop.auth.middleware.AuthMiddleware.process
+reference 21 call validate_access_token in shop.auth.middleware.AuthMiddleware.process
+reference 24 call self.handler in shop.auth.middleware.AuthMiddleware.process
+reference 27 call ?.get in shop.auth.middleware.AuthMiddleware._extract_token
+reference 27 call request.get in shop.auth.middleware.AuthMiddleware._extract_token
+reference 28 call value.removeprefix in shop.auth.middleware.AuthMiddleware._extract_token
+
+# shop/auth/tokens.py
+symbol    1-40 module shop.auth.tokens
+symbol    10-11 class shop.auth.tokens.TokenError
+symbol    14-15 class shop.auth.tokens.TokenExpiredError
+symbol    18-20 function shop.auth.tokens._sign
+symbol    23-27 function shop.auth.tokens.create_access_token
+symbol    30-40 function shop.auth.tokens.validate_access_token
+import    3 hashlib in shop.auth.tokens
+import    4 hmac in shop.auth.tokens
+import    5 time in shop.auth.tokens
+import    7 shop :: config in shop.auth.tokens
+reference 10 inherit Exception in shop.auth.tokens.TokenError
+reference 14 inherit TokenError in shop.auth.tokens.TokenExpiredError
+reference 19 call config.SECRET_KEY.encode in shop.auth.tokens._sign
+reference 20 call ?.hexdigest in shop.auth.tokens._sign
+reference 20 call hmac.new in shop.auth.tokens._sign
+reference 20 call payload.encode in shop.auth.tokens._sign
+reference 25 call time.time in shop.auth.tokens.create_access_token
+reference 26 call int in shop.auth.tokens.create_access_token
+reference 27 call _sign in shop.auth.tokens.create_access_token
+reference 32 call token.rpartition in shop.auth.tokens.validate_access_token
+reference 33 call _sign in shop.auth.tokens.validate_access_token
+reference 33 call hmac.compare_digest in shop.auth.tokens.validate_access_token
+reference 34 call TokenError in shop.auth.tokens.validate_access_token
+reference 36 call payload.partition in shop.auth.tokens.validate_access_token
+reference 37 call time.time in shop.auth.tokens.validate_access_token
+reference 38 call int in shop.auth.tokens.validate_access_token
+reference 39 call TokenExpiredError in shop.auth.tokens.validate_access_token
+reference 40 call int in shop.auth.tokens.validate_access_token
+
+# shop/config.py
+symbol    1-7 module shop.config
+symbol    5-5 variable shop.config.SECRET_KEY
+symbol    6-6 variable shop.config.TOKEN_TTL_SECONDS
+symbol    7-7 variable shop.config.TAX_RATE
+import    3 os in shop.config
+reference 5 call os.environ.get in shop.config
+
+# shop/models.py
+symbol    1-31 module shop.models
+symbol    6-10 class shop.models.User
+symbol    8-8 variable shop.models.User.id
+symbol    9-9 variable shop.models.User.email
+symbol    10-10 variable shop.models.User.is_admin
+symbol    13-17 class shop.models.OrderLine
+symbol    15-15 variable shop.models.OrderLine.sku
+symbol    16-16 variable shop.models.OrderLine.unit_price
+symbol    17-17 variable shop.models.OrderLine.quantity
+symbol    20-31 class shop.models.Order
+symbol    24-24 variable shop.models.Order.id
+symbol    25-25 variable shop.models.Order.user
+symbol    26-26 variable shop.models.Order.lines
+symbol    27-27 variable shop.models.Order.coupon
+symbol    29-31 method shop.models.Order.is_empty
+import    3 dataclasses :: dataclass in shop.models
+import    3 dataclasses :: field in shop.models
+reference 6 decorator dataclass in shop.models.User
+reference 13 decorator dataclass in shop.models.OrderLine
+reference 20 decorator dataclass in shop.models.Order
+reference 26 call field in shop.models.Order
+reference 29 decorator property in shop.models.Order.is_empty
+
+# shop/services/__init__.py
+symbol    1-1 module shop.services
+
+# shop/services/base.py
+symbol    1-11 module shop.services.base
+symbol    4-11 class shop.services.base.BaseService
+symbol    7-8 method shop.services.base.BaseService.__init__
+symbol    10-11 method shop.services.base.BaseService.audit
+import    1 logging in shop.services.base
+reference 8 call logging.getLogger in shop.services.base.BaseService.__init__
+reference 8 call type in shop.services.base.BaseService.__init__
+reference 11 call self.log.info in shop.services.base.BaseService.audit
+
+# shop/services/payment.py
+symbol    1-39 module shop.services.payment
+symbol    11-12 class shop.services.payment.PaymentError
+symbol    15-34 class shop.services.payment.PaymentService
+symbol    18-20 method shop.services.payment.PaymentService.__init__
+symbol    22-29 method shop.services.payment.PaymentService.charge
+symbol    31-34 method shop.services.payment.PaymentService.supported_currencies
+symbol    37-39 class shop.services.payment.Gateway
+symbol    38-39 method shop.services.payment.Gateway.submit
+import    3 functools :: lru_cache in shop.services.payment
+import    5 shop.models :: Order in shop.services.payment
+import    7 .base :: BaseService in shop.services.payment
+import    8 .pricing :: calculate_price in shop.services.payment
+reference 11 inherit Exception in shop.services.payment.PaymentError
+reference 15 inherit BaseService in shop.services.payment.PaymentService
+reference 19 call super in shop.services.payment.PaymentService.__init__
+reference 19 call super().__init__ in shop.services.payment.PaymentService.__init__
+reference 25 call PaymentError in shop.services.payment.PaymentService.charge
+reference 26 call calculate_price in shop.services.payment.PaymentService.charge
+reference 27 call self.gateway.submit in shop.services.payment.PaymentService.charge
+reference 28 call self.audit in shop.services.payment.PaymentService.charge
+reference 31 decorator staticmethod in shop.services.payment.PaymentService.supported_currencies
+reference 32 decorator lru_cache in shop.services.payment.PaymentService.supported_currencies
+
+# shop/services/pricing.py
+symbol    1-28 module shop.services.pricing
+symbol    6-9 variable shop.services.pricing.COUPONS
+symbol    12-15 function shop.services.pricing.apply_discount
+symbol    18-28 function shop.services.pricing.calculate_price
+import    3 shop.config :: TAX_RATE in shop.services.pricing
+import    4 shop.models :: Order in shop.services.pricing
+reference 14 call COUPONS.get in shop.services.pricing.apply_discount
+reference 24 call sum in shop.services.pricing.calculate_price
+reference 25 call apply_discount in shop.services.pricing.calculate_price
+reference 28 call round in shop.services.pricing.calculate_price

@@ -1,0 +1,102 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    env:
+      # `uv run` would otherwise re-sync and pull in the model libraries skipped below.
+      UV_NO_SYNC: "1"
+
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: codesearch
+          POSTGRES_PASSWORD: codesearch
+          POSTGRES_DB: codesearch
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U codesearch -d codesearch"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+      qdrant:
+        image: qdrant/qdrant:v1.19.1
+        ports:
+          - 6333:6333
+      redis:
+        image: redis:8
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        # Without the model libraries (PyTorch): the tests use a fake embedder.
+        run: uv sync --locked --no-group models
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Check formatting
+        run: uv run ruff format --check .
+
+      - name: Type check
+        run: uv run mypy
+
+      - name: Unit tests
+        run: uv run pytest
+
+      - name: Integration tests
+        run: uv run pytest -m integration
+
+  image:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Build the image
+        # Without the model libraries: this checks that the image builds and
+        # starts, in a fraction of the time. The release workflow builds the full one.
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          build-args: MODELS=false
+          tags: codesearch:ci
+          load: true
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: The command line starts
+        run: docker run --rm codesearch:ci codesearch --help
+
+      - name: The API starts and serves the demo page
+        run: |
+          docker run --detach --name api --publish 8000:8000 codesearch:ci
+          for attempt in $(seq 1 30); do
+            curl --silent --fail http://localhost:8000/health && break
+            sleep 1
+          done
+          curl --silent --fail http://localhost:8000/ | grep --quiet "<title>Codebase Search</title>"
+          curl --silent --fail --output /dev/null http://localhost:8000/static/app.js
+          docker rm --force api

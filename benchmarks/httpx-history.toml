@@ -1,0 +1,100 @@
+# History benchmark for encode/httpx: questions about why and when something
+# changed, each answered by a pull request and the commit it was merged as.
+#
+# A question counts as answered when either of the two is found. The questions
+# are worded differently from the commit subjects on purpose; a question that
+# repeats the subject would only test keyword matching.
+
+repository = "https://github.com/encode/httpx"
+ref = "0.28.1"
+commit = "26d48e0634e6ee9cdc0533996db289ce4b430177"
+
+[[questions]]
+id = "history-cert-without-verify"
+category = "history"
+question = "Which change fixed client certificates being ignored when certificate verification is switched off?"
+expected = ["pull:3442", "commit:89599a9541af14bcf906fc4ed58ccbdf403802ba"]
+
+[[questions]]
+id = "history-at-sign-in-password"
+category = "history"
+question = "When did addresses with an at sign inside the password start being accepted?"
+expected = ["pull:2986", "commit:b471f01d668b9ef730e8843531b07b1c21b74c47"]
+
+[[questions]]
+id = "history-digest-cookies"
+category = "history"
+question = "Why are cookies sent again on the second request of digest authentication?"
+expected = ["pull:2846", "commit:88e84314378b31336027363af862619c519a4a3a"]
+
+[[questions]]
+id = "history-rfc3986-removed"
+category = "history"
+question = "Which pull request removed the dependency on the rfc3986 package?"
+expected = ["pull:2252", "commit:57daabf673705954afa94686c0002801c93d31f3"]
+
+[[questions]]
+id = "history-dict-content"
+category = "history"
+question = "Which commit made it an error to pass a dictionary as raw request content?"
+expected = ["pull:2495", "commit:a8dd079be7028b2bf4cdbbbc3a6793a5f78ecc85"]
+
+[[questions]]
+id = "history-brotlicffi"
+category = "history"
+question = "When was brotlicffi allowed as an alternative package for decoding brotli responses?"
+expected = ["pull:1618", "commit:d5143120d10f19cf2876179c9d80eaeac631bb52"]
+
+[[questions]]
+id = "history-default-ports"
+category = "history"
+question = "Which change made the default port be dropped for websocket and ftp addresses too?"
+expected = ["pull:1603", "commit:0a8b44e67d470239f9659b6c3127af990303491f"]
+
+[[questions]]
+id = "history-stream-closed-rename"
+category = "history"
+question = "Which commit renamed the exception for reading a response whose stream was already closed?"
+expected = ["pull:1584", "commit:9b8f5af7596ab2208375a4d26b5b585d51b82b01"]
+
+[[questions]]
+id = "history-header-case"
+category = "history"
+question = "When did the client start keeping header names in the capitalisation the user wrote?"
+expected = ["pull:1338", "commit:c725387b2deee4035bab43c564df0bbccaf99c52"]
+
+[[questions]]
+id = "history-zero-content-length"
+category = "history"
+question = "Why is a content length of zero sent on a POST that has no body?"
+expected = ["pull:995", "commit:7c8158a8520dfb922a059971718aa75e3f90214a"]
+
+[[questions]]
+id = "history-streaming-multipart"
+category = "history"
+question = "Which pull request made file uploads be streamed instead of read into memory first?"
+expected = ["pull:857", "commit:5829ecb648f4b53611ae7d6d9ae6df0babf2cfae"]
+
+[[questions]]
+id = "history-elapsed"
+category = "history"
+question = "Which change made the elapsed time of a response include reading the body?"
+expected = ["pull:692", "commit:6a1ee0eb97a373ff6d9ff3413f417b675914e489"]
+
+[[questions]]
+id = "history-wsgi-close"
+category = "history"
+question = "Which fix made sure the iterable returned by a WSGI application gets closed?"
+expected = ["pull:1830", "commit:0d3fcc74a56b32663ad97888eaea1315e28f78f4"]
+
+[[questions]]
+id = "history-base-url-slashes"
+category = "history"
+question = "Which commit fixed percent-encoded slashes being mangled when the client has a base address?"
+expected = ["pull:1407", "commit:9005bd5df6019580c696788b769ba0faeb9053e5"]
+
+[[questions]]
+id = "history-form-spaces"
+category = "history"
+question = "Which change made spaces in form values be sent as plus signs?"
+expected = ["pull:3373", "commit:ba2e51215e4e619540f2a24282b84ed8a738e6fd"]

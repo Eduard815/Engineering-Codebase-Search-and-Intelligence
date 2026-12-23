@@ -1,0 +1,153 @@
+# Backing services for local development. The API and workers run on the host
+# (uv run ...) so they can use the GPU directly.
+#
+#   docker compose up -d                       the backing services only
+#   docker compose --profile app up -d         also the API and a worker, in containers
+#   docker compose --profile tracing up -d     also Jaeger, to look at traces
+#
+# If a host port is already taken by another project, set POSTGRES_PORT,
+# QDRANT_PORT or REDIS_PORT in .env and point the matching CODESEARCH_*_URL at it.
+
+# Docker keeps what a container prints for ever unless told otherwise.
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+# The application in a container: the image of the Dockerfile, configured to
+# reach the other services by their name on the compose network.
+x-app: &app
+  logging: *logging
+  image: codesearch:local
+  build: .
+  profiles: [app]
+  environment:
+    CODESEARCH_DATABASE_URL: postgresql+psycopg://codesearch:codesearch@postgres:5432/codesearch
+    CODESEARCH_QDRANT_URL: http://qdrant:6333
+    CODESEARCH_REDIS_URL: redis://redis:6379/0
+    CODESEARCH_LLM_BASE_URL: http://ollama:11434/v1
+    CODESEARCH_LLM_MODEL: ${CODESEARCH_LLM_MODEL:-qwen2.5-coder:3b}
+    CODESEARCH_EMBEDDING_MODEL: ${CODESEARCH_EMBEDDING_MODEL:-Qwen/Qwen3-Embedding-0.6B}
+    CODESEARCH_RERANKER_MODEL: ${CODESEARCH_RERANKER_MODEL:-Alibaba-NLP/gte-reranker-modernbert-base}
+    CODESEARCH_GITHUB_WEBHOOK_SECRET: ${CODESEARCH_GITHUB_WEBHOOK_SECRET:-}
+    CODESEARCH_GITHUB_TOKEN: ${CODESEARCH_GITHUB_TOKEN:-}
+    CODESEARCH_API_KEY: ${CODESEARCH_API_KEY:-}
+    # http://jaeger:4318 together with `--profile tracing`; empty sends no traces.
+    CODESEARCH_OTLP_ENDPOINT: ${APP_OTLP_ENDPOINT:-}
+  volumes:
+    - repos_data:/data/repos
+    - models_data:/data/models
+
+services:
+  postgres:
+    logging: *logging
+    image: postgres:17
+    environment:
+      POSTGRES_USER: codesearch
+      POSTGRES_PASSWORD: codesearch
+      POSTGRES_DB: codesearch
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U codesearch -d codesearch"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  qdrant:
+    logging: *logging
+    image: qdrant/qdrant:v1.19.1
+    ports:
+      - "${QDRANT_PORT:-6333}:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  redis:
+    logging: *logging
+    image: redis:8
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Local language model that writes the answers. The GPU reservation needs an
+  # NVIDIA card and driver; delete the `deploy` block to run it on the CPU.
+  # Pull the model once: docker compose exec ollama ollama pull qwen2.5-coder:3b
+  ollama:
+    logging: *logging
+    image: ollama/ollama:0.35.1
+    environment:
+      # Tokens of prompt and answer the model can see at once. The default (4096)
+      # is too small for a question plus eight code chunks.
+      OLLAMA_CONTEXT_LENGTH: 8192
+    ports:
+      - "${OLLAMA_PORT:-11434}:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+
+  # Brings the database schema up to date, then exits. The API and the worker
+  # start only after it has succeeded.
+  migrate:
+    <<: *app
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  api:
+    <<: *app
+    ports:
+      - "${API_PORT:-8000}:8000"
+    depends_on: &app-needs
+      migrate:
+        condition: service_completed_successfully
+      redis:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+
+  # Runs the indexing jobs the API and the webhook queue. One at a time: the
+  # embedding model is loaded once and kept.
+  worker:
+    <<: *app
+    command: ["celery", "-A", "codesearch.worker", "worker", "--pool=solo", "--loglevel=info"]
+    depends_on: *app-needs
+
+  # Collects and shows traces: http://localhost:16686. Point the application at it
+  # with CODESEARCH_OTLP_ENDPOINT=http://localhost:4318 (on the host) or
+  # APP_OTLP_ENDPOINT=http://jaeger:4318 (the containers above).
+  jaeger:
+    logging: *logging
+    profiles: [tracing]
+    image: jaegertracing/jaeger:2.21.0
+    ports:
+      - "${JAEGER_PORT:-16686}:16686"
+      - "${OTLP_PORT:-4318}:4318"
+
+volumes:
+  postgres_data:
+  qdrant_data:
+  redis_data:
+  ollama_data:
+  repos_data:
+  models_data:

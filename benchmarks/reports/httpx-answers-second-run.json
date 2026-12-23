@@ -1,0 +1,1079 @@
+{
+  "repository": "https://github.com/encode/httpx",
+  "ref": "0.28.1",
+  "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177",
+  "details": {
+    "Language model": "qwen2.5-coder:3b",
+    "Embedding model": "Qwen/Qwen3-Embedding-0.6B",
+    "Reranker": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "Sources per question": "up to 8",
+    "Date": "2026-10-04"
+  },
+  "overall": {
+    "questions": 76,
+    "citation_accuracy": 0.8421052631578947,
+    "retrieval_ceiling": 1.0,
+    "abstention_rate": 0.0,
+    "rejected_citation_rate": 0.0,
+    "failed": 0,
+    "median_seconds": 3.44
+  },
+  "by_category": {
+    "concept": {
+      "questions": 28,
+      "citation_accuracy": 0.8214285714285714,
+      "retrieval_ceiling": 1.0,
+      "abstention_rate": 0.0,
+      "rejected_citation_rate": 0.0,
+      "failed": 0,
+      "median_seconds": 4.39
+    },
+    "docs": {
+      "questions": 10,
+      "citation_accuracy": 0.8,
+      "retrieval_ceiling": 1.0,
+      "abstention_rate": 0.0,
+      "rejected_citation_rate": 0.0,
+      "failed": 0,
+      "median_seconds": 2.86
+    },
+    "hard": {
+      "questions": 16,
+      "citation_accuracy": 0.9375,
+      "retrieval_ceiling": 1.0,
+      "abstention_rate": 0.0,
+      "rejected_citation_rate": 0.0,
+      "failed": 0,
+      "median_seconds": 2.85
+    },
+    "identifier": {
+      "questions": 12,
+      "citation_accuracy": 0.9166666666666666,
+      "retrieval_ceiling": 1.0,
+      "abstention_rate": 0.0,
+      "rejected_citation_rate": 0.0,
+      "failed": 0,
+      "median_seconds": 3.54
+    },
+    "named": {
+      "questions": 10,
+      "citation_accuracy": 0.7,
+      "retrieval_ceiling": 1.0,
+      "abstention_rate": 0.0,
+      "rejected_citation_rate": 0.0,
+      "failed": 0,
+      "median_seconds": 2.77
+    }
+  },
+  "answers": {
+    "id-asyncclient": {
+      "question": "AsyncClient",
+      "answer": "`AsyncClient` is an asynchronous HTTP client in the `httpx` library [1]. It supports connection pooling, HTTP/2, redirects, cookie persistence, and more [1]. It can be shared between tasks and is used for making asynchronous HTTP requests [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:1307-1541 httpx._client.AsyncClient"
+      ],
+      "rejected": [],
+      "seconds": 83.88
+    },
+    "id-digestauth": {
+      "question": "DigestAuth",
+      "answer": "`DigestAuth` is a class in the `httpx` library that implements HTTP digest authentication. It provides encryption and can be used over unencrypted `http` connections. It requires an additional round-trip in order to negotiate the authentication. [1][8]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+        "docs/advanced/authentication.md:29-41 Digest authentication"
+      ],
+      "rejected": [],
+      "seconds": 3.47
+    },
+    "id-raise-for-status": {
+      "question": "raise_for_status",
+      "answer": "`raise_for_status` is a method in the `httpx` library that checks the HTTP status code of a response. If the status code is not in the 2xx range, it raises an `HTTPStatusError` [1]. This method is used to handle errors in HTTP requests by checking the status code and raising an exception if necessary.",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:794-829 httpx._models.Response.raise_for_status"
+      ],
+      "rejected": [],
+      "seconds": 8.32
+    },
+    "id-create-ssl-context": {
+      "question": "create_ssl_context",
+      "answer": "`create_ssl_context` is a function in the `httpx` library that creates an SSL context for secure connections. It takes several parameters such as `verify`, `cert`, and `trust_env`. The function uses the `ssl` module to create a default SSL context based on the provided parameters. It handles different cases for `verify`, including using environment variables, deprecated options, and custom certificate files. The function also supports loading certificates and keys using the `load_cert_chain` method. [1]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_config.py:23-69 httpx._config.create_ssl_context"
+      ],
+      "rejected": [],
+      "seconds": 3.57
+    },
+    "id-httptransport-handle-request": {
+      "question": "HTTPTransport.handle_request",
+      "answer": "`HTTPTransport.handle_request` is a method in the `httpx._transports.default.HTTPTransport` class. It sends a single HTTP request and returns a response. The method takes a `Request` instance as the only argument and returns a `Response` instance. It handles the request by converting it to an `httpcore.Request` object, sending it using the `_pool.handle_request` method, and then converting the response back to a `Response` object. The method also ensures that the response stream is properly closed. [6]",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_transports/default.py:135-262 httpx._transports.default.HTTPTransport"
+      ],
+      "rejected": [],
+      "seconds": 3.5
+    },
+    "id-get-environment-proxies": {
+      "question": "get_environment_proxies",
+      "answer": "`get_environment_proxies` is a function that retrieves proxy information from the environment [1]. It uses `urllib.request.getproxies()` to get proxy settings and maps them to a dictionary [1]. The function handles different proxy schemes and excludes non-HTTP proxies [1]. It also processes the `no_proxy` environment variable to determine which URLs should not be proxied [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies"
+      ],
+      "rejected": [],
+      "seconds": 4.06
+    },
+    "id-queryparams": {
+      "question": "QueryParams",
+      "answer": "`QueryParams` is a class in the `httpx` library that represents URL query parameters as a multi-dict [1]. It provides methods to manipulate and access these parameters, such as `keys()`, `values()`, `items()`, and `get()`.",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_urls.py:420-641 httpx._urls.QueryParams"
+      ],
+      "rejected": [],
+      "seconds": 2.98
+    },
+    "id-linedecoder": {
+      "question": "LineDecoder",
+      "answer": "`LineDecoder` is a class in the `httpx._decoders` module that handles incrementally reading lines from text. It has the same behavior as the standard library's `splitlines` function but processes the input iteratively. [1]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder"
+      ],
+      "rejected": [],
+      "seconds": 2.48
+    },
+    "id-toomanyredirects": {
+      "question": "TooManyRedirects",
+      "answer": "`TooManyRedirects` is a class in `httpx._exceptions.py` [1]. It is raised when a client follows more redirects than the maximum allowed [2][3].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+        "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+        "tests/client/test_redirects.py:243-249 tests.client.test_redirects.test_async_too_many_redirects"
+      ],
+      "rejected": [],
+      "seconds": 2.12
+    },
+    "id-multipartstream": {
+      "question": "MultipartStream",
+      "answer": "`MultipartStream` is a class in the `httpx._multipart` module that represents a streaming multipart encoded form data request content. It implements both synchronous and asynchronous byte stream interfaces. The class is initialized with `data` and `files` arguments, and it generates a boundary for the multipart content. The `iter_chunks` method yields the content in chunks, and the `get_content_length` method returns the total content length. The class also provides methods to get headers and iterate over the content. [1][2]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_multipart.py:224-300 httpx._multipart.MultipartStream",
+        "httpx/_multipart.py:1-300 httpx._multipart"
+      ],
+      "rejected": [],
+      "seconds": 3.98
+    },
+    "id-urlparse-qualified": {
+      "question": "httpx._urlparse.urlparse",
+      "answer": "`httpx._urlparse.urlparse` is a function that parses a URL into its components [1]. It checks for valid URLs and raises an `InvalidURL` error if the URL is too long or contains non-printable ASCII characters [1]. The function handles various keyword arguments and ensures that components match valid regex patterns [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_urlparse.py:213-301 httpx._urlparse.urlparse"
+      ],
+      "rejected": [],
+      "seconds": 4.13
+    },
+    "id-wsgitransport": {
+      "question": "WSGITransport",
+      "answer": "`WSGITransport` is a custom transport class in the `httpx` library that handles sending requests directly to an WSGI application [1]. It can be used to create a client that communicates with an WSGI application directly, either by passing the WSGI application to the `Client` constructor or by setting up the transport instance explicitly [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_transports/wsgi.py:44-149 httpx._transports.wsgi.WSGITransport"
+      ],
+      "rejected": [],
+      "seconds": 3.0
+    },
+    "named-basicauth": {
+      "question": "Where is the BasicAuth class defined?",
+      "answer": "The BasicAuth class is defined in [3].",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_auth.py:1-348 httpx._auth"
+      ],
+      "rejected": [],
+      "seconds": 6.28
+    },
+    "named-encode-request": {
+      "question": "What does encode_request do?",
+      "answer": "encode_request handles encoding the given `content`, `data`, `files`, and `json`, returning a two-tuple of (<headers>, <stream>). [1]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_content.py:186-218 httpx._content.encode_request"
+      ],
+      "rejected": [],
+      "seconds": 2.77
+    },
+    "named-iter-lines": {
+      "question": "Show me the implementation of Response.iter_lines",
+      "answer": "The `iter_lines` method in `httpx._models.Response` is implemented in [1]. It uses `LineDecoder` to decode the response content and yields lines. The method handles both gzip, deflate, etc., and detects the content's string encoding.",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:926-933 httpx._models.Response.iter_lines"
+      ],
+      "rejected": [],
+      "seconds": 3.04
+    },
+    "named-urlpattern-matches": {
+      "question": "How does URLPattern decide whether a URL matches?",
+      "answer": "URLPattern matches a URL by comparing its scheme, host, and port with the pattern's corresponding components [1]. It uses regular expressions to handle wildcard and domain matching [5]. The `matches` method returns `True` if all components match or if the pattern is a wildcard [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_utils.py:192-203 httpx._utils.URLPattern.matches",
+        "httpx/_utils.py:162-190 httpx._utils.URLPattern.__init__"
+      ],
+      "rejected": [],
+      "seconds": 3.04
+    },
+    "named-default-max-redirects": {
+      "question": "What is the value of DEFAULT_MAX_REDIRECTS?",
+      "answer": "The value of DEFAULT_MAX_REDIRECTS is 20 [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_config.py:248-248 httpx._config.DEFAULT_MAX_REDIRECTS"
+      ],
+      "rejected": [],
+      "seconds": 2.51
+    },
+    "named-map-httpcore-exceptions": {
+      "question": "What does map_httpcore_exceptions raise?",
+      "answer": "map_httpcore_exceptions raises an exception if no mapped exception is found [2].",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "tests/test_exceptions.py:14-36 tests.test_exceptions.test_httpcore_all_exceptions_mapped"
+      ],
+      "rejected": [],
+      "seconds": 2.54
+    },
+    "named-timeout-constructor": {
+      "question": "What arguments does the Timeout constructor accept?",
+      "answer": "The Timeout constructor accepts the following arguments: timeout, connect, read, write, and pool [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_config.py:72-156 httpx._config.Timeout"
+      ],
+      "rejected": [],
+      "seconds": 2.19
+    },
+    "named-asgitransport": {
+      "question": "Where is ASGITransport implemented?",
+      "answer": "ASGITransport is implemented in `httpx/_transports/asgi.py` [1].",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_transports/asgi.py:1-187 httpx._transports.asgi"
+      ],
+      "rejected": [],
+      "seconds": 2.37
+    },
+    "named-normalize-path": {
+      "question": "What does the normalize_path function do with dot segments?",
+      "answer": "The normalize_path function drops \".\" and \"..\" segments from a URL path [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_urlparse.py:447-475 httpx._urlparse.normalize_path"
+      ],
+      "rejected": [],
+      "seconds": 2.78
+    },
+    "named-extract-cookies": {
+      "question": "Explain the Cookies.extract_cookies method",
+      "answer": "The Cookies.extract_cookies method loads any cookies based on the response `Set-Cookie` headers [1]. It uses the `extract_cookies` method of the `CookieJar` object [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:1101-1108 httpx._models.Cookies.extract_cookies"
+      ],
+      "rejected": [],
+      "seconds": 2.86
+    },
+    "concept-redirect-limit": {
+      "question": "Where does the client give up after following too many redirects?",
+      "answer": "The client raises `TooManyRedirects` [2][4] after following too many redirects [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+        "httpx/_client.py:964-999 httpx._client.Client._send_handling_redirects",
+        "httpx/_client.py:1679-1715 httpx._client.AsyncClient._send_handling_redirects"
+      ],
+      "rejected": [],
+      "seconds": 2.61
+    },
+    "concept-redirect-method": {
+      "question": "How is the HTTP method changed when following a 303 See Other response?",
+      "answer": "When following a 303 See Other response, the HTTP method is changed to \"GET\" [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:494-515 httpx._client.BaseClient._redirect_method"
+      ],
+      "rejected": [],
+      "seconds": 2.83
+    },
+    "concept-redirect-strip-auth": {
+      "question": "Which headers are dropped when a redirect points to a different origin?",
+      "answer": "The `Content-Length` and `Transfer-Encoding` headers are dropped when a redirect points to a different origin [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:546-571 httpx._client.BaseClient._redirect_headers"
+      ],
+      "rejected": [],
+      "seconds": 2.67
+    },
+    "concept-base-url-merge": {
+      "question": "How is a relative request path combined with the base address configured on the client?",
+      "answer": "A relative request path is combined with the base address configured on the client by using the `_merge_url` method in the `BaseClient` class [2]. This method appends the relative path to the base URL [2], ensuring that the base URL ends in a '/' separator [2] and that any leading '/' from the relative path is stripped [2].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:391-411 httpx._client.BaseClient._merge_url"
+      ],
+      "rejected": [],
+      "seconds": 6.42
+    },
+    "concept-env-proxies": {
+      "question": "Where are proxy settings read from environment variables?",
+      "answer": "Proxy settings are read from environment variables in `httpx._utils.get_environment_proxies` [5]. This function uses `urllib.request.getproxies()` to get proxy information from the environment [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies",
+        "docs/environment_variables.md:20-35 Environment Variables > Proxies > `HTTP_PROXY`, `HTTPS_PROXY`, `ALL_PROXY`"
+      ],
+      "rejected": [],
+      "seconds": 13.98
+    },
+    "concept-digest-hash": {
+      "question": "How is the response hash for digest authentication computed?",
+      "answer": "The response hash for digest authentication is computed by concatenating the following data and then hashing it: A1, nonce, HA2, nc_value, cnonce, and qop. The hash function used is determined by the algorithm specified in the challenge. If the algorithm ends with \"-sess\", the nonce and cnonce are also included in the hash. The result is then encoded as a hexadecimal string. [1][2]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+        "httpx/_auth.py:255-301 httpx._auth.DigestAuth._build_auth_header"
+      ],
+      "rejected": [],
+      "seconds": 6.99
+    },
+    "concept-challenge-parsing": {
+      "question": "Where is the WWW-Authenticate challenge from the server parsed?",
+      "answer": "The WWW-Authenticate challenge from the server is parsed in `httpx._auth.DigestAuth._parse_challenge` [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_auth.py:224-253 httpx._auth.DigestAuth._parse_challenge"
+      ],
+      "rejected": [],
+      "seconds": 6.65
+    },
+    "concept-basic-credentials": {
+      "question": "How are the username and password encoded into the Authorization header for basic authentication?",
+      "answer": "The username and password are encoded into the Authorization header for basic authentication by first joining them with a colon (`:`) and then encoding the result using base64. This is done in the `_build_auth_header` method of the `BasicAuth` class [2].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_auth.py:139-142 httpx._auth.BasicAuth._build_auth_header"
+      ],
+      "rejected": [],
+      "seconds": 4.36
+    },
+    "concept-transport-selection": {
+      "question": "How does the client pick which transport or proxy handles a given request address?",
+      "answer": "The client picks which transport or proxy handles a given request address by checking the mounts dictionary in `httpx.Client._transport_for_url`. It iterates over the mounts and checks if the URL matches any of the patterns. If a match is found, it returns the corresponding transport or proxy. If no match is found, it returns the default transport [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:760-769 httpx._client.Client._transport_for_url"
+      ],
+      "rejected": [],
+      "seconds": 7.23
+    },
+    "concept-text-encoding": {
+      "question": "How is the character set used to decode a response body into text determined?",
+      "answer": "The character set used to decode a response body into text is determined by the following priority:\n\n1. The encoding specified by the charset parameter in the Content-Type header [1].\n2. The encoding as determined by `default_encoding`, which may either be a string like \"utf-8\" indicating the encoding to use, or may be a callable which enables charset autodetection [1].\n3. If no charset information is included on the response, the default behavior is to assume \"utf-8\" encoding [1].",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/advanced/text-encodings.md:1-5 docs/advanced/text-encodings.md"
+      ],
+      "rejected": [],
+      "seconds": 8.08
+    },
+    "concept-error-status": {
+      "question": "What error is raised when a response comes back with a 4xx or 5xx status?",
+      "answer": "The `HTTPStatusError` is raised when a response comes back with a 4xx or 5xx status [6].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:794-829 httpx._models.Response.raise_for_status"
+      ],
+      "rejected": [],
+      "seconds": 5.01
+    },
+    "concept-gzip": {
+      "question": "How are gzip compressed response bodies decompressed?",
+      "answer": "Gzip compressed response bodies are decompressed using the `GZipDecoder` class in `httpx/_decoders.py` [6]. The `decode` method of `GZipDecoder` uses `zlib.decompressobj` with `zlib.MAX_WBITS | 16` to decompress the data [6].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_decoders.py:95-99 httpx._decoders.GZipDecoder.decode"
+      ],
+      "rejected": [],
+      "seconds": 4.41
+    },
+    "concept-multiple-encodings": {
+      "question": "What happens when a response was compressed with several encodings one after another?",
+      "answer": "When a response is compressed with several encodings one after another, the `MultiDecoder` class in `httpx/_decoders.py` is used to handle the case. The `MultiDecoder` class is initialized with a sequence of `ContentDecoder` objects, and it decodes the data by applying each decoder in sequence. This allows for the handling of multiple compression formats in a single response. [5]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_decoders.py:203-225 httpx._decoders.MultiDecoder"
+      ],
+      "rejected": [],
+      "seconds": 4.86
+    },
+    "concept-line-splitting": {
+      "question": "Where is streamed text split into lines when a line break falls between two chunks?",
+      "answer": "Streamed text is split into lines when a line break falls between two chunks in the `LineDecoder.decode` method [3]. This method handles the input iteratively and uses the `splitlines` method from the standard library to split the text into lines.",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_decoders.py:333-369 httpx._decoders.LineDecoder.decode"
+      ],
+      "rejected": [],
+      "seconds": 3.8
+    },
+    "concept-upload-content-type": {
+      "question": "How is the content type of an uploaded file guessed from its filename?",
+      "answer": "The content type of an uploaded file is guessed from its filename using the `_guess_content_type` function in `httpx._multipart._guess_content_type` [1]. If the filename is not provided or is empty, it defaults to \"application/octet-stream\" [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_multipart.py:45-53 httpx._multipart._guess_content_type"
+      ],
+      "rejected": [],
+      "seconds": 4.28
+    },
+    "concept-tls-verification": {
+      "question": "Where is TLS certificate verification configured for outgoing connections?",
+      "answer": "TLS certificate verification is configured for outgoing connections in the `verify` parameter of the `Client()` instance [1]. This parameter can be set to `True` to use the default CA bundle [1], or to an `SSLContext` instance [1].",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/advanced/ssl.md:19-58 Configuring client instances"
+      ],
+      "rejected": [],
+      "seconds": 3.75
+    },
+    "concept-exception-translation": {
+      "question": "How are errors from the underlying networking library turned into this library's own exception types?",
+      "answer": "Errors from the underlying networking library are turned into this library's own exception types by mapping them to the appropriate exception classes in the `_load_httpcore_exceptions` function [7]. This function uses a dictionary to map HTTPCore exceptions to the corresponding exceptions in the `httpx` library [7].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_transports/default.py:74-92 httpx._transports.default._load_httpcore_exceptions"
+      ],
+      "rejected": [],
+      "seconds": 3.19
+    },
+    "concept-mask-secrets": {
+      "question": "Where are credentials hidden when headers are printed or logged?",
+      "answer": "Credentials are hidden when headers are printed or logged in the `__repr__` method of the `Headers` class [7]. This is done by checking if the header key is in the `SENSITIVE_HEADERS` list and replacing the value with \"[secure]\" if it is [5].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:366-379 httpx._models.Headers.__repr__",
+        "httpx/_models.py:130-136 httpx._models._obfuscate_sensitive_headers"
+      ],
+      "rejected": [],
+      "seconds": 4.08
+    },
+    "concept-store-cookies": {
+      "question": "How do cookies set by a server response end up in the client's cookie jar?",
+      "answer": "Cookies set by a server response are loaded into the client's cookie jar using the `extract_cookies` method in `httpx._models.Cookies`. This method takes a `Response` object and uses `urllib_response` and `urllib_request` to extract cookies from the response headers and add them to the client's cookie jar [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:1101-1108 httpx._models.Cookies.extract_cookies"
+      ],
+      "rejected": [],
+      "seconds": 4.83
+    },
+    "concept-idna": {
+      "question": "Where are international domain names converted to their ASCII form?",
+      "answer": "International domain names are converted to their ASCII form in the `encode_host` function [4]. This function uses the `idna.encode` method to convert the host to ASCII, which is necessary for certain URL operations.",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_urlparse.py:348-392 httpx._urlparse.encode_host"
+      ],
+      "rejected": [],
+      "seconds": 4.71
+    },
+    "concept-json-body": {
+      "question": "How is a JSON request body serialized and which content type is sent with it?",
+      "answer": "A JSON request body is serialized using the `encode_json` function [1]. The content type sent with it is \"application/json\" [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_content.py:176-183 httpx._content.encode_json"
+      ],
+      "rejected": [],
+      "seconds": 3.54
+    },
+    "concept-callbacks": {
+      "question": "Where are the user's registered callbacks run before a request is sent and after a response arrives?",
+      "answer": "Users' registered callbacks are run before a request is sent and after a response arrives in the `httpx.Client` class. This is done through the `event_hooks` property, which allows you to set event hooks for the 'request' and 'response' events. The callbacks are executed in the order they are registered. [1]",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/advanced/event-hooks.md:1-65 docs/advanced/event-hooks.md"
+      ],
+      "rejected": [],
+      "seconds": 7.95
+    },
+    "concept-elapsed": {
+      "question": "How is the time between sending a request and finishing the response measured?",
+      "answer": "The time between sending a request and finishing the response is measured by the `elapsed` property of the `Response` object. This property is set in the `BoundAsyncStream` class when the response is closed, which is done in the `aclose` method [3].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:179-182 httpx._client.BoundAsyncStream.aclose"
+      ],
+      "rejected": [],
+      "seconds": 5.34
+    },
+    "concept-cli-download": {
+      "question": "How does the command line tool save a response body to a file?",
+      "answer": "The command line tool saves a response body to a file using the `--download` option [1]. This option specifies a file to which the response content will be written instead of being displayed.",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_main.py:313-485 httpx._main.main"
+      ],
+      "rejected": [],
+      "seconds": 5.58
+    },
+    "concept-in-process-wsgi": {
+      "question": "How is a Python web application called directly, without opening a network connection?",
+      "answer": "A Python web application can be called directly without opening a network connection using the WSGI protocol [2]. This is particularly useful for two main use-cases:\n\n* Using `httpx` as a client inside test cases.\n* Mocking out external services during tests or in dev or staging environments. [2]",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/advanced/transports.md:38-45 WSGI Transport"
+      ],
+      "rejected": [],
+      "seconds": 4.35
+    },
+    "concept-cookie-conflict": {
+      "question": "What happens when two cookies share a name but belong to different domains?",
+      "answer": "When two cookies share a name but belong to different domains, they are considered different cookies and can be retrieved individually using the `get` method [4]. If you attempt to retrieve a cookie by name without specifying a domain, it will raise a `CookieConflict` error [8].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:1143-1166 httpx._models.Cookies.get",
+        "httpx/_exceptions.py:280-288 httpx._exceptions.CookieConflict"
+      ],
+      "rejected": [],
+      "seconds": 3.31
+    },
+    "concept-default-port": {
+      "question": "Where is the port dropped from an address when it is the standard one for the scheme?",
+      "answer": "The port is dropped from an address when it is the standard one for the scheme in `normalize_port` [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_urlparse.py:395-419 httpx._urlparse.normalize_port"
+      ],
+      "rejected": [],
+      "seconds": 3.03
+    },
+    "concept-pagination-links": {
+      "question": "How are the next and previous page references in a response's Link header parsed?",
+      "answer": "The next and previous page references in a response's Link header are parsed by the `_parse_header_links` function [2]. This function splits the header value by commas and then by '<' to separate the URL and parameters. Each parameter is split by '=' to separate the key and value. The parsed links are stored in a list of dictionaries, where each dictionary contains the URL and any parameters [2][3].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:93-127 httpx._models._parse_header_links",
+        "tests/models/test_headers.py:217-219 tests.models.test_headers.test_parse_header_links_no_link"
+      ],
+      "rejected": [],
+      "seconds": 4.04
+    },
+    "hard-short-url": {
+      "question": "URL",
+      "answer": "`URL` is a class in the `httpx` library that represents a URL. It provides methods to access and manipulate the components of a URL, such as scheme, username, password, host, port, path, query, and fragment. It also handles normalization of these components, such as converting hostnames to lowercase and encoding them for internationalized domain names. [1]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_urls.py:15-417 httpx._urls.URL"
+      ],
+      "rejected": [],
+      "seconds": 3.59
+    },
+    "hard-short-codes": {
+      "question": "codes",
+      "answer": "`codes` is an enumeration class in the `httpx._status_codes` module [1]. It contains all HTTP status codes and their corresponding reason phrases [1]. The class is defined in `httpx/_status_codes.py` [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_status_codes.py:8-151 httpx._status_codes.codes"
+      ],
+      "rejected": [],
+      "seconds": 3.42
+    },
+    "hard-short-auth": {
+      "question": "Auth",
+      "answer": "`Auth` is a base class for all authentication schemes in the `httpx` library [1]. It provides methods for handling authentication flows, including synchronous and asynchronous versions [1][2].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_auth.py:22-110 httpx._auth.Auth",
+        "httpx/_client.py:272-281 httpx._client.BaseClient.auth"
+      ],
+      "rejected": [],
+      "seconds": 2.3
+    },
+    "hard-similar-client": {
+      "question": "Client",
+      "answer": "`Client` is an HTTP client class in the `httpx` library [1]. It provides methods for making HTTP requests and handling responses [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:594-826 httpx._client.Client"
+      ],
+      "rejected": [],
+      "seconds": 3.69
+    },
+    "hard-similar-timeout": {
+      "question": "Timeout",
+      "answer": "`Timeout` is a class in the `httpx` library that configures timeouts for HTTP requests. It allows setting different timeouts for various operations such as connect, read, write, and pool. The class has an `__init__` method to initialize the timeout settings and an `as_dict` method to convert the timeout settings into a dictionary. The `__eq__` method checks for equality between two `Timeout` objects, and the `__repr__` method provides a string representation of the timeout settings. [1]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_config.py:72-156 httpx._config.Timeout"
+      ],
+      "rejected": [],
+      "seconds": 4.33
+    },
+    "hard-reexport-client": {
+      "question": "httpx.Client",
+      "answer": "`httpx.Client` is an HTTP client class that supports connection pooling, HTTP/2, redirects, cookie persistence, etc. It can be shared between threads. It can be used to send HTTP requests and handle responses. [1]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:594-826 httpx._client.Client"
+      ],
+      "rejected": [],
+      "seconds": 2.09
+    },
+    "hard-reexport-get": {
+      "question": "httpx.get",
+      "answer": "`httpx.get` is a function that sends a `GET` request. It takes a URL as a parameter and returns a `Response` object [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_api.py:174-207 httpx._api.get"
+      ],
+      "rejected": [],
+      "seconds": 2.14
+    },
+    "hard-reexport-statuserror": {
+      "question": "httpx.HTTPStatusError",
+      "answer": "`httpx.HTTPStatusError` is a subclass of `httpx.HTTPError` [2]. It is raised when a response has an error HTTP status of 4xx or 5xx [2]. An expired token raises `TokenExpiredError` [2][4].",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_exceptions.py:74-104 httpx._exceptions.HTTPError",
+        "docs/quickstart.md:492-544 QuickStart > Exceptions"
+      ],
+      "rejected": [],
+      "seconds": 3.34
+    },
+    "hard-typo-raise-for-status": {
+      "question": "raise_for_staus",
+      "answer": "`raise_for_status` is a method in the `httpx` library that checks if the HTTP response status code is successful. If the status code is not successful, it raises an `HTTPStatusError` [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:794-829 httpx._models.Response.raise_for_status"
+      ],
+      "rejected": [],
+      "seconds": 3.49
+    },
+    "hard-typo-digestauth": {
+      "question": "DigestAuht",
+      "answer": "`DigestAuth` is a class in the `httpx` library that implements HTTP digest authentication. It provides encryption and can be used over unencrypted `http` connections. It requires an additional round-trip in order to negotiate the authentication. [1][2]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+        "tests/client/test_auth.py:38-84 tests.client.test_auth.DigestApp"
+      ],
+      "rejected": [],
+      "seconds": 3.32
+    },
+    "hard-lowercase-asyncclient": {
+      "question": "asyncclient",
+      "answer": "`asyncclient` is an asynchronous HTTP client for Python, designed for making HTTP requests efficiently. It supports connection pooling, HTTP/2, redirects, cookie persistence, and more. It can be shared between tasks and is used to send requests with various parameters such as authentication, headers, and timeouts. [1]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:1307-1541 httpx._client.AsyncClient"
+      ],
+      "rejected": [],
+      "seconds": 3.53
+    },
+    "hard-private-same-origin": {
+      "question": "_same_origin",
+      "answer": "`_same_origin` is a function in `httpx/_client.py` that checks if two URLs share the same origin [1]. It compares the scheme, host, and port of the URLs [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_client.py:83-91 httpx._client._same_origin"
+      ],
+      "rejected": [],
+      "seconds": 2.1
+    },
+    "hard-similar-headers-get": {
+      "question": "Headers.get",
+      "answer": "`Headers.get` is a method in the `httpx._models.Headers` class that returns a header value. If multiple occurrences of the header occur, it concatenates them together with commas. [1]",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:242-250 httpx._models.Headers.get"
+      ],
+      "rejected": [],
+      "seconds": 2.1
+    },
+    "hard-similar-aiter-lines": {
+      "question": "aiter_lines",
+      "answer": "`aiter_lines` is an asynchronous iterator method in `httpx._models.Response` that yields lines of text from the response content [1]. It uses a `LineDecoder` to decode the text into lines and yields each line. If the response content is not text, it raises a `TypeError` [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_models.py:1028-1035 httpx._models.Response.aiter_lines"
+      ],
+      "rejected": [],
+      "seconds": 2.37
+    },
+    "hard-constant-supported-decoders": {
+      "question": "SUPPORTED_DECODERS",
+      "answer": "`SUPPORTED_DECODERS` is a dictionary in `httpx._decoders.py` that maps content encoding names to their corresponding decoder classes [1]. It is used to determine which decoder to use for decoding the content based on the `Content-Encoding` header in the response [2][3].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_decoders.py:381-387 httpx._decoders.SUPPORTED_DECODERS",
+        "httpx/_decoders.py:1-393 httpx._decoders",
+        "httpx/_decoders.py:56-82 httpx._decoders.DeflateDecoder"
+      ],
+      "rejected": [],
+      "seconds": 2.25
+    },
+    "hard-words-byte-chunker": {
+      "question": "byte chunker",
+      "answer": "ByteChunker is a class in httpx._decoders that handles returning byte content in fixed-size chunks [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_decoders.py:228-264 httpx._decoders.ByteChunker"
+      ],
+      "rejected": [],
+      "seconds": 1.85
+    },
+    "docs-http2": {
+      "question": "How do I turn on HTTP/2 support?",
+      "answer": "To turn on HTTP/2 support, install the optional HTTP/2 dependencies using `pip install httpx[http2]` [2]. Then, instantiate a client with HTTP/2 support enabled using `client = httpx.AsyncClient(http2=True)` [2][4].",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/http2.md:54-68 HTTP/2 > Inspecting the HTTP version",
+        "README.md:90-104 Installation"
+      ],
+      "rejected": [],
+      "seconds": 3.06
+    },
+    "docs-disable-timeouts": {
+      "question": "How can I switch timeouts off completely?",
+      "answer": "You can disable timeouts completely by setting the `timeout` parameter to `None` [2][4].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/quickstart.md:448-467 QuickStart > Timeouts",
+        "tests/test_config.py:121-123 tests.test_config.test_timeout_from_none"
+      ],
+      "rejected": [],
+      "seconds": 1.89
+    },
+    "docs-client-certificate": {
+      "question": "How do I present a client certificate to the server?",
+      "answer": "To present a client certificate to the server, you can use the `load_cert_chain()` method of the `ssl.SSLContext` class [1]. This method requires the path to the client certificate file [1]. Optionally, you can also provide the path to the client key file and the password [1]. After setting up the SSL context, you can pass it to the `verify` parameter of the `httpx.Client` constructor [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/advanced/ssl.md:60-70 Client side certificates"
+      ],
+      "rejected": [],
+      "seconds": 3.27
+    },
+    "docs-no-proxy": {
+      "question": "Which environment variable makes some hosts bypass the proxy?",
+      "answer": "The `NO_PROXY` environment variable makes some hosts bypass the proxy [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/environment_variables.md:37-53 Environment Variables > Proxies > `NO_PROXY`"
+      ],
+      "rejected": [],
+      "seconds": 2.65
+    },
+    "docs-socks": {
+      "question": "How do I send requests through a SOCKS proxy?",
+      "answer": "To send requests through a SOCKS proxy, you need to install the `httpx[socks]` package using `pip` [1]. Then, configure a client to make requests via the SOCKS proxy using the `proxy` parameter [2]. For example, you can use:\n\n```python\nhttpx.Client(proxy='socks5://user:pass@host:port')\n```\n\nThis sets up an HTTP client that will use the specified SOCKS5 proxy for all requests.",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/advanced/proxies.md:68-83 SOCKS",
+        "httpx/_transports/default.py:280-359 httpx._transports.default.AsyncHTTPTransport.__init__"
+      ],
+      "rejected": [],
+      "seconds": 4.61
+    },
+    "docs-mocking": {
+      "question": "How can I test my code without making real network calls?",
+      "answer": "You can test your code without making real network calls by using `httpx.MockTransport` [1]. This allows you to map requests to pre-determined responses, which is useful during testing.",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/advanced/transports.md:246-269 Mock transports"
+      ],
+      "rejected": [],
+      "seconds": 2.89
+    },
+    "docs-requests-redirects": {
+      "question": "How does redirect behaviour differ from the requests library?",
+      "answer": "HTTPX does not follow redirects by default [1]. Unlike Requests, HTTPX prioritises a more explicit approach to redirects, in order to avoid code that unintentionally issues multiple requests as a result of misconfigured URLs [6].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/compatibility.md:8-26 Requests Compatibility Guide > Redirects",
+        "CHANGELOG.md:259-300 Changelog > 0.20.0 (13th October, 2021)"
+      ],
+      "rejected": [],
+      "seconds": 2.84
+    },
+    "docs-download-progress": {
+      "question": "How do I show a progress bar while downloading a large file?",
+      "answer": "To show a progress bar while downloading a large file, you can use response streaming and inspect the `response.num_bytes_downloaded` property [1]. An example using the `tqdm` library is provided in the documentation [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/advanced/clients.md:179-232 Monitoring download progress"
+      ],
+      "rejected": [],
+      "seconds": 2.83
+    },
+    "docs-trio": {
+      "question": "Can I use the async client with trio?",
+      "answer": "Yes, you can use the async client with trio [1].",
+      "error": null,
+      "cites_expected": true,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "docs/async.md:155-173 Async Support > Supported async environments > [Trio](https://github.com/python-trio/trio)"
+      ],
+      "rejected": [],
+      "seconds": 2.05
+    },
+    "docs-multipart-upload": {
+      "question": "How do I upload a file as multipart form data?",
+      "answer": "To upload a file as multipart form data, you can use the `files` parameter in the `httpx.Request` method. This parameter should be a dictionary where the keys are the names of the form fields and the values are either file-like objects or tuples containing the file name, file-like object, and MIME type. For example:\n\n```python\nfiles = {'upload-file': ('report.xls', open('report.xls', 'rb'), 'application/vnd.ms-excel')}\nr = httpx.post(\"https://httpbin.org/post\", files=files)\n```\n\nThis will send a multipart form with a file named `report.xls` and the MIME type `application/vnd.ms-excel`. [1]",
+      "error": null,
+      "cites_expected": false,
+      "shown_expected": true,
+      "abstained": false,
+      "cited": [
+        "httpx/_multipart.py:122-169 httpx._multipart.FileField.__init__"
+      ],
+      "rejected": [],
+      "seconds": 6.95
+    }
+  }
+}

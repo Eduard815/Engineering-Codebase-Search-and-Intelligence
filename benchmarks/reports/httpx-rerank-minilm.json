@@ -1,0 +1,3724 @@
+{
+  "repository": "https://github.com/encode/httpx",
+  "ref": "0.28.1",
+  "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177",
+  "details": {
+    "Embedding model": "Qwen/Qwen3-Embedding-0.6B",
+    "Reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "Date": "2026-10-06"
+  },
+  "modes": {
+    "symbol": {
+      "median_seconds": 0.0105,
+      "overall": {
+        "questions": 76,
+        "recall": {
+          "1": 0.4342105263157895,
+          "5": 0.4342105263157895,
+          "10": 0.4342105263157895
+        },
+        "mrr": 0.4342105263157895,
+        "file_recall": {
+          "1": 0.4342105263157895,
+          "5": 0.4342105263157895,
+          "10": 0.4342105263157895
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 28,
+          "recall": {
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.0
+          },
+          "mrr": 0.0,
+          "file_recall": {
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.0
+          }
+        },
+        "docs": {
+          "questions": 10,
+          "recall": {
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.0
+          },
+          "mrr": 0.0,
+          "file_recall": {
+            "1": 0.0,
+            "5": 0.0,
+            "10": 0.0
+          }
+        },
+        "hard": {
+          "questions": 16,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "identifier": {
+          "questions": 12,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 10,
+          "recall": {
+            "1": 0.5,
+            "5": 0.5,
+            "10": 0.5
+          },
+          "mrr": 0.5,
+          "file_recall": {
+            "1": 0.5,
+            "5": 0.5,
+            "10": 0.5
+          }
+        }
+      },
+      "questions": {
+        "id-asyncclient": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:1307-2019 httpx._client.AsyncClient",
+            "tests/client/test_async_client.py:1-375 tests.client.test_async_client",
+            "httpx/_client.py:594-1304 httpx._client.Client"
+          ]
+        },
+        "id-digestauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+            "tests/client/test_auth.py:413-456 tests.client.test_auth.test_digest_auth",
+            "tests/client/test_auth.py:38-84 tests.client.test_auth.DigestApp"
+          ]
+        },
+        "id-raise-for-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "id-create-ssl-context": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:23-69 httpx._config.create_ssl_context",
+            "httpx/_exceptions.py:366-379 httpx._exceptions.request_context",
+            "httpx/_status_codes.py:95-95 httpx._status_codes.codes.CREATED"
+          ]
+        },
+        "id-httptransport-handle-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/default.py:230-259 httpx._transports.default.HTTPTransport.handle_request",
+            "httpx/_transports/wsgi.py:91-149 httpx._transports.wsgi.WSGITransport.handle_request",
+            "httpx/_transports/base.py:26-59 httpx._transports.base.BaseTransport.handle_request"
+          ]
+        },
+        "id-get-environment-proxies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies",
+            "tests/test_utils.py:89-112 tests.test_utils.test_get_environment_proxies",
+            "tests/client/test_proxies.py:128-236 tests.client.test_proxies.test_proxies_environ"
+          ]
+        },
+        "id-queryparams": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urls.py:420-641 httpx._urls.QueryParams",
+            "tests/models/test_queryparams.py:6-50 tests.models.test_queryparams.test_queryparams",
+            "tests/client/test_queryparams.py:1-35 tests.client.test_queryparams"
+          ]
+        },
+        "id-linedecoder": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder",
+            "tests/test_decoders.py:303-314 tests.test_decoders.test_line_decoder_nl",
+            "tests/test_decoders.py:317-328 tests.test_decoders.test_line_decoder_cr"
+          ]
+        },
+        "id-toomanyredirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+            "tests/client/test_redirects.py:8-113 tests.client.test_redirects.redirects",
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects"
+          ]
+        },
+        "id-multipartstream": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:224-300 httpx._multipart.MultipartStream",
+            "httpx/_multipart.py:1-300 httpx._multipart",
+            "tests/test_multipart.py:16-41 tests.test_multipart.test_multipart"
+          ]
+        },
+        "id-urlparse-qualified": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:213-345 httpx._urlparse.urlparse",
+            "httpx/_urlparse.py:1-527 httpx._urlparse",
+            "tests/models/test_whatwg.py:22-52 tests.models.test_whatwg.test_urlparse"
+          ]
+        },
+        "id-wsgitransport": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/wsgi.py:44-149 httpx._transports.wsgi.WSGITransport",
+            "httpx/_transports/asgi.py:63-187 httpx._transports.asgi.ASGITransport",
+            "tests/client/test_client.py:233-250 tests.client.test_client.test_context_managed_transport.Transport"
+          ]
+        },
+        "named-basicauth": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "named-encode-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_content.py:186-218 httpx._content.encode_request",
+            "tests/models/test_responses.py:888-905 tests.models.test_responses.test_decode_error_with_request",
+            "httpx/_api.py:39-120 httpx._api.request"
+          ]
+        },
+        "named-iter-lines": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "named-urlpattern-matches": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "named-default-max-redirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:248-248 httpx._config.DEFAULT_MAX_REDIRECTS",
+            "tests/client/test_headers.py:284-293 tests.client.test_headers.test_is_not_https_redirect_if_not_default_ports"
+          ]
+        },
+        "named-map-httpcore-exceptions": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/default.py:95-118 httpx._transports.default.map_httpcore_exceptions",
+            "httpx/_transports/default.py:74-92 httpx._transports.default._load_httpcore_exceptions",
+            "tests/test_exceptions.py:14-36 tests.test_exceptions.test_httpcore_all_exceptions_mapped"
+          ]
+        },
+        "named-timeout-constructor": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "named-asgitransport": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/asgi.py:63-187 httpx._transports.asgi.ASGITransport",
+            "httpx/_transports/wsgi.py:44-149 httpx._transports.wsgi.WSGITransport",
+            "httpx/_status_codes.py:148-148 httpx._status_codes.codes.NOT_IMPLEMENTED"
+          ]
+        },
+        "named-normalize-path": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "named-extract-cookies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1101-1108 httpx._models.Cookies.extract_cookies"
+          ]
+        },
+        "concept-redirect-limit": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-redirect-method": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-redirect-strip-auth": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-base-url-merge": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-env-proxies": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/conftest.py:23-31 tests.conftest.ENVIRONMENT_VARIABLES"
+          ]
+        },
+        "concept-digest-hash": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-challenge-parsing": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-basic-credentials": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-transport-selection": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-text-encoding": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/models/test_responses.py:996-1015 tests.models.test_responses.test_response_decode_text_using_autodetect"
+          ]
+        },
+        "concept-error-status": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-gzip": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-multiple-encodings": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-line-splitting": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-upload-content-type": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-tls-verification": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-exception-translation": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-mask-secrets": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-store-cookies": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-idna": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-json-body": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-callbacks": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-elapsed": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-cli-download": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-in-process-wsgi": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-cookie-conflict": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-default-port": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "concept-pagination-links": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "hard-short-url": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urls.py:15-417 httpx._urls.URL",
+            "httpx/_models.py:628-633 httpx._models.Response.url",
+            "tests/conftest.py:225-228 tests.conftest.TestServer.url"
+          ]
+        },
+        "hard-short-codes": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_status_codes.py:8-157 httpx._status_codes.codes",
+            "httpx/_status_codes.py:1-162 httpx._status_codes",
+            "tests/test_status_codes.py:1-27 tests.test_status_codes"
+          ]
+        },
+        "hard-short-auth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:22-110 httpx._auth.Auth",
+            "httpx/_client.py:272-281 httpx._client.BaseClient.auth",
+            "httpx/_client.py:283-285 httpx._client.BaseClient.auth"
+          ]
+        },
+        "hard-similar-client": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:594-1304 httpx._client.Client",
+            "tests/client/__init__.py:1-1 tests.client",
+            "httpx/_client.py:125-136 httpx._client.ClientState"
+          ]
+        },
+        "hard-similar-timeout": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:72-156 httpx._config.Timeout",
+            "httpx/_client.py:257-259 httpx._client.BaseClient.timeout",
+            "httpx/_client.py:253-255 httpx._client.BaseClient.timeout"
+          ]
+        },
+        "hard-reexport-client": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:594-1304 httpx._client.Client",
+            "tests/client/__init__.py:1-1 tests.client",
+            "httpx/_client.py:1-2019 httpx._client"
+          ]
+        },
+        "hard-reexport-get": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_api.py:174-207 httpx._api.get",
+            "httpx/_client.py:1036-1063 httpx._client.Client.get",
+            "httpx/_models.py:1143-1166 httpx._models.Cookies.get"
+          ]
+        },
+        "hard-reexport-statuserror": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "httpx/_exceptions.py:74-104 httpx._exceptions.HTTPError",
+            "httpx/__init__.py:1-105 httpx"
+          ]
+        },
+        "hard-typo-raise-for-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "hard-typo-digestauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+            "tests/client/test_auth.py:38-84 tests.client.test_auth.DigestApp",
+            "httpx/_auth.py:260-261 httpx._auth.DigestAuth._build_auth_header.digest"
+          ]
+        },
+        "hard-lowercase-asyncclient": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:1307-2019 httpx._client.AsyncClient",
+            "tests/client/test_async_client.py:1-375 tests.client.test_async_client",
+            "httpx/_client.py:594-1304 httpx._client.Client"
+          ]
+        },
+        "hard-private-same-origin": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:83-91 httpx._client._same_origin",
+            "tests/client/test_headers.py:240-247 tests.client.test_headers.test_same_origin",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "hard-similar-headers-get": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:242-250 httpx._models.Headers.get",
+            "httpx/_multipart.py:287-292 httpx._multipart.MultipartStream.get_headers",
+            "httpx/_models.py:139-379 httpx._models.Headers"
+          ]
+        },
+        "hard-similar-aiter-lines": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1028-1035 httpx._models.Response.aiter_lines",
+            "tests/models/test_responses.py:671-681 tests.models.test_responses.test_aiter_lines",
+            "httpx/_models.py:926-933 httpx._models.Response.iter_lines"
+          ]
+        },
+        "hard-constant-supported-decoders": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:381-387 httpx._decoders.SUPPORTED_DECODERS",
+            "httpx/_decoders.py:1-393 httpx._decoders",
+            "tests/test_decoders.py:1-355 tests.test_decoders"
+          ]
+        },
+        "hard-words-byte-chunker": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:228-264 httpx._decoders.ByteChunker",
+            "httpx/_decoders.py:267-303 httpx._decoders.TextChunker",
+            "httpx/_multipart.py:258-263 httpx._multipart.MultipartStream.iter_chunks"
+          ]
+        },
+        "docs-http2": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "docs-disable-timeouts": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "docs-client-certificate": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "docs-no-proxy": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/conftest.py:23-31 tests.conftest.ENVIRONMENT_VARIABLES"
+          ]
+        },
+        "docs-socks": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "docs-mocking": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "docs-requests-redirects": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "docs-download-progress": {
+          "rank": null,
+          "file_rank": null,
+          "top": []
+        },
+        "docs-trio": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/client/test_async_client.py:1-375 tests.client.test_async_client"
+          ]
+        },
+        "docs-multipart-upload": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/test_content.py:298-342 tests.test_content.test_multipart_data_and_files_content",
+            "tests/test_multipart.py:124-149 tests.test_multipart.test_multipart_file_tuple",
+            "httpx/_content.py:152-157 httpx._content.encode_multipart_data"
+          ]
+        }
+      }
+    },
+    "keyword": {
+      "median_seconds": 0.0149,
+      "overall": {
+        "questions": 76,
+        "recall": {
+          "1": 0.35526315789473684,
+          "5": 0.5394736842105263,
+          "10": 0.6578947368421053
+        },
+        "mrr": 0.4338502506265664,
+        "file_recall": {
+          "1": 0.5131578947368421,
+          "5": 0.6973684210526315,
+          "10": 0.8289473684210527
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 28,
+          "recall": {
+            "1": 0.25,
+            "5": 0.35714285714285715,
+            "10": 0.6071428571428571
+          },
+          "mrr": 0.32750850340136056,
+          "file_recall": {
+            "1": 0.35714285714285715,
+            "5": 0.42857142857142855,
+            "10": 0.7142857142857143
+          }
+        },
+        "docs": {
+          "questions": 10,
+          "recall": {
+            "1": 0.5,
+            "5": 0.8,
+            "10": 0.9
+          },
+          "mrr": 0.6476190476190476,
+          "file_recall": {
+            "1": 0.7,
+            "5": 0.9,
+            "10": 1.0
+          }
+        },
+        "hard": {
+          "questions": 16,
+          "recall": {
+            "1": 0.3125,
+            "5": 0.4375,
+            "10": 0.4375
+          },
+          "mrr": 0.3375,
+          "file_recall": {
+            "1": 0.375,
+            "5": 0.6875,
+            "10": 0.75
+          }
+        },
+        "identifier": {
+          "questions": 12,
+          "recall": {
+            "1": 0.25,
+            "5": 0.5833333333333334,
+            "10": 0.6666666666666666
+          },
+          "mrr": 0.373015873015873,
+          "file_recall": {
+            "1": 0.75,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 10,
+          "recall": {
+            "1": 0.7,
+            "5": 0.9,
+            "10": 0.9
+          },
+          "mrr": 0.745,
+          "file_recall": {
+            "1": 0.7,
+            "5": 0.9,
+            "10": 0.9
+          }
+        }
+      },
+      "questions": {
+        "id-asyncclient": {
+          "rank": null,
+          "file_rank": 5,
+          "top": [
+            "docs/async.md:33-45 Async Support > API Differences > Making requests",
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`",
+            "docs/async.md:47-65 Async Support > API Differences > Opening and closing clients"
+          ]
+        },
+        "id-digestauth": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:187-191 httpx._auth.DigestAuth.__init__",
+            "httpx/_auth.py:329-340 httpx._auth.DigestAuth._resolve_qop",
+            "httpx/_auth.py:303-309 httpx._auth.DigestAuth._get_client_nonce"
+          ]
+        },
+        "id-raise-for-status": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "docs/quickstart.md:261-303 QuickStart > Response Status Codes",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status"
+          ]
+        },
+        "id-create-ssl-context": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:1-248 httpx._config",
+            "httpx/_config.py:23-69 httpx._config.create_ssl_context",
+            "tests/test_config.py:11-14 tests.test_config.test_load_ssl_config"
+          ]
+        },
+        "id-httptransport-handle-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/default.py:230-259 httpx._transports.default.HTTPTransport.handle_request",
+            "docs/advanced/transports.md:149-244 Custom transports",
+            "httpx/_transports/base.py:26-59 httpx._transports.base.BaseTransport.handle_request"
+          ]
+        },
+        "id-get-environment-proxies": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "tests/test_utils.py:89-112 tests.test_utils.test_get_environment_proxies",
+            "tests/test_utils.py:1-150 tests.test_utils",
+            "httpx/_client.py:239-251 httpx._client.BaseClient._get_proxy_map"
+          ]
+        },
+        "id-queryparams": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urls.py:582-598 httpx._urls.QueryParams.merge",
+            "tests/models/test_queryparams.py:6-50 tests.models.test_queryparams.test_queryparams",
+            "tests/models/test_queryparams.py:53-76 tests.models.test_queryparams.test_queryparam_types"
+          ]
+        },
+        "id-linedecoder": {
+          "rank": 3,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:329-331 httpx._decoders.LineDecoder.__init__",
+            "httpx/_decoders.py:371-378 httpx._decoders.LineDecoder.flush",
+            "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder"
+          ]
+        },
+        "id-toomanyredirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+            "tests/client/test_redirects.py:243-249 tests.client.test_redirects.test_async_too_many_redirects"
+          ]
+        },
+        "id-multipartstream": {
+          "rank": 7,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:294-296 httpx._multipart.MultipartStream.__iter__",
+            "httpx/_multipart.py:298-300 httpx._multipart.MultipartStream.__aiter__",
+            "httpx/_multipart.py:258-263 httpx._multipart.MultipartStream.iter_chunks"
+          ]
+        },
+        "id-urlparse-qualified": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:478-479 httpx._urlparse.PERCENT",
+            "httpx/_urlparse.py:158-210 httpx._urlparse.ParseResult",
+            "httpx/_urlparse.py:482-494 httpx._urlparse.percent_encoded"
+          ]
+        },
+        "id-wsgitransport": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/wsgi.py:44-149 httpx._transports.wsgi.WSGITransport",
+            "httpx/_transports/wsgi.py:77-89 httpx._transports.wsgi.WSGITransport.__init__",
+            "httpx/_transports/wsgi.py:1-149 httpx._transports.wsgi"
+          ]
+        },
+        "named-basicauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:126-142 httpx._auth.BasicAuth",
+            "docs/advanced/authentication.md:17-27 Basic authentication",
+            "httpx/_auth.py:132-133 httpx._auth.BasicAuth.__init__"
+          ]
+        },
+        "named-encode-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_content.py:186-218 httpx._content.encode_request",
+            "httpx/_content.py:1-240 httpx._content",
+            "httpx/_models.py:383-439 httpx._models.Request.__init__"
+          ]
+        },
+        "named-iter-lines": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/compatibility.md:129-146 Requests Compatibility Guide > Streaming responses",
+            "tests/test_decoders.py:331-343 tests.test_decoders.test_line_decoder_crnl",
+            "tests/test_decoders.py:303-314 tests.test_decoders.test_line_decoder_nl"
+          ]
+        },
+        "named-urlpattern-matches": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_utils.py:120-226 httpx._utils.URLPattern",
+            "httpx/_utils.py:192-203 httpx._utils.URLPattern.matches",
+            "tests/test_utils.py:115-134 tests.test_utils.test_url_matches"
+          ]
+        },
+        "named-default-max-redirects": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "httpx/_client.py:189-221 httpx._client.BaseClient.__init__",
+            "httpx/_client.py:639-716 httpx._client.Client.__init__",
+            "httpx/_client.py:1353-1430 httpx._client.AsyncClient.__init__"
+          ]
+        },
+        "named-map-httpcore-exceptions": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/default.py:95-118 httpx._transports.default.map_httpcore_exceptions",
+            "httpx/_transports/default.py:125-128 httpx._transports.default.ResponseStream.__iter__",
+            "httpx/_transports/default.py:269-272 httpx._transports.default.AsyncResponseStream.__aiter__"
+          ]
+        },
+        "named-timeout-constructor": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "httpx/_client.py:340-389 httpx._client.BaseClient.build_request",
+            "CHANGELOG.md:302-312 Changelog > 0.20.0 (13th October, 2021) > Changed",
+            "CHANGELOG.md:626-638 Changelog > 0.14.0 (August 7th, 2020) > Changed"
+          ]
+        },
+        "named-asgitransport": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/asgi.py:63-187 httpx._transports.asgi.ASGITransport",
+            "httpx/_transports/asgi.py:87-97 httpx._transports.asgi.ASGITransport.__init__",
+            "httpx/_transports/asgi.py:1-187 httpx._transports.asgi"
+          ]
+        },
+        "named-normalize-path": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:447-475 httpx._urlparse.normalize_path",
+            "httpx/_urlparse.py:299-345 httpx._urlparse.urlparse",
+            "httpx/_urlparse.py:128-527 httpx._urlparse"
+          ]
+        },
+        "named-extract-cookies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1101-1108 httpx._models.Cookies.extract_cookies",
+            "httpx/_models.py:834-839 httpx._models.Response.cookies",
+            "docs/api.md:144-161 Developer Interface > `Cookies`"
+          ]
+        },
+        "concept-redirect-limit": {
+          "rank": 7,
+          "file_rank": 7,
+          "top": [
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+            "tests/client/test_redirects.py:243-249 tests.client.test_redirects.test_async_too_many_redirects",
+            "tests/client/test_redirects.py:260-263 tests.client.test_redirects.test_redirect_loop"
+          ]
+        },
+        "concept-redirect-method": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status",
+            "tests/client/test_redirects.py:140-151 tests.client.test_redirects.test_next_request",
+            "tests/client/test_redirects.py:154-166 tests.client.test_redirects.test_async_next_request"
+          ]
+        },
+        "concept-redirect-strip-auth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:546-571 httpx._client.BaseClient._redirect_headers",
+            "CHANGELOG.md:1042-1049 Changelog > 0.7.3 (September 20, 2019) > Fixed",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "concept-base-url-merge": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:391-411 httpx._client.BaseClient._merge_url",
+            "tests/client/test_client.py:204-207 tests.client.test_client.test_merge_relative_url_with_path",
+            "tests/client/test_client.py:216-219 tests.client.test_client.test_merge_relative_url_with_path_including_colon"
+          ]
+        },
+        "concept-env-proxies": {
+          "rank": 8,
+          "file_rank": 8,
+          "top": [
+            "docs/advanced/transports.md:448-454 Mounting transports > Environment variables",
+            "CHANGELOG.md:640-652 Changelog > 0.14.0 (August 7th, 2020) > Fixed",
+            "docs/environment_variables.md:1-9 Environment Variables"
+          ]
+        },
+        "concept-digest-hash": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/advanced/authentication.md:29-41 Digest authentication",
+            "docs/quickstart.md:469-490 QuickStart > Authentication",
+            "tests/client/test_auth.py:413-456 tests.client.test_auth.test_digest_auth"
+          ]
+        },
+        "concept-challenge-parsing": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:193-222 httpx._auth.DigestAuth.auth_flow",
+            "httpx/_auth.py:224-253 httpx._auth.DigestAuth._parse_challenge",
+            "tests/client/test_auth.py:59-84 tests.client.test_auth.DigestApp.challenge_send"
+          ]
+        },
+        "concept-basic-credentials": {
+          "rank": null,
+          "file_rank": 3,
+          "top": [
+            "docs/advanced/authentication.md:17-27 Basic authentication",
+            "CHANGELOG.md:1002-1005 Changelog > 0.7.5 (October 10, 2019) > Fixed",
+            "httpx/_auth.py:157-167 httpx._auth.NetRCAuth.auth_flow"
+          ]
+        },
+        "concept-transport-selection": {
+          "rank": 7,
+          "file_rank": 7,
+          "top": [
+            "docs/advanced/transports.md:271-332 Mounting transports",
+            "docs/advanced/transports.md:149-244 Custom transports",
+            "docs/advanced/transports.md:5-36 HTTP Transport"
+          ]
+        },
+        "concept-text-encoding": {
+          "rank": 6,
+          "file_rank": 6,
+          "top": [
+            "docs/advanced/text-encodings.md:1-5 docs/advanced/text-encodings.md",
+            "docs/advanced/text-encodings.md:41-75 Using auto-detection",
+            "docs/quickstart.md:58-90 QuickStart > Response Content"
+          ]
+        },
+        "concept-error-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "docs/quickstart.md:492-544 QuickStart > Exceptions",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "concept-gzip": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/test_decoders.py:33-48 tests.test_decoders.test_zlib",
+            "tests/test_decoders.py:14-30 tests.test_decoders.test_deflate",
+            "tests/test_decoders.py:144-161 tests.test_decoders.test_multi"
+          ]
+        },
+        "concept-multiple-encodings": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "docs/advanced/text-encodings.md:41-75 Using auto-detection",
+            "docs/advanced/text-encodings.md:1-5 docs/advanced/text-encodings.md",
+            "docs/advanced/text-encodings.md:25-39 Using an explicit encoding"
+          ]
+        },
+        "concept-line-splitting": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:333-369 httpx._decoders.LineDecoder.decode",
+            "docs/advanced/text-encodings.md:1-5 docs/advanced/text-encodings.md",
+            "httpx/_models.py:926-933 httpx._models.Response.iter_lines"
+          ]
+        },
+        "concept-upload-content-type": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:122-169 httpx._multipart.FileField.__init__",
+            "docs/advanced/clients.md:266-324 Multipart file encoding",
+            "tests/test_multipart.py:178-205 tests.test_multipart.test_multipart_headers_include_content_type"
+          ]
+        },
+        "concept-tls-verification": {
+          "rank": 8,
+          "file_rank": 8,
+          "top": [
+            "docs/advanced/ssl.md:19-58 Configuring client instances",
+            "docs/advanced/ssl.md:3-17 Enabling and disabling verification",
+            "docs/contributing.md:182-232 Contributing > Development proxy setup"
+          ]
+        },
+        "concept-exception-translation": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "docs/index.md:105-126 Dependencies",
+            "docs/compatibility.md:210-214 Requests Compatibility Guide > Networking layer",
+            "README.md:122-147 Dependencies"
+          ]
+        },
+        "concept-mask-secrets": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "CHANGELOG.md:1002-1005 Changelog > 0.7.5 (October 10, 2019) > Fixed",
+            "httpx/_auth.py:157-167 httpx._auth.NetRCAuth.auth_flow",
+            "httpx/_config.py:202-224 httpx._config.Proxy.__init__"
+          ]
+        },
+        "concept-store-cookies": {
+          "rank": 7,
+          "file_rank": 6,
+          "top": [
+            "tests/models/test_cookies.py:55-77 tests.models.test_cookies.test_multiple_set_cookie",
+            "tests/client/test_cookies.py:49-83 tests.client.test_cookies.test_set_cookie_with_cookiejar",
+            "tests/client/test_cookies.py:86-120 tests.client.test_cookies.test_setting_client_cookies_to_cookiejar"
+          ]
+        },
+        "concept-idna": {
+          "rank": 8,
+          "file_rank": 8,
+          "top": [
+            "docs/quickstart.md:384-413 QuickStart > Cookies",
+            "docs/code_of_conduct.md:7-19 Code of Conduct > Our Community",
+            "httpx/_urls.py:425-461 httpx._urls.QueryParams.__init__"
+          ]
+        },
+        "concept-json-body": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "httpx/_main.py:313-485 httpx._main.main",
+            "httpx/_models.py:383-439 httpx._models.Request.__init__",
+            "tests/models/test_requests.py:78-86 tests.models.test_requests.test_read_and_stream_data"
+          ]
+        },
+        "concept-callbacks": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "docs/advanced/event-hooks.md:1-65 docs/advanced/event-hooks.md",
+            "docs/compatibility.md:222-228 Requests Compatibility Guide > Event Hooks",
+            "docs/http2.md:1-17 HTTP/2"
+          ]
+        },
+        "concept-elapsed": {
+          "rank": null,
+          "file_rank": 8,
+          "top": [
+            "docs/api.md:51-88 Developer Interface > `Response`",
+            "docs/advanced/proxies.md:52-62 Proxy mechanisms > FORWARD vs TUNNEL",
+            "CHANGELOG.md:259-300 Changelog > 0.20.0 (13th October, 2021)"
+          ]
+        },
+        "concept-cli-download": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "httpx/_main.py:313-485 httpx._main.main",
+            "tests/test_decoders.py:33-48 tests.test_decoders.test_zlib",
+            "tests/test_decoders.py:14-30 tests.test_decoders.test_deflate"
+          ]
+        },
+        "concept-in-process-wsgi": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "docs/advanced/extensions.md:204-242 Extensions > Response Extensions > `\"network_stream\"`",
+            "docs/advanced/transports.md:38-45 WSGI Transport",
+            "docs/advanced/transports.md:86-93 ASGI Transport"
+          ]
+        },
+        "concept-cookie-conflict": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:280-288 httpx._exceptions.CookieConflict",
+            "docs/index.md:64-92 Features",
+            "README.md:59-88 Features"
+          ]
+        },
+        "concept-default-port": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:1-130 httpx._urlparse",
+            "httpx/_urlparse.py:395-419 httpx._urlparse.normalize_port",
+            "httpx/_urlparse.py:128-527 httpx._urlparse"
+          ]
+        },
+        "concept-pagination-links": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:841-853 httpx._models.Response.links",
+            "httpx/_models.py:93-127 httpx._models._parse_header_links",
+            "httpx/_client.py:517-544 httpx._client.BaseClient._redirect_url"
+          ]
+        },
+        "hard-short-url": {
+          "rank": null,
+          "file_rank": 4,
+          "top": [
+            "tests/models/test_url.py:643-660 tests.models.test_url.test_url_copywith_raw_path",
+            "tests/models/test_url.py:502-554 tests.models.test_url.test_url_join_rfc3986",
+            "tests/models/test_url.py:8-21 tests.models.test_url.test_basic_url"
+          ]
+        },
+        "hard-short-codes": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "httpx/_status_codes.py:1-162 httpx._status_codes",
+            "httpx/_status_codes.py:59-64 httpx._status_codes.codes.is_redirect",
+            "httpx/_status_codes.py:45-50 httpx._status_codes.codes.is_informational"
+          ]
+        },
+        "hard-short-auth": {
+          "rank": null,
+          "file_rank": 7,
+          "top": [
+            "httpx/_client.py:445-455 httpx._client.BaseClient._build_auth",
+            "tests/client/test_auth.py:1-772 tests.client.test_auth",
+            "tests/client/test_auth.py:490-501 tests.client.test_auth.test_digest_auth_qop_including_spaces_and_auth_returns_auth"
+          ]
+        },
+        "hard-similar-client": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/client/test_queryparams.py:14-22 tests.client.test_queryparams.test_client_queryparams_string",
+            "tests/client/test_client.py:326-333 tests.client.test_client.test_client_closed_state_using_with_block",
+            "tests/client/test_client.py:305-323 tests.client.test_client.test_client_closed_state_using_implicit_open"
+          ]
+        },
+        "hard-similar-timeout": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "tests/test_config.py:156-161 tests.test_config.test_timeout_repr",
+            "tests/client/test_properties.py:41-51 tests.client.test_properties.test_client_timeout",
+            "httpx/_client.py:257-259 httpx._client.BaseClient.timeout"
+          ]
+        },
+        "hard-reexport-client": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/client/test_queryparams.py:14-22 tests.client.test_queryparams.test_client_queryparams_string",
+            "tests/client/test_client.py:367-369 tests.client.test_client.unmounted",
+            "tests/client/test_client.py:372-374 tests.client.test_client.mounted"
+          ]
+        },
+        "hard-reexport-get": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "docs/quickstart.md:1-30 QuickStart",
+            "docs/environment_variables.md:37-53 Environment Variables > Proxies > `NO_PROXY`",
+            "tests/models/test_queryparams.py:6-50 tests.models.test_queryparams.test_queryparams"
+          ]
+        },
+        "hard-reexport-statuserror": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "httpx/_exceptions.py:265-268 httpx._exceptions.HTTPStatusError.__init__",
+            "docs/quickstart.md:492-544 QuickStart > Exceptions"
+          ]
+        },
+        "hard-typo-raise-for-status": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/quickstart.md:261-303 QuickStart > Response Status Codes",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status",
+            "tests/client/test_async_client.py:114-127 tests.client.test_async_client.test_raise_for_status"
+          ]
+        },
+        "hard-typo-digestauth": {
+          "rank": null,
+          "file_rank": 4,
+          "top": [
+            "tests/client/test_auth.py:459-487 tests.client.test_auth.test_digest_auth_no_specified_qop",
+            "tests/client/test_auth.py:413-456 tests.client.test_auth.test_digest_auth",
+            "tests/test_auth.py:1-308 tests.test_auth"
+          ]
+        },
+        "hard-lowercase-asyncclient": {
+          "rank": null,
+          "file_rank": 3,
+          "top": [
+            "docs/async.md:33-45 Async Support > API Differences > Making requests",
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`",
+            "httpx/_client.py:1978-1988 httpx._client.AsyncClient.aclose"
+          ]
+        },
+        "hard-private-same-origin": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:83-91 httpx._client._same_origin",
+            "httpx/_client.py:546-571 httpx._client.BaseClient._redirect_headers",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "hard-similar-headers-get": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/models/test_headers.py:158-166 tests.models.test_headers.test_multiple_headers",
+            "tests/client/test_headers.py:260-269 tests.client.test_headers.test_is_https_redirect",
+            "tests/client/test_headers.py:272-281 tests.client.test_headers.test_is_not_https_redirect"
+          ]
+        },
+        "hard-similar-aiter-lines": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1028-1035 httpx._models.Response.aiter_lines",
+            "tests/models/test_responses.py:671-681 tests.models.test_responses.test_aiter_lines",
+            "docs/api.md:51-88 Developer Interface > `Response`"
+          ]
+        },
+        "hard-constant-supported-decoders": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:1-393 httpx._decoders",
+            "httpx/_models.py:699-722 httpx._models.Response._get_content_decoder",
+            "httpx/_client.py:1-2019 httpx._client"
+          ]
+        },
+        "hard-words-byte-chunker": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:228-264 httpx._decoders.ByteChunker",
+            "httpx/_decoders.py:260-264 httpx._decoders.ByteChunker.flush",
+            "httpx/_decoders.py:233-235 httpx._decoders.ByteChunker.__init__"
+          ]
+        },
+        "docs-http2": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "docs/compatibility.md:178-190 Requests Compatibility Guide > Request body on HTTP methods",
+            "docs/http2.md:19-52 HTTP/2 > Enabling HTTP/2",
+            "httpx/_client.py:494-515 httpx._client.BaseClient._redirect_method"
+          ]
+        },
+        "docs-disable-timeouts": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/quickstart.md:448-467 QuickStart > Timeouts",
+            "docs/advanced/timeouts.md:6-28 Setting and disabling timeouts",
+            "docs/advanced/timeouts.md:30-39 Setting a default timeout on a client"
+          ]
+        },
+        "docs-client-certificate": {
+          "rank": null,
+          "file_rank": 6,
+          "top": [
+            "docs/contributing.md:182-232 Contributing > Development proxy setup",
+            ".github/CONTRIBUTING.md:180-236 Contributing > Development proxy setup",
+            "CHANGELOG.md:248-253 Changelog > 0.21.0 (15th November, 2021) > Added"
+          ]
+        },
+        "docs-no-proxy": {
+          "rank": 7,
+          "file_rank": 3,
+          "top": [
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies",
+            "CHANGELOG.md:126-133 Changelog > 0.24.1 (17th May, 2023) > Fixed",
+            "docs/advanced/transports.md:448-454 Mounting transports > Environment variables"
+          ]
+        },
+        "docs-socks": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/proxies.md:68-83 SOCKS",
+            "docs/advanced/transports.md:415-428 Mounting transports > No-proxy support",
+            "CHANGELOG.md:212-215 Changelog > 0.22.0 (26th January, 2022) > Added"
+          ]
+        },
+        "docs-mocking": {
+          "rank": 3,
+          "file_rank": 1,
+          "top": [
+            "docs/compatibility.md:8-26 Requests Compatibility Guide > Redirects",
+            "CHANGELOG.md:784-788 Changelog > 0.12.0 (March 9th, 2020) > Added",
+            "docs/advanced/transports.md:246-269 Mock transports"
+          ]
+        },
+        "docs-requests-redirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/compatibility.md:8-26 Requests Compatibility Guide > Redirects",
+            "docs/compatibility.md:48-68 Requests Compatibility Guide > Determining the next redirect request",
+            "CHANGELOG.md:137-142 Changelog > 0.24.0 (6th April, 2023) > Changed"
+          ]
+        },
+        "docs-download-progress": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/clients.md:234-264 Monitoring upload progress",
+            "docs/advanced/clients.md:179-232 Monitoring download progress",
+            "httpx/_main.py:251-270 httpx._main.download_response"
+          ]
+        },
+        "docs-trio": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/async.md:155-173 Async Support > Supported async environments > [Trio](https://github.com/python-trio/trio)",
+            "docs/async.md:176-190 Async Support > Supported async environments > [AnyIO](https://github.com/agronholm/anyio)",
+            "docs/async.md:131-136 Async Support > Supported async environments"
+          ]
+        },
+        "docs-multipart-upload": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/clients.md:266-324 Multipart file encoding",
+            "docs/quickstart.md:172-222 QuickStart > Sending Multipart File Uploads",
+            "tests/test_content.py:367-415 tests.test_content.test_multipart_multiple_files_single_input_content"
+          ]
+        }
+      }
+    },
+    "semantic": {
+      "median_seconds": 0.0598,
+      "overall": {
+        "questions": 76,
+        "recall": {
+          "1": 0.4605263157894737,
+          "5": 0.8289473684210527,
+          "10": 0.9210526315789473
+        },
+        "mrr": 0.5938961988304093,
+        "file_recall": {
+          "1": 0.5131578947368421,
+          "5": 0.9078947368421053,
+          "10": 0.9736842105263158
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 28,
+          "recall": {
+            "1": 0.2857142857142857,
+            "5": 0.75,
+            "10": 0.8928571428571429
+          },
+          "mrr": 0.4571428571428572,
+          "file_recall": {
+            "1": 0.32142857142857145,
+            "5": 0.8928571428571429,
+            "10": 0.9642857142857143
+          }
+        },
+        "docs": {
+          "questions": 10,
+          "recall": {
+            "1": 0.9,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 0.9333333333333333,
+          "file_recall": {
+            "1": 0.9,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "hard": {
+          "questions": 16,
+          "recall": {
+            "1": 0.3125,
+            "5": 0.75,
+            "10": 0.875
+          },
+          "mrr": 0.45850694444444445,
+          "file_recall": {
+            "1": 0.4375,
+            "5": 0.8125,
+            "10": 1.0
+          }
+        },
+        "identifier": {
+          "questions": 12,
+          "recall": {
+            "1": 0.4166666666666667,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 0.625,
+          "file_recall": {
+            "1": 0.5,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 10,
+          "recall": {
+            "1": 0.8,
+            "5": 0.8,
+            "10": 0.9
+          },
+          "mrr": 0.8166666666666667,
+          "file_recall": {
+            "1": 0.8,
+            "5": 0.9,
+            "10": 0.9
+          }
+        }
+      },
+      "questions": {
+        "id-asyncclient": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`",
+            "docs/async.md:13-26 Async Support > Making Async requests",
+            "httpx/_client.py:1307-1541 httpx._client.AsyncClient"
+          ]
+        },
+        "id-digestauth": {
+          "rank": 3,
+          "file_rank": 2,
+          "top": [
+            "docs/advanced/authentication.md:29-41 Digest authentication",
+            "httpx/_auth.py:187-191 httpx._auth.DigestAuth.__init__",
+            "httpx/_auth.py:175-340 httpx._auth.DigestAuth"
+          ]
+        },
+        "id-raise-for-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "id-create-ssl-context": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:23-69 httpx._config.create_ssl_context",
+            "tests/test_config.py:11-14 tests.test_config.test_load_ssl_config",
+            "tests/test_config.py:82-86 tests.test_config.test_SSLContext_with_get_request"
+          ]
+        },
+        "id-httptransport-handle-request": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "httpx/_transports/base.py:26-59 httpx._transports.base.BaseTransport.handle_request",
+            "httpx/_transports/default.py:230-259 httpx._transports.default.HTTPTransport.handle_request",
+            "httpx/_transports/base.py:77-83 httpx._transports.base.AsyncBaseTransport.handle_async_request"
+          ]
+        },
+        "id-get-environment-proxies": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "tests/test_utils.py:89-112 tests.test_utils.test_get_environment_proxies",
+            "httpx/_client.py:239-251 httpx._client.BaseClient._get_proxy_map",
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies"
+          ]
+        },
+        "id-queryparams": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "tests/client/test_queryparams.py:8-11 tests.client.test_queryparams.test_client_queryparams",
+            "tests/models/test_queryparams.py:6-50 tests.models.test_queryparams.test_queryparams",
+            "httpx/_client.py:329-334 httpx._client.BaseClient.params"
+          ]
+        },
+        "id-linedecoder": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:329-331 httpx._decoders.LineDecoder.__init__",
+            "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder",
+            "tests/test_decoders.py:303-314 tests.test_decoders.test_line_decoder_nl"
+          ]
+        },
+        "id-toomanyredirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+            "tests/client/test_redirects.py:243-249 tests.client.test_redirects.test_async_too_many_redirects"
+          ]
+        },
+        "id-multipartstream": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:224-300 httpx._multipart.MultipartStream",
+            "httpx/_multipart.py:229-242 httpx._multipart.MultipartStream.__init__",
+            "httpx/_multipart.py:265-283 httpx._multipart.MultipartStream.get_content_length"
+          ]
+        },
+        "id-urlparse-qualified": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:213-301 httpx._urlparse.urlparse",
+            "httpx/_urlparse.py:299-345 httpx._urlparse.urlparse",
+            "httpx/_urlparse.py:158-210 httpx._urlparse.ParseResult"
+          ]
+        },
+        "id-wsgitransport": {
+          "rank": 4,
+          "file_rank": 2,
+          "top": [
+            "CHANGELOG.md:113-118 Changelog > 0.25.0 (11th September, 2023) > Fixed",
+            "httpx/_transports/wsgi.py:77-89 httpx._transports.wsgi.WSGITransport.__init__",
+            "httpx/_transports/wsgi.py:1-149 httpx._transports.wsgi"
+          ]
+        },
+        "named-basicauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:126-142 httpx._auth.BasicAuth",
+            "tests/test_auth.py:14-26 tests.test_auth.test_basic_auth",
+            "httpx/_auth.py:132-133 httpx._auth.BasicAuth.__init__"
+          ]
+        },
+        "named-encode-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_content.py:186-218 httpx._content.encode_request",
+            "docs/compatibility.md:98-101 Requests Compatibility Guide > Content encoding",
+            "httpx/_content.py:136-149 httpx._content.encode_urlencoded_data"
+          ]
+        },
+        "named-iter-lines": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:926-933 httpx._models.Response.iter_lines",
+            "tests/models/test_responses.py:662-668 tests.models.test_responses.test_iter_lines",
+            "httpx/_models.py:1028-1035 httpx._models.Response.aiter_lines"
+          ]
+        },
+        "named-urlpattern-matches": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_utils.py:120-226 httpx._utils.URLPattern",
+            "httpx/_utils.py:225-226 httpx._utils.URLPattern.__eq__",
+            "tests/test_utils.py:115-134 tests.test_utils.test_url_matches"
+          ]
+        },
+        "named-default-max-redirects": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+            "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+            "tests/client/test_redirects.py:243-249 tests.client.test_redirects.test_async_too_many_redirects"
+          ]
+        },
+        "named-map-httpcore-exceptions": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/default.py:95-118 httpx._transports.default.map_httpcore_exceptions",
+            "tests/test_exceptions.py:14-36 tests.test_exceptions.test_httpcore_all_exceptions_mapped",
+            "tests/test_exceptions.py:39-51 tests.test_exceptions.test_httpcore_exception_mapping"
+          ]
+        },
+        "named-timeout-constructor": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:86-130 httpx._config.Timeout.__init__",
+            "httpx/_config.py:72-156 httpx._config.Timeout",
+            "httpx/_client.py:257-259 httpx._client.BaseClient.timeout"
+          ]
+        },
+        "named-asgitransport": {
+          "rank": 6,
+          "file_rank": 3,
+          "top": [
+            "CHANGELOG.md:486-488 Changelog > 0.15.1 (September 23nd, 2020) > Fixed",
+            "CHANGELOG.md:113-118 Changelog > 0.25.0 (11th September, 2023) > Fixed",
+            "httpx/_transports/asgi.py:87-97 httpx._transports.asgi.ASGITransport.__init__"
+          ]
+        },
+        "named-normalize-path": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:447-475 httpx._urlparse.normalize_path",
+            "tests/models/test_url.py:261-263 tests.models.test_url.test_url_normalized_path",
+            "tests/models/test_url.py:271-273 tests.models.test_url.test_url_leading_dot_prefix_on_absolute_url"
+          ]
+        },
+        "named-extract-cookies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1101-1108 httpx._models.Cookies.extract_cookies",
+            "docs/api.md:144-161 Developer Interface > `Cookies`",
+            "httpx/_models.py:834-839 httpx._models.Response.cookies"
+          ]
+        },
+        "concept-redirect-limit": {
+          "rank": 8,
+          "file_rank": 8,
+          "top": [
+            "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+            "tests/client/test_redirects.py:260-263 tests.client.test_redirects.test_redirect_loop",
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects"
+          ]
+        },
+        "concept-redirect-method": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:494-515 httpx._client.BaseClient._redirect_method",
+            "docs/quickstart.md:415-446 QuickStart > Redirection and History",
+            "tests/client/test_redirects.py:132-137 tests.client.test_redirects.test_redirect_303"
+          ]
+        },
+        "concept-redirect-strip-auth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:546-571 httpx._client.BaseClient._redirect_headers",
+            "tests/client/test_headers.py:240-247 tests.client.test_headers.test_same_origin",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "concept-base-url-merge": {
+          "rank": 5,
+          "file_rank": 3,
+          "top": [
+            "docs/advanced/clients.md:128-144 Other Client-only configuration options",
+            "tests/client/test_client.py:204-207 tests.client.test_client.test_merge_relative_url_with_path",
+            "httpx/_client.py:287-292 httpx._client.BaseClient.base_url"
+          ]
+        },
+        "concept-env-proxies": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "docs/environment_variables.md:20-35 Environment Variables > Proxies > `HTTP_PROXY`, `HTTPS_PROXY`, `ALL_PROXY`",
+            "docs/advanced/transports.md:448-454 Mounting transports > Environment variables",
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies"
+          ]
+        },
+        "concept-digest-hash": {
+          "rank": 6,
+          "file_rank": 4,
+          "top": [
+            "docs/advanced/authentication.md:29-41 Digest authentication",
+            "tests/client/test_auth.py:413-456 tests.client.test_auth.test_digest_auth",
+            "CHANGELOG.md:156-158 Changelog > 0.23.2 (2nd January, 2023) > Added"
+          ]
+        },
+        "concept-challenge-parsing": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:224-253 httpx._auth.DigestAuth._parse_challenge",
+            "httpx/_auth.py:343-348 httpx._auth._DigestAuthChallenge",
+            "tests/client/test_auth.py:59-84 tests.client.test_auth.DigestApp.challenge_send"
+          ]
+        },
+        "concept-basic-credentials": {
+          "rank": 3,
+          "file_rank": 2,
+          "top": [
+            "docs/advanced/authentication.md:17-27 Basic authentication",
+            "httpx/_auth.py:169-172 httpx._auth.NetRCAuth._build_auth_header",
+            "httpx/_auth.py:139-142 httpx._auth.BasicAuth._build_auth_header"
+          ]
+        },
+        "concept-transport-selection": {
+          "rank": 6,
+          "file_rank": 5,
+          "top": [
+            "tests/client/test_proxies.py:34-99 tests.client.test_proxies.test_transport_for_request",
+            "docs/advanced/transports.md:397-413 Mounting transports > Port routing",
+            "docs/advanced/transports.md:430-446 Mounting transports > Complex configuration example"
+          ]
+        },
+        "concept-text-encoding": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/advanced/text-encodings.md:1-5 docs/advanced/text-encodings.md",
+            "tests/models/test_responses.py:1018-1037 tests.models.test_responses.test_response_decode_text_using_explicit_encoding",
+            "tests/models/test_responses.py:996-1015 tests.models.test_responses.test_response_decode_text_using_autodetect"
+          ]
+        },
+        "concept-error-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "httpx/_models.py:764-769 httpx._models.Response.is_error"
+          ]
+        },
+        "concept-gzip": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/test_decoders.py:51-62 tests.test_decoders.test_gzip",
+            "httpx/_decoders.py:85-105 httpx._decoders.GZipDecoder",
+            "docs/quickstart.md:92-112 QuickStart > Binary Response Content"
+          ]
+        },
+        "concept-multiple-encodings": {
+          "rank": null,
+          "file_rank": 8,
+          "top": [
+            "tests/test_decoders.py:144-161 tests.test_decoders.test_multi",
+            "tests/test_decoders.py:14-30 tests.test_decoders.test_deflate",
+            "tests/test_decoders.py:33-48 tests.test_decoders.test_zlib"
+          ]
+        },
+        "concept-line-splitting": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:267-303 httpx._decoders.TextChunker",
+            "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder",
+            "httpx/_decoders.py:333-369 httpx._decoders.LineDecoder.decode"
+          ]
+        },
+        "concept-upload-content-type": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:45-53 httpx._multipart._guess_content_type",
+            "tests/test_multipart.py:292-320 tests.test_multipart.test_multipart_encode_files_guesses_correct_content_type",
+            "httpx/_multipart.py:122-169 httpx._multipart.FileField.__init__"
+          ]
+        },
+        "concept-tls-verification": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/advanced/ssl.md:19-58 Configuring client instances",
+            "docs/advanced/ssl.md:3-17 Enabling and disabling verification",
+            "CHANGELOG.md:248-253 Changelog > 0.21.0 (15th November, 2021) > Added"
+          ]
+        },
+        "concept-exception-translation": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "httpx/_exceptions.py:167-172 httpx._exceptions.NetworkError",
+            "httpx/_exceptions.py:175-178 httpx._exceptions.ReadError",
+            "httpx/_exceptions.py:181-184 httpx._exceptions.WriteError"
+          ]
+        },
+        "concept-mask-secrets": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "CHANGELOG.md:1002-1005 Changelog > 0.7.5 (October 10, 2019) > Fixed",
+            "tests/models/test_headers.py:169-176 tests.models.test_headers.test_sensitive_headers",
+            "tests/models/test_headers.py:179-190 tests.models.test_headers.test_obfuscate_sensitive_headers"
+          ]
+        },
+        "concept-store-cookies": {
+          "rank": 8,
+          "file_rank": 3,
+          "top": [
+            "docs/api.md:144-161 Developer Interface > `Cookies`",
+            "tests/client/test_cookies.py:86-120 tests.client.test_cookies.test_setting_client_cookies_to_cookiejar",
+            "httpx/_models.py:1084-1099 httpx._models.Cookies.__init__"
+          ]
+        },
+        "concept-idna": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:348-392 httpx._urlparse.encode_host",
+            "httpx/_urls.py:195-215 httpx._urls.URL.raw_host",
+            "tests/models/test_url.py:789-791 tests.models.test_url.test_url_unescaped_idna_host"
+          ]
+        },
+        "concept-json-body": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/models/test_requests.py:60-65 tests.models.test_requests.test_json_encoded_data",
+            "httpx/_content.py:176-183 httpx._content.encode_json",
+            "docs/quickstart.md:248-259 QuickStart > Sending Binary Request Data"
+          ]
+        },
+        "concept-callbacks": {
+          "rank": null,
+          "file_rank": 3,
+          "top": [
+            "docs/advanced/event-hooks.md:1-65 docs/advanced/event-hooks.md",
+            "docs/compatibility.md:222-228 Requests Compatibility Guide > Event Hooks",
+            "httpx/_client.py:265-270 httpx._client.BaseClient.event_hooks"
+          ]
+        },
+        "concept-elapsed": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "httpx/_models.py:578-589 httpx._models.Response.elapsed",
+            "tests/conftest.py:101-110 tests.conftest.slow_response",
+            "CHANGELOG.md:862-866 Changelog > 0.10.0 (December 29th, 2019) > Fixed"
+          ]
+        },
+        "concept-cli-download": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "tests/conftest.py:144-160 tests.conftest.echo_binary",
+            "tests/conftest.py:125-141 tests.conftest.echo_body",
+            "httpx/_main.py:251-270 httpx._main.download_response"
+          ]
+        },
+        "concept-in-process-wsgi": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "docs/async.md:192-194 Async Support > Calling into Python Web Apps",
+            "docs/advanced/transports.md:38-45 WSGI Transport",
+            "httpx/_transports/wsgi.py:44-149 httpx._transports.wsgi.WSGITransport"
+          ]
+        },
+        "concept-cookie-conflict": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "tests/models/test_cookies.py:33-42 tests.models.test_cookies.test_cookies_with_domain",
+            "tests/models/test_cookies.py:45-52 tests.models.test_cookies.test_cookies_with_domain_and_path",
+            "httpx/_models.py:1143-1166 httpx._models.Cookies.get"
+          ]
+        },
+        "concept-default-port": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:395-419 httpx._urlparse.normalize_port",
+            "httpx/_urls.py:217-231 httpx._urls.URL.port",
+            "httpx/_client.py:77-80 httpx._client._port_or_default"
+          ]
+        },
+        "concept-pagination-links": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:841-853 httpx._models.Response.links",
+            "tests/models/test_responses.py:863-885 tests.models.test_responses.test_link_headers",
+            "httpx/_models.py:93-127 httpx._models._parse_header_links"
+          ]
+        },
+        "hard-short-url": {
+          "rank": 5,
+          "file_rank": 3,
+          "top": [
+            "docs/api.md:107-129 Developer Interface > `URL`",
+            "docs/compatibility.md:42-46 Requests Compatibility Guide > Request URLs",
+            "httpx/_urls.py:354-366 httpx._urls.URL.join"
+          ]
+        },
+        "hard-short-codes": {
+          "rank": null,
+          "file_rank": 1,
+          "top": [
+            "httpx/_status_codes.py:1-162 httpx._status_codes",
+            "docs/compatibility.md:123-127 Requests Compatibility Guide > Status Codes",
+            "httpx/_status_codes.py:35-36 httpx._status_codes.codes.__str__"
+          ]
+        },
+        "hard-short-auth": {
+          "rank": null,
+          "file_rank": 7,
+          "top": [
+            "httpx/_client.py:272-281 httpx._client.BaseClient.auth",
+            "docs/third_party_packages.md:25-29 Third Party Packages > Plugins > Authlib",
+            "httpx/_client.py:445-455 httpx._client.BaseClient._build_auth"
+          ]
+        },
+        "hard-similar-client": {
+          "rank": 5,
+          "file_rank": 4,
+          "top": [
+            "docs/api.md:38-42 Developer Interface > `Client`",
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`",
+            "docs/advanced/clients.md:4-30 Why use a Client?"
+          ]
+        },
+        "hard-similar-timeout": {
+          "rank": 8,
+          "file_rank": 8,
+          "top": [
+            "docs/advanced/timeouts.md:1-4 docs/advanced/timeouts.md",
+            "httpx/_client.py:253-255 httpx._client.BaseClient.timeout",
+            "httpx/_client.py:257-259 httpx._client.BaseClient.timeout"
+          ]
+        },
+        "hard-reexport-client": {
+          "rank": 5,
+          "file_rank": 4,
+          "top": [
+            "docs/api.md:38-42 Developer Interface > `Client`",
+            "docs/advanced/clients.md:1-2 docs/advanced/clients.md",
+            "docs/advanced/clients.md:32-49 Usage"
+          ]
+        },
+        "hard-reexport-get": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "docs/api.md:38-42 Developer Interface > `Client`",
+            "docs/quickstart.md:1-30 QuickStart",
+            "docs/api.md:3-36 Developer Interface > Helper Functions"
+          ]
+        },
+        "hard-reexport-statuserror": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "httpx/_exceptions.py:74-104 httpx._exceptions.HTTPError",
+            "httpx/_exceptions.py:265-268 httpx._exceptions.HTTPStatusError.__init__"
+          ]
+        },
+        "hard-typo-raise-for-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "hard-typo-digestauth": {
+          "rank": 4,
+          "file_rank": 3,
+          "top": [
+            "CHANGELOG.md:156-158 Changelog > 0.23.2 (2nd January, 2023) > Added",
+            "docs/advanced/authentication.md:29-41 Digest authentication",
+            "httpx/_auth.py:187-191 httpx._auth.DigestAuth.__init__"
+          ]
+        },
+        "hard-lowercase-asyncclient": {
+          "rank": 9,
+          "file_rank": 9,
+          "top": [
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`",
+            "docs/async.md:28-31 Async Support > API Differences",
+            "docs/async.md:33-45 Async Support > API Differences > Making requests"
+          ]
+        },
+        "hard-private-same-origin": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:83-91 httpx._client._same_origin",
+            "tests/client/test_headers.py:240-247 tests.client.test_headers.test_same_origin",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "hard-similar-headers-get": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:242-250 httpx._models.Headers.get",
+            "httpx/_client.py:298-303 httpx._client.BaseClient.headers",
+            "docs/api.md:131-142 Developer Interface > `Headers`"
+          ]
+        },
+        "hard-similar-aiter-lines": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/models/test_responses.py:671-681 tests.models.test_responses.test_aiter_lines",
+            "httpx/_models.py:1028-1035 httpx._models.Response.aiter_lines",
+            "tests/models/test_responses.py:662-668 tests.models.test_responses.test_iter_lines"
+          ]
+        },
+        "hard-constant-supported-decoders": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:1-393 httpx._decoders",
+            "httpx/_models.py:699-722 httpx._models.Response._get_content_decoder",
+            "httpx/_decoders.py:203-225 httpx._decoders.MultiDecoder"
+          ]
+        },
+        "hard-words-byte-chunker": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:233-235 httpx._decoders.ByteChunker.__init__",
+            "httpx/_decoders.py:228-264 httpx._decoders.ByteChunker",
+            "httpx/_decoders.py:272-274 httpx._decoders.TextChunker.__init__"
+          ]
+        },
+        "docs-http2": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/http2.md:19-52 HTTP/2 > Enabling HTTP/2",
+            "docs/http2.md:54-68 HTTP/2 > Inspecting the HTTP version",
+            "CHANGELOG.md:901-903 Changelog > 0.9.3 (December 7th, 2019) > Fixed"
+          ]
+        },
+        "docs-disable-timeouts": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/timeouts.md:6-28 Setting and disabling timeouts",
+            "docs/advanced/timeouts.md:30-39 Setting a default timeout on a client",
+            "docs/quickstart.md:448-467 QuickStart > Timeouts"
+          ]
+        },
+        "docs-client-certificate": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/ssl.md:60-70 Client side certificates",
+            "CHANGELOG.md:248-253 Changelog > 0.21.0 (15th November, 2021) > Added",
+            "docs/advanced/ssl.md:19-58 Configuring client instances"
+          ]
+        },
+        "docs-no-proxy": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/environment_variables.md:37-53 Environment Variables > Proxies > `NO_PROXY`",
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies",
+            "docs/environment_variables.md:20-35 Environment Variables > Proxies > `HTTP_PROXY`, `HTTPS_PROXY`, `ALL_PROXY`"
+          ]
+        },
+        "docs-socks": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/proxies.md:68-83 SOCKS",
+            "docs/third_party_packages.md:13-17 Third Party Packages > Plugins > httpx-socks",
+            "tests/client/test_proxies.py:16-28 tests.client.test_proxies.test_socks_proxy"
+          ]
+        },
+        "docs-mocking": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/transports.md:246-269 Mock transports",
+            "tests/test_api.py:8-13 tests.test_api.test_get",
+            "docs/compatibility.md:202-204 Requests Compatibility Guide > Mocking"
+          ]
+        },
+        "docs-requests-redirects": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "httpx/_client.py:475-492 httpx._client.BaseClient._build_redirect_request",
+            "httpx/_client.py:494-515 httpx._client.BaseClient._redirect_method",
+            "docs/compatibility.md:8-26 Requests Compatibility Guide > Redirects"
+          ]
+        },
+        "docs-download-progress": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/clients.md:179-232 Monitoring download progress",
+            "docs/advanced/clients.md:234-264 Monitoring upload progress",
+            "httpx/_main.py:251-270 httpx._main.download_response"
+          ]
+        },
+        "docs-trio": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/async.md:155-173 Async Support > Supported async environments > [Trio](https://github.com/python-trio/trio)",
+            "httpx/_transports/asgi.py:29-41 httpx._transports.asgi.is_running_trio",
+            "docs/async.md:176-190 Async Support > Supported async environments > [AnyIO](https://github.com/agronholm/anyio)"
+          ]
+        },
+        "docs-multipart-upload": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/quickstart.md:172-222 QuickStart > Sending Multipart File Uploads",
+            "docs/advanced/clients.md:266-324 Multipart file encoding",
+            "tests/test_multipart.py:16-41 tests.test_multipart.test_multipart"
+          ]
+        }
+      }
+    },
+    "hybrid": {
+      "median_seconds": 0.0793,
+      "overall": {
+        "questions": 76,
+        "recall": {
+          "1": 0.7236842105263158,
+          "5": 0.9078947368421053,
+          "10": 0.9342105263157895
+        },
+        "mrr": 0.7877558479532164,
+        "file_recall": {
+          "1": 0.7368421052631579,
+          "5": 0.9342105263157895,
+          "10": 0.9605263157894737
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 28,
+          "recall": {
+            "1": 0.35714285714285715,
+            "5": 0.75,
+            "10": 0.8214285714285714
+          },
+          "mrr": 0.48640873015873015,
+          "file_recall": {
+            "1": 0.35714285714285715,
+            "5": 0.8214285714285714,
+            "10": 0.8928571428571429
+          }
+        },
+        "docs": {
+          "questions": 10,
+          "recall": {
+            "1": 0.8,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 0.875,
+          "file_recall": {
+            "1": 0.8,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "hard": {
+          "questions": 16,
+          "recall": {
+            "1": 0.9375,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 0.96875,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "identifier": {
+          "questions": 12,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 10,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "questions": {
+        "id-asyncclient": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:1307-1541 httpx._client.AsyncClient",
+            "tests/client/test_async_client.py:1-375 tests.client.test_async_client",
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`"
+          ]
+        },
+        "id-digestauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+            "tests/client/test_auth.py:413-456 tests.client.test_auth.test_digest_auth",
+            "tests/client/test_auth.py:38-84 tests.client.test_auth.DigestApp"
+          ]
+        },
+        "id-raise-for-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "id-create-ssl-context": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:23-69 httpx._config.create_ssl_context",
+            "tests/test_config.py:11-14 tests.test_config.test_load_ssl_config",
+            "tests/test_config.py:76-79 tests.test_config.test_load_ssl_config_no_verify"
+          ]
+        },
+        "id-httptransport-handle-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/default.py:230-259 httpx._transports.default.HTTPTransport.handle_request",
+            "httpx/_transports/wsgi.py:91-149 httpx._transports.wsgi.WSGITransport.handle_request",
+            "httpx/_transports/base.py:26-59 httpx._transports.base.BaseTransport.handle_request"
+          ]
+        },
+        "id-get-environment-proxies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies",
+            "tests/test_utils.py:89-112 tests.test_utils.test_get_environment_proxies",
+            "tests/client/test_proxies.py:128-236 tests.client.test_proxies.test_proxies_environ"
+          ]
+        },
+        "id-queryparams": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urls.py:420-641 httpx._urls.QueryParams",
+            "tests/models/test_queryparams.py:6-50 tests.models.test_queryparams.test_queryparams",
+            "tests/client/test_queryparams.py:1-35 tests.client.test_queryparams"
+          ]
+        },
+        "id-linedecoder": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder",
+            "tests/test_decoders.py:303-314 tests.test_decoders.test_line_decoder_nl",
+            "tests/test_decoders.py:317-328 tests.test_decoders.test_line_decoder_cr"
+          ]
+        },
+        "id-toomanyredirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+            "tests/client/test_redirects.py:243-249 tests.client.test_redirects.test_async_too_many_redirects"
+          ]
+        },
+        "id-multipartstream": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:224-300 httpx._multipart.MultipartStream",
+            "httpx/_multipart.py:1-300 httpx._multipart",
+            "httpx/_content.py:152-157 httpx._content.encode_multipart_data"
+          ]
+        },
+        "id-urlparse-qualified": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:213-301 httpx._urlparse.urlparse",
+            "httpx/_urlparse.py:128-527 httpx._urlparse",
+            "tests/models/test_whatwg.py:22-52 tests.models.test_whatwg.test_urlparse"
+          ]
+        },
+        "id-wsgitransport": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/wsgi.py:44-149 httpx._transports.wsgi.WSGITransport",
+            "httpx/_transports/asgi.py:63-187 httpx._transports.asgi.ASGITransport",
+            "tests/client/test_client.py:233-250 tests.client.test_client.test_context_managed_transport.Transport"
+          ]
+        },
+        "named-basicauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:126-142 httpx._auth.BasicAuth",
+            "httpx/_auth.py:132-133 httpx._auth.BasicAuth.__init__",
+            "docs/advanced/authentication.md:17-27 Basic authentication"
+          ]
+        },
+        "named-encode-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_content.py:186-218 httpx._content.encode_request",
+            "docs/compatibility.md:98-101 Requests Compatibility Guide > Content encoding",
+            "httpx/_models.py:383-439 httpx._models.Request.__init__"
+          ]
+        },
+        "named-iter-lines": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:926-933 httpx._models.Response.iter_lines",
+            "tests/models/test_responses.py:662-668 tests.models.test_responses.test_iter_lines",
+            "docs/api.md:51-88 Developer Interface > `Response`"
+          ]
+        },
+        "named-urlpattern-matches": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_utils.py:120-226 httpx._utils.URLPattern",
+            "tests/test_utils.py:115-134 tests.test_utils.test_url_matches",
+            "httpx/_utils.py:225-226 httpx._utils.URLPattern.__eq__"
+          ]
+        },
+        "named-default-max-redirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:248-248 httpx._config.DEFAULT_MAX_REDIRECTS",
+            "docs/quickstart.md:415-446 QuickStart > Redirection and History",
+            "CHANGELOG.md:259-300 Changelog > 0.20.0 (13th October, 2021)"
+          ]
+        },
+        "named-map-httpcore-exceptions": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/default.py:95-118 httpx._transports.default.map_httpcore_exceptions",
+            "tests/test_exceptions.py:14-36 tests.test_exceptions.test_httpcore_all_exceptions_mapped",
+            "httpx/_transports/default.py:221-228 httpx._transports.default.HTTPTransport.__exit__"
+          ]
+        },
+        "named-timeout-constructor": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:72-156 httpx._config.Timeout",
+            "httpx/_client.py:257-259 httpx._client.BaseClient.timeout",
+            "docs/advanced/extensions.md:121-139 Extensions > Request Extensions > `\"timeout\"`"
+          ]
+        },
+        "named-asgitransport": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/asgi.py:63-187 httpx._transports.asgi.ASGITransport",
+            "httpx/_transports/asgi.py:87-97 httpx._transports.asgi.ASGITransport.__init__",
+            "httpx/_transports/asgi.py:1-187 httpx._transports.asgi"
+          ]
+        },
+        "named-normalize-path": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:447-475 httpx._urlparse.normalize_path",
+            "tests/models/test_url.py:271-273 tests.models.test_url.test_url_leading_dot_prefix_on_absolute_url",
+            "httpx/_urlparse.py:1-130 httpx._urlparse"
+          ]
+        },
+        "named-extract-cookies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1101-1108 httpx._models.Cookies.extract_cookies",
+            "docs/api.md:144-161 Developer Interface > `Cookies`",
+            "httpx/_models.py:834-839 httpx._models.Response.cookies"
+          ]
+        },
+        "concept-redirect-limit": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+            "tests/client/test_redirects.py:260-263 tests.client.test_redirects.test_redirect_loop"
+          ]
+        },
+        "concept-redirect-method": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/client/test_redirects.py:140-151 tests.client.test_redirects.test_next_request",
+            "httpx/_client.py:494-515 httpx._client.BaseClient._redirect_method",
+            "httpx/_models.py:771-792 httpx._models.Response.has_redirect_location"
+          ]
+        },
+        "concept-redirect-strip-auth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:546-571 httpx._client.BaseClient._redirect_headers",
+            "tests/client/test_headers.py:240-247 tests.client.test_headers.test_same_origin",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "concept-base-url-merge": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/client/test_client.py:204-207 tests.client.test_client.test_merge_relative_url_with_path",
+            "httpx/_client.py:391-411 httpx._client.BaseClient._merge_url",
+            "tests/client/test_client.py:216-219 tests.client.test_client.test_merge_relative_url_with_path_including_colon"
+          ]
+        },
+        "concept-env-proxies": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "docs/advanced/transports.md:448-454 Mounting transports > Environment variables",
+            "docs/environment_variables.md:20-35 Environment Variables > Proxies > `HTTP_PROXY`, `HTTPS_PROXY`, `ALL_PROXY`",
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies"
+          ]
+        },
+        "concept-digest-hash": {
+          "rank": 4,
+          "file_rank": 3,
+          "top": [
+            "docs/advanced/authentication.md:29-41 Digest authentication",
+            "tests/client/test_auth.py:413-456 tests.client.test_auth.test_digest_auth",
+            "httpx/_auth.py:175-340 httpx._auth.DigestAuth"
+          ]
+        },
+        "concept-challenge-parsing": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:224-253 httpx._auth.DigestAuth._parse_challenge",
+            "httpx/_auth.py:193-222 httpx._auth.DigestAuth.auth_flow",
+            "tests/client/test_auth.py:59-84 tests.client.test_auth.DigestApp.challenge_send"
+          ]
+        },
+        "concept-basic-credentials": {
+          "rank": 4,
+          "file_rank": 3,
+          "top": [
+            "docs/advanced/authentication.md:17-27 Basic authentication",
+            "CHANGELOG.md:1002-1005 Changelog > 0.7.5 (October 10, 2019) > Fixed",
+            "httpx/_auth.py:126-142 httpx._auth.BasicAuth"
+          ]
+        },
+        "concept-transport-selection": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/client/test_proxies.py:34-99 tests.client.test_proxies.test_transport_for_request",
+            "httpx/_client.py:760-769 httpx._client.Client._transport_for_url",
+            "httpx/_client.py:1474-1483 httpx._client.AsyncClient._transport_for_url"
+          ]
+        },
+        "concept-text-encoding": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/advanced/text-encodings.md:1-5 docs/advanced/text-encodings.md",
+            "docs/quickstart.md:58-90 QuickStart > Response Content",
+            "tests/models/test_responses.py:996-1015 tests.models.test_responses.test_response_decode_text_using_autodetect"
+          ]
+        },
+        "concept-error-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "httpx/_models.py:764-769 httpx._models.Response.is_error",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "concept-gzip": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/test_decoders.py:51-62 tests.test_decoders.test_gzip",
+            "tests/test_decoders.py:33-48 tests.test_decoders.test_zlib",
+            "tests/test_decoders.py:144-161 tests.test_decoders.test_multi"
+          ]
+        },
+        "concept-multiple-encodings": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/test_decoders.py:164-182 tests.test_decoders.test_multi_with_identity",
+            "tests/test_decoders.py:144-161 tests.test_decoders.test_multi",
+            "tests/test_decoders.py:14-30 tests.test_decoders.test_deflate"
+          ]
+        },
+        "concept-line-splitting": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:333-369 httpx._decoders.LineDecoder.decode",
+            "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder",
+            "httpx/_decoders.py:276-297 httpx._decoders.TextChunker.decode"
+          ]
+        },
+        "concept-upload-content-type": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:122-169 httpx._multipart.FileField.__init__",
+            "httpx/_multipart.py:45-53 httpx._multipart._guess_content_type",
+            "tests/test_multipart.py:292-320 tests.test_multipart.test_multipart_encode_files_guesses_correct_content_type"
+          ]
+        },
+        "concept-tls-verification": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "docs/advanced/ssl.md:19-58 Configuring client instances",
+            "docs/advanced/ssl.md:3-17 Enabling and disabling verification",
+            "CHANGELOG.md:248-253 Changelog > 0.21.0 (15th November, 2021) > Added"
+          ]
+        },
+        "concept-exception-translation": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "httpx/_exceptions.py:1-379 httpx._exceptions",
+            "httpx/_exceptions.py:132-137 httpx._exceptions.TimeoutException",
+            "httpx/_exceptions.py:167-172 httpx._exceptions.NetworkError"
+          ]
+        },
+        "concept-mask-secrets": {
+          "rank": 9,
+          "file_rank": 9,
+          "top": [
+            "CHANGELOG.md:1002-1005 Changelog > 0.7.5 (October 10, 2019) > Fixed",
+            "tests/client/test_auth.py:310-319 tests.client.test_auth.test_auth_hidden_header",
+            "httpx/_client.py:298-303 httpx._client.BaseClient.headers"
+          ]
+        },
+        "concept-store-cookies": {
+          "rank": 5,
+          "file_rank": 4,
+          "top": [
+            "docs/api.md:144-161 Developer Interface > `Cookies`",
+            "tests/client/test_cookies.py:86-120 tests.client.test_cookies.test_setting_client_cookies_to_cookiejar",
+            "tests/client/test_cookies.py:49-83 tests.client.test_cookies.test_set_cookie_with_cookiejar"
+          ]
+        },
+        "concept-idna": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:348-392 httpx._urlparse.encode_host",
+            "docs/advanced/transports.md:363-395 Mounting transports > Domain routing",
+            "httpx/_urls.py:195-215 httpx._urls.URL.raw_host"
+          ]
+        },
+        "concept-json-body": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_content.py:176-183 httpx._content.encode_json",
+            "docs/compatibility.md:98-101 Requests Compatibility Guide > Content encoding",
+            "docs/compatibility.md:178-190 Requests Compatibility Guide > Request body on HTTP methods"
+          ]
+        },
+        "concept-callbacks": {
+          "rank": null,
+          "file_rank": 4,
+          "top": [
+            "docs/advanced/event-hooks.md:1-65 docs/advanced/event-hooks.md",
+            "docs/compatibility.md:222-228 Requests Compatibility Guide > Event Hooks",
+            "docs/advanced/extensions.md:1-30 Extensions"
+          ]
+        },
+        "concept-elapsed": {
+          "rank": 8,
+          "file_rank": 8,
+          "top": [
+            "CHANGELOG.md:862-866 Changelog > 0.10.0 (December 29th, 2019) > Fixed",
+            "docs/api.md:51-88 Developer Interface > `Response`",
+            "docs/advanced/extensions.md:121-139 Extensions > Request Extensions > `\"timeout\"`"
+          ]
+        },
+        "concept-cli-download": {
+          "rank": null,
+          "file_rank": 3,
+          "top": [
+            "docs/quickstart.md:336-382 QuickStart > Streaming Responses",
+            "CHANGELOG.md:862-866 Changelog > 0.10.0 (December 29th, 2019) > Fixed",
+            "httpx/_main.py:313-485 httpx._main.main"
+          ]
+        },
+        "concept-in-process-wsgi": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/async.md:192-194 Async Support > Calling into Python Web Apps",
+            "docs/advanced/transports.md:38-45 WSGI Transport",
+            "docs/advanced/transports.md:86-93 ASGI Transport"
+          ]
+        },
+        "concept-cookie-conflict": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:280-288 httpx._exceptions.CookieConflict",
+            "tests/models/test_cookies.py:33-42 tests.models.test_cookies.test_cookies_with_domain",
+            "tests/models/test_cookies.py:45-52 tests.models.test_cookies.test_cookies_with_domain_and_path"
+          ]
+        },
+        "concept-default-port": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:395-419 httpx._urlparse.normalize_port",
+            "tests/models/test_url.py:246-249 tests.models.test_url.test_url_normalized_port",
+            "tests/client/test_proxies.py:7-13 tests.client.test_proxies.url_to_origin"
+          ]
+        },
+        "concept-pagination-links": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:841-853 httpx._models.Response.links",
+            "httpx/_models.py:93-127 httpx._models._parse_header_links",
+            "tests/models/test_headers.py:217-219 tests.models.test_headers.test_parse_header_links_no_link"
+          ]
+        },
+        "hard-short-url": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urls.py:15-417 httpx._urls.URL",
+            "httpx/_models.py:628-633 httpx._models.Response.url",
+            "tests/conftest.py:225-228 tests.conftest.TestServer.url"
+          ]
+        },
+        "hard-short-codes": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_status_codes.py:8-151 httpx._status_codes.codes",
+            "httpx/_status_codes.py:1-162 httpx._status_codes",
+            "httpx/_status_codes.py:35-36 httpx._status_codes.codes.__str__"
+          ]
+        },
+        "hard-short-auth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:22-110 httpx._auth.Auth",
+            "httpx/_client.py:272-281 httpx._client.BaseClient.auth",
+            "tests/client/test_auth.py:226-228 tests.client.test_auth.test_custom_auth.auth"
+          ]
+        },
+        "hard-similar-client": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:594-826 httpx._client.Client",
+            "tests/client/__init__.py:1-1 tests.client",
+            "httpx/_client.py:188-591 httpx._client.BaseClient"
+          ]
+        },
+        "hard-similar-timeout": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:72-156 httpx._config.Timeout",
+            "httpx/_client.py:253-255 httpx._client.BaseClient.timeout",
+            "tests/test_config.py:103-105 tests.test_config.test_timeout_eq"
+          ]
+        },
+        "hard-reexport-client": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:594-826 httpx._client.Client",
+            "tests/client/__init__.py:1-1 tests.client",
+            "httpx/_client.py:1-2019 httpx._client"
+          ]
+        },
+        "hard-reexport-get": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_api.py:174-207 httpx._api.get",
+            "httpx/_client.py:1036-1063 httpx._client.Client.get",
+            "httpx/_models.py:1143-1166 httpx._models.Cookies.get"
+          ]
+        },
+        "hard-reexport-statuserror": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "httpx/_exceptions.py:74-104 httpx._exceptions.HTTPError",
+            "httpx/_exceptions.py:265-268 httpx._exceptions.HTTPStatusError.__init__"
+          ]
+        },
+        "hard-typo-raise-for-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "hard-typo-digestauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+            "tests/client/test_auth.py:38-84 tests.client.test_auth.DigestApp",
+            "httpx/_auth.py:260-261 httpx._auth.DigestAuth._build_auth_header.digest"
+          ]
+        },
+        "hard-lowercase-asyncclient": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:1307-1541 httpx._client.AsyncClient",
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`",
+            "docs/async.md:33-45 Async Support > API Differences > Making requests"
+          ]
+        },
+        "hard-private-same-origin": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:83-91 httpx._client._same_origin",
+            "tests/client/test_headers.py:240-247 tests.client.test_headers.test_same_origin",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "hard-similar-headers-get": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:242-250 httpx._models.Headers.get",
+            "httpx/_multipart.py:287-292 httpx._multipart.MultipartStream.get_headers",
+            "httpx/_models.py:139-379 httpx._models.Headers"
+          ]
+        },
+        "hard-similar-aiter-lines": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1028-1035 httpx._models.Response.aiter_lines",
+            "tests/models/test_responses.py:671-681 tests.models.test_responses.test_aiter_lines",
+            "httpx/_models.py:926-933 httpx._models.Response.iter_lines"
+          ]
+        },
+        "hard-constant-supported-decoders": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:381-387 httpx._decoders.SUPPORTED_DECODERS",
+            "httpx/_decoders.py:1-393 httpx._decoders",
+            "httpx/_decoders.py:56-82 httpx._decoders.DeflateDecoder"
+          ]
+        },
+        "hard-words-byte-chunker": {
+          "rank": 2,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:233-235 httpx._decoders.ByteChunker.__init__",
+            "httpx/_decoders.py:228-264 httpx._decoders.ByteChunker",
+            "httpx/_decoders.py:260-264 httpx._decoders.ByteChunker.flush"
+          ]
+        },
+        "docs-http2": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/http2.md:19-52 HTTP/2 > Enabling HTTP/2",
+            "docs/http2.md:54-68 HTTP/2 > Inspecting the HTTP version",
+            "CHANGELOG.md:942-953 Changelog > 0.9.0 (December 6th, 2019) > Changed"
+          ]
+        },
+        "docs-disable-timeouts": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/timeouts.md:6-28 Setting and disabling timeouts",
+            "docs/quickstart.md:448-467 QuickStart > Timeouts",
+            "docs/advanced/timeouts.md:30-39 Setting a default timeout on a client"
+          ]
+        },
+        "docs-client-certificate": {
+          "rank": 4,
+          "file_rank": 2,
+          "top": [
+            "CHANGELOG.md:248-253 Changelog > 0.21.0 (15th November, 2021) > Added",
+            "docs/advanced/ssl.md:19-58 Configuring client instances",
+            "docs/advanced/ssl.md:88-101 Making HTTPS requests to a local server"
+          ]
+        },
+        "docs-no-proxy": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies",
+            "docs/environment_variables.md:37-53 Environment Variables > Proxies > `NO_PROXY`",
+            "docs/advanced/transports.md:448-454 Mounting transports > Environment variables"
+          ]
+        },
+        "docs-socks": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/proxies.md:68-83 SOCKS",
+            "CHANGELOG.md:212-215 Changelog > 0.22.0 (26th January, 2022) > Added",
+            "docs/third_party_packages.md:13-17 Third Party Packages > Plugins > httpx-socks"
+          ]
+        },
+        "docs-mocking": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/transports.md:246-269 Mock transports",
+            "tests/test_api.py:8-13 tests.test_api.test_get",
+            "docs/compatibility.md:202-204 Requests Compatibility Guide > Mocking"
+          ]
+        },
+        "docs-requests-redirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/compatibility.md:8-26 Requests Compatibility Guide > Redirects",
+            "httpx/_client.py:494-515 httpx._client.BaseClient._redirect_method",
+            "docs/compatibility.md:48-68 Requests Compatibility Guide > Determining the next redirect request"
+          ]
+        },
+        "docs-download-progress": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/clients.md:179-232 Monitoring download progress",
+            "docs/advanced/clients.md:234-264 Monitoring upload progress",
+            "httpx/_main.py:251-270 httpx._main.download_response"
+          ]
+        },
+        "docs-trio": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/async.md:155-173 Async Support > Supported async environments > [Trio](https://github.com/python-trio/trio)",
+            "docs/async.md:176-190 Async Support > Supported async environments > [AnyIO](https://github.com/agronholm/anyio)",
+            "docs/async.md:131-136 Async Support > Supported async environments"
+          ]
+        },
+        "docs-multipart-upload": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/quickstart.md:172-222 QuickStart > Sending Multipart File Uploads",
+            "docs/advanced/clients.md:266-324 Multipart file encoding",
+            "tests/test_multipart.py:16-41 tests.test_multipart.test_multipart"
+          ]
+        }
+      }
+    },
+    "hybrid + rerank": {
+      "median_seconds": 0.1362,
+      "overall": {
+        "questions": 76,
+        "recall": {
+          "1": 0.6842105263157895,
+          "5": 0.8552631578947368,
+          "10": 0.8947368421052632
+        },
+        "mrr": 0.752391395154553,
+        "file_recall": {
+          "1": 0.6842105263157895,
+          "5": 0.868421052631579,
+          "10": 0.9210526315789473
+        }
+      },
+      "by_category": {
+        "concept": {
+          "questions": 28,
+          "recall": {
+            "1": 0.25,
+            "5": 0.6428571428571429,
+            "10": 0.75
+          },
+          "mrr": 0.39934807256235827,
+          "file_recall": {
+            "1": 0.25,
+            "5": 0.6785714285714286,
+            "10": 0.8214285714285714
+          }
+        },
+        "docs": {
+          "questions": 10,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "hard": {
+          "questions": 16,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "identifier": {
+          "questions": 12,
+          "recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 1.0,
+          "file_recall": {
+            "1": 1.0,
+            "5": 1.0,
+            "10": 1.0
+          }
+        },
+        "named": {
+          "questions": 10,
+          "recall": {
+            "1": 0.7,
+            "5": 0.9,
+            "10": 0.9
+          },
+          "mrr": 0.8,
+          "file_recall": {
+            "1": 0.7,
+            "5": 0.9,
+            "10": 0.9
+          }
+        }
+      },
+      "questions": {
+        "id-asyncclient": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:1307-1541 httpx._client.AsyncClient",
+            "tests/client/test_async_client.py:1-375 tests.client.test_async_client",
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`"
+          ]
+        },
+        "id-digestauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+            "tests/client/test_auth.py:413-456 tests.client.test_auth.test_digest_auth",
+            "tests/client/test_auth.py:38-84 tests.client.test_auth.DigestApp"
+          ]
+        },
+        "id-raise-for-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "id-create-ssl-context": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:23-69 httpx._config.create_ssl_context",
+            "tests/test_config.py:11-14 tests.test_config.test_load_ssl_config",
+            "tests/test_config.py:76-79 tests.test_config.test_load_ssl_config_no_verify"
+          ]
+        },
+        "id-httptransport-handle-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/default.py:230-259 httpx._transports.default.HTTPTransport.handle_request",
+            "httpx/_transports/wsgi.py:91-149 httpx._transports.wsgi.WSGITransport.handle_request",
+            "httpx/_transports/base.py:26-59 httpx._transports.base.BaseTransport.handle_request"
+          ]
+        },
+        "id-get-environment-proxies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies",
+            "tests/test_utils.py:89-112 tests.test_utils.test_get_environment_proxies",
+            "tests/client/test_proxies.py:128-236 tests.client.test_proxies.test_proxies_environ"
+          ]
+        },
+        "id-queryparams": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urls.py:420-641 httpx._urls.QueryParams",
+            "tests/models/test_queryparams.py:6-50 tests.models.test_queryparams.test_queryparams",
+            "tests/client/test_queryparams.py:1-35 tests.client.test_queryparams"
+          ]
+        },
+        "id-linedecoder": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder",
+            "tests/test_decoders.py:303-314 tests.test_decoders.test_line_decoder_nl",
+            "tests/test_decoders.py:317-328 tests.test_decoders.test_line_decoder_cr"
+          ]
+        },
+        "id-toomanyredirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:249-252 httpx._exceptions.TooManyRedirects",
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+            "tests/client/test_redirects.py:243-249 tests.client.test_redirects.test_async_too_many_redirects"
+          ]
+        },
+        "id-multipartstream": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:224-300 httpx._multipart.MultipartStream",
+            "httpx/_multipart.py:1-300 httpx._multipart",
+            "httpx/_content.py:152-157 httpx._content.encode_multipart_data"
+          ]
+        },
+        "id-urlparse-qualified": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:213-301 httpx._urlparse.urlparse",
+            "httpx/_urlparse.py:128-527 httpx._urlparse",
+            "tests/models/test_whatwg.py:22-52 tests.models.test_whatwg.test_urlparse"
+          ]
+        },
+        "id-wsgitransport": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_transports/wsgi.py:44-149 httpx._transports.wsgi.WSGITransport",
+            "httpx/_transports/asgi.py:63-187 httpx._transports.asgi.ASGITransport",
+            "tests/client/test_client.py:233-250 tests.client.test_client.test_context_managed_transport.Transport"
+          ]
+        },
+        "named-basicauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:126-142 httpx._auth.BasicAuth",
+            "httpx/_auth.py:1-348 httpx._auth",
+            "docs/advanced/authentication.md:87-184 Custom authentication schemes"
+          ]
+        },
+        "named-encode-request": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_content.py:186-218 httpx._content.encode_request",
+            "docs/compatibility.md:98-101 Requests Compatibility Guide > Content encoding",
+            "httpx/_models.py:383-439 httpx._models.Request.__init__"
+          ]
+        },
+        "named-iter-lines": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:926-933 httpx._models.Response.iter_lines",
+            "tests/models/test_responses.py:662-668 tests.models.test_responses.test_iter_lines",
+            "httpx/_models.py:907-924 httpx._models.Response.iter_text"
+          ]
+        },
+        "named-urlpattern-matches": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_utils.py:192-203 httpx._utils.URLPattern.matches",
+            "httpx/_utils.py:205-217 httpx._utils.URLPattern.priority",
+            "httpx/_utils.py:120-226 httpx._utils.URLPattern"
+          ]
+        },
+        "named-default-max-redirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:248-248 httpx._config.DEFAULT_MAX_REDIRECTS",
+            "httpx/_client.py:964-999 httpx._client.Client._send_handling_redirects",
+            "httpx/_client.py:1679-1715 httpx._client.AsyncClient._send_handling_redirects"
+          ]
+        },
+        "named-map-httpcore-exceptions": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "tests/test_exceptions.py:39-51 tests.test_exceptions.test_httpcore_exception_mapping",
+            "httpx/_transports/default.py:95-118 httpx._transports.default.map_httpcore_exceptions",
+            "tests/test_exceptions.py:14-36 tests.test_exceptions.test_httpcore_all_exceptions_mapped"
+          ]
+        },
+        "named-timeout-constructor": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "docs/advanced/timeouts.md:41-71 Fine tuning the configuration",
+            "httpx/_client.py:340-389 httpx._client.BaseClient.build_request",
+            "tests/test_config.py:156-161 tests.test_config.test_timeout_repr"
+          ]
+        },
+        "named-asgitransport": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "CHANGELOG.md:486-488 Changelog > 0.15.1 (September 23nd, 2020) > Fixed",
+            "httpx/_transports/asgi.py:63-187 httpx._transports.asgi.ASGITransport",
+            "docs/async.md:192-194 Async Support > Calling into Python Web Apps"
+          ]
+        },
+        "named-normalize-path": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:447-475 httpx._urlparse.normalize_path",
+            "httpx/_urlparse.py:299-345 httpx._urlparse.urlparse",
+            "tests/models/test_url.py:261-263 tests.models.test_url.test_url_normalized_path"
+          ]
+        },
+        "named-extract-cookies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1101-1108 httpx._models.Cookies.extract_cookies",
+            "httpx/_models.py:834-839 httpx._models.Response.cookies",
+            "httpx/_models.py:1079-1277 httpx._models.Cookies"
+          ]
+        },
+        "concept-redirect-limit": {
+          "rank": 7,
+          "file_rank": 7,
+          "top": [
+            "tests/client/test_redirects.py:252-257 tests.client.test_redirects.test_sync_too_many_redirects",
+            "tests/client/test_redirects.py:243-249 tests.client.test_redirects.test_async_too_many_redirects",
+            "docs/compatibility.md:8-26 Requests Compatibility Guide > Redirects"
+          ]
+        },
+        "concept-redirect-method": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "httpx/_models.py:771-792 httpx._models.Response.has_redirect_location",
+            "httpx/_client.py:494-515 httpx._client.BaseClient._redirect_method",
+            "tests/client/test_redirects.py:140-151 tests.client.test_redirects.test_next_request"
+          ]
+        },
+        "concept-redirect-strip-auth": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "CHANGELOG.md:1042-1049 Changelog > 0.7.3 (September 20, 2019) > Fixed",
+            "httpx/_client.py:546-571 httpx._client.BaseClient._redirect_headers",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "concept-base-url-merge": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:391-411 httpx._client.BaseClient._merge_url",
+            "tests/client/test_client.py:204-207 tests.client.test_client.test_merge_relative_url_with_path",
+            "tests/client/test_client.py:216-219 tests.client.test_client.test_merge_relative_url_with_path_including_colon"
+          ]
+        },
+        "concept-env-proxies": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/advanced/transports.md:448-454 Mounting transports > Environment variables",
+            "docs/environment_variables.md:20-35 Environment Variables > Proxies > `HTTP_PROXY`, `HTTPS_PROXY`, `ALL_PROXY`",
+            "docs/environment_variables.md:11-18 Environment Variables > Proxies"
+          ]
+        },
+        "concept-digest-hash": {
+          "rank": null,
+          "file_rank": 9,
+          "top": [
+            "docs/advanced/authentication.md:29-41 Digest authentication",
+            "tests/client/test_auth.py:413-456 tests.client.test_auth.test_digest_auth",
+            "tests/client/test_auth.py:59-84 tests.client.test_auth.DigestApp.challenge_send"
+          ]
+        },
+        "concept-challenge-parsing": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:224-253 httpx._auth.DigestAuth._parse_challenge",
+            "httpx/_auth.py:193-222 httpx._auth.DigestAuth.auth_flow",
+            "tests/client/test_auth.py:59-84 tests.client.test_auth.DigestApp.challenge_send"
+          ]
+        },
+        "concept-basic-credentials": {
+          "rank": 9,
+          "file_rank": 6,
+          "top": [
+            "docs/advanced/authentication.md:17-27 Basic authentication",
+            "tests/test_auth.py:14-26 tests.test_auth.test_basic_auth",
+            "docs/advanced/authentication.md:1-15 docs/advanced/authentication.md"
+          ]
+        },
+        "concept-transport-selection": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "docs/advanced/transports.md:271-332 Mounting transports",
+            "docs/compatibility.md:158-170 Requests Compatibility Guide > Proxy keys",
+            "httpx/_client.py:760-769 httpx._client.Client._transport_for_url"
+          ]
+        },
+        "concept-text-encoding": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "docs/advanced/text-encodings.md:1-5 docs/advanced/text-encodings.md",
+            "docs/quickstart.md:58-90 QuickStart > Response Content",
+            "docs/advanced/text-encodings.md:41-75 Using auto-detection"
+          ]
+        },
+        "concept-error-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "docs/quickstart.md:492-544 QuickStart > Exceptions",
+            "httpx/_models.py:764-769 httpx._models.Response.is_error"
+          ]
+        },
+        "concept-gzip": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "tests/test_decoders.py:51-62 tests.test_decoders.test_gzip",
+            "tests/test_decoders.py:33-48 tests.test_decoders.test_zlib",
+            "tests/test_decoders.py:14-30 tests.test_decoders.test_deflate"
+          ]
+        },
+        "concept-multiple-encodings": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "CHANGELOG.md:96-98 Changelog > 0.25.1 (3rd November, 2023) > Fixed",
+            "tests/test_decoders.py:33-48 tests.test_decoders.test_zlib",
+            "docs/advanced/text-encodings.md:1-5 docs/advanced/text-encodings.md"
+          ]
+        },
+        "concept-line-splitting": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "docs/quickstart.md:336-382 QuickStart > Streaming Responses",
+            "httpx/_decoders.py:333-369 httpx._decoders.LineDecoder.decode",
+            "httpx/_decoders.py:321-378 httpx._decoders.LineDecoder"
+          ]
+        },
+        "concept-upload-content-type": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_multipart.py:45-53 httpx._multipart._guess_content_type",
+            "docs/advanced/clients.md:266-324 Multipart file encoding",
+            "httpx/_multipart.py:122-169 httpx._multipart.FileField.__init__"
+          ]
+        },
+        "concept-tls-verification": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "CHANGELOG.md:248-253 Changelog > 0.21.0 (15th November, 2021) > Added",
+            "CHANGELOG.md:1087-1096 Changelog > 0.6.8 (July 25, 2019)",
+            "docs/advanced/ssl.md:19-58 Configuring client instances"
+          ]
+        },
+        "concept-exception-translation": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "httpx/_exceptions.py:167-172 httpx._exceptions.NetworkError",
+            "httpx/_exceptions.py:175-178 httpx._exceptions.ReadError",
+            "httpx/_exceptions.py:181-184 httpx._exceptions.WriteError"
+          ]
+        },
+        "concept-mask-secrets": {
+          "rank": null,
+          "file_rank": null,
+          "top": [
+            "CHANGELOG.md:1002-1005 Changelog > 0.7.5 (October 10, 2019) > Fixed",
+            "CHANGELOG.md:796-805 Changelog > 0.12.0 (March 9th, 2020) > Fixed",
+            "tests/client/test_auth.py:310-319 tests.client.test_auth.test_auth_hidden_header"
+          ]
+        },
+        "concept-store-cookies": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "tests/client/test_cookies.py:18-31 tests.client.test_cookies.test_set_cookie",
+            "tests/client/test_cookies.py:8-15 tests.client.test_cookies.get_and_set_cookies",
+            "httpx/_models.py:1101-1108 httpx._models.Cookies.extract_cookies"
+          ]
+        },
+        "concept-idna": {
+          "rank": 9,
+          "file_rank": 9,
+          "top": [
+            "tests/models/test_headers.py:116-123 tests.models.test_headers.test_headers_decode_ascii",
+            "httpx/_urls.py:233-242 httpx._urls.URL.netloc",
+            "httpx/_models.py:166-189 httpx._models.Headers.encoding"
+          ]
+        },
+        "concept-json-body": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "docs/compatibility.md:178-190 Requests Compatibility Guide > Request body on HTTP methods",
+            "docs/compatibility.md:98-101 Requests Compatibility Guide > Content encoding",
+            "tests/conftest.py:90-98 tests.conftest.hello_world_json"
+          ]
+        },
+        "concept-callbacks": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "docs/advanced/event-hooks.md:1-65 docs/advanced/event-hooks.md",
+            "docs/compatibility.md:222-228 Requests Compatibility Guide > Event Hooks",
+            "docs/advanced/extensions.md:34-98 Extensions > Request Extensions > `\"trace\"`"
+          ]
+        },
+        "concept-elapsed": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "httpx/_models.py:578-589 httpx._models.Response.elapsed",
+            "httpx/_client.py:1001-1034 httpx._client.Client._send_single_request",
+            "docs/api.md:51-88 Developer Interface > `Response`"
+          ]
+        },
+        "concept-cli-download": {
+          "rank": null,
+          "file_rank": 5,
+          "top": [
+            "docs/quickstart.md:336-382 QuickStart > Streaming Responses",
+            "CHANGELOG.md:784-788 Changelog > 0.12.0 (March 9th, 2020) > Added",
+            "httpx/_models.py:961-972 httpx._models.Response.close"
+          ]
+        },
+        "concept-in-process-wsgi": {
+          "rank": 5,
+          "file_rank": 5,
+          "top": [
+            "docs/advanced/transports.md:38-45 WSGI Transport",
+            "docs/advanced/transports.md:86-93 ASGI Transport",
+            "docs/async.md:192-194 Async Support > Calling into Python Web Apps"
+          ]
+        },
+        "concept-cookie-conflict": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1143-1166 httpx._models.Cookies.get",
+            "httpx/_exceptions.py:280-288 httpx._exceptions.CookieConflict",
+            "httpx/_models.py:1168-1190 httpx._models.Cookies.delete"
+          ]
+        },
+        "concept-default-port": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urlparse.py:395-419 httpx._urlparse.normalize_port",
+            "httpx/_utils.py:205-217 httpx._utils.URLPattern.priority",
+            "tests/models/test_url.py:246-249 tests.models.test_url.test_url_normalized_port"
+          ]
+        },
+        "concept-pagination-links": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:841-853 httpx._models.Response.links",
+            "httpx/_models.py:93-127 httpx._models._parse_header_links",
+            "tests/models/test_headers.py:217-219 tests.models.test_headers.test_parse_header_links_no_link"
+          ]
+        },
+        "hard-short-url": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_urls.py:15-417 httpx._urls.URL",
+            "httpx/_models.py:628-633 httpx._models.Response.url",
+            "tests/conftest.py:225-228 tests.conftest.TestServer.url"
+          ]
+        },
+        "hard-short-codes": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_status_codes.py:8-151 httpx._status_codes.codes",
+            "httpx/_status_codes.py:1-162 httpx._status_codes",
+            "httpx/_status_codes.py:35-36 httpx._status_codes.codes.__str__"
+          ]
+        },
+        "hard-short-auth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:22-110 httpx._auth.Auth",
+            "httpx/_client.py:272-281 httpx._client.BaseClient.auth",
+            "tests/client/test_auth.py:226-228 tests.client.test_auth.test_custom_auth.auth"
+          ]
+        },
+        "hard-similar-client": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:594-826 httpx._client.Client",
+            "tests/client/__init__.py:1-1 tests.client",
+            "httpx/_client.py:188-591 httpx._client.BaseClient"
+          ]
+        },
+        "hard-similar-timeout": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_config.py:72-156 httpx._config.Timeout",
+            "httpx/_client.py:253-255 httpx._client.BaseClient.timeout",
+            "tests/test_config.py:103-105 tests.test_config.test_timeout_eq"
+          ]
+        },
+        "hard-reexport-client": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:594-826 httpx._client.Client",
+            "tests/client/__init__.py:1-1 tests.client",
+            "httpx/_client.py:1-2019 httpx._client"
+          ]
+        },
+        "hard-reexport-get": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_api.py:174-207 httpx._api.get",
+            "httpx/_client.py:1036-1063 httpx._client.Client.get",
+            "httpx/_models.py:1143-1166 httpx._models.Cookies.get"
+          ]
+        },
+        "hard-reexport-statuserror": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_exceptions.py:258-268 httpx._exceptions.HTTPStatusError",
+            "httpx/_exceptions.py:74-104 httpx._exceptions.HTTPError",
+            "httpx/_exceptions.py:265-268 httpx._exceptions.HTTPStatusError.__init__"
+          ]
+        },
+        "hard-typo-raise-for-status": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:794-829 httpx._models.Response.raise_for_status",
+            "tests/client/test_client.py:134-146 tests.client.test_client.test_raise_for_status",
+            "tests/models/test_responses.py:91-146 tests.models.test_responses.test_raise_for_status"
+          ]
+        },
+        "hard-typo-digestauth": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_auth.py:175-340 httpx._auth.DigestAuth",
+            "tests/client/test_auth.py:38-84 tests.client.test_auth.DigestApp",
+            "httpx/_auth.py:260-261 httpx._auth.DigestAuth._build_auth_header.digest"
+          ]
+        },
+        "hard-lowercase-asyncclient": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:1307-1541 httpx._client.AsyncClient",
+            "docs/api.md:44-48 Developer Interface > `AsyncClient`",
+            "docs/async.md:33-45 Async Support > API Differences > Making requests"
+          ]
+        },
+        "hard-private-same-origin": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_client.py:83-91 httpx._client._same_origin",
+            "tests/client/test_headers.py:240-247 tests.client.test_headers.test_same_origin",
+            "tests/client/test_headers.py:250-257 tests.client.test_headers.test_not_same_origin"
+          ]
+        },
+        "hard-similar-headers-get": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:242-250 httpx._models.Headers.get",
+            "httpx/_multipart.py:287-292 httpx._multipart.MultipartStream.get_headers",
+            "httpx/_models.py:139-379 httpx._models.Headers"
+          ]
+        },
+        "hard-similar-aiter-lines": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_models.py:1028-1035 httpx._models.Response.aiter_lines",
+            "tests/models/test_responses.py:671-681 tests.models.test_responses.test_aiter_lines",
+            "httpx/_models.py:926-933 httpx._models.Response.iter_lines"
+          ]
+        },
+        "hard-constant-supported-decoders": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:381-387 httpx._decoders.SUPPORTED_DECODERS",
+            "httpx/_decoders.py:1-393 httpx._decoders",
+            "httpx/_decoders.py:56-82 httpx._decoders.DeflateDecoder"
+          ]
+        },
+        "hard-words-byte-chunker": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "httpx/_decoders.py:228-264 httpx._decoders.ByteChunker",
+            "httpx/_models.py:884-905 httpx._models.Response.iter_bytes",
+            "httpx/_models.py:982-1005 httpx._models.Response.aiter_bytes"
+          ]
+        },
+        "docs-http2": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/http2.md:19-52 HTTP/2 > Enabling HTTP/2",
+            "docs/http2.md:54-68 HTTP/2 > Inspecting the HTTP version",
+            "CHANGELOG.md:942-953 Changelog > 0.9.0 (December 6th, 2019) > Changed"
+          ]
+        },
+        "docs-disable-timeouts": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/quickstart.md:448-467 QuickStart > Timeouts",
+            "CHANGELOG.md:942-953 Changelog > 0.9.0 (December 6th, 2019) > Changed",
+            "docs/advanced/timeouts.md:30-39 Setting a default timeout on a client"
+          ]
+        },
+        "docs-client-certificate": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/ssl.md:60-70 Client side certificates",
+            "docs/advanced/ssl.md:88-101 Making HTTPS requests to a local server",
+            "CHANGELOG.md:248-253 Changelog > 0.21.0 (15th November, 2021) > Added"
+          ]
+        },
+        "docs-no-proxy": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/environment_variables.md:37-53 Environment Variables > Proxies > `NO_PROXY`",
+            "httpx/_utils.py:30-76 httpx._utils.get_environment_proxies",
+            "docs/advanced/transports.md:448-454 Mounting transports > Environment variables"
+          ]
+        },
+        "docs-socks": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/proxies.md:68-83 SOCKS",
+            "docs/advanced/proxies.md:52-62 Proxy mechanisms > FORWARD vs TUNNEL",
+            "CHANGELOG.md:212-215 Changelog > 0.22.0 (26th January, 2022) > Added"
+          ]
+        },
+        "docs-mocking": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/transports.md:246-269 Mock transports",
+            "tests/client/test_auth.py:23-35 tests.client.test_auth.App",
+            "tests/client/test_auth.py:742-757 tests.client.test_auth.test_async_auth"
+          ]
+        },
+        "docs-requests-redirects": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/compatibility.md:8-26 Requests Compatibility Guide > Redirects",
+            "docs/compatibility.md:48-68 Requests Compatibility Guide > Determining the next redirect request",
+            "CHANGELOG.md:259-300 Changelog > 0.20.0 (13th October, 2021)"
+          ]
+        },
+        "docs-download-progress": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/advanced/clients.md:179-232 Monitoring download progress",
+            "docs/advanced/clients.md:234-264 Monitoring upload progress",
+            "httpx/_main.py:251-270 httpx._main.download_response"
+          ]
+        },
+        "docs-trio": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/async.md:155-173 Async Support > Supported async environments > [Trio](https://github.com/python-trio/trio)",
+            "docs/async.md:131-136 Async Support > Supported async environments",
+            "docs/async.md:176-190 Async Support > Supported async environments > [AnyIO](https://github.com/agronholm/anyio)"
+          ]
+        },
+        "docs-multipart-upload": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "docs/quickstart.md:172-222 QuickStart > Sending Multipart File Uploads",
+            "docs/advanced/clients.md:266-324 Multipart file encoding",
+            "tests/test_content.py:255-295 tests.test_content.test_multipart_files_content"
+          ]
+        }
+      }
+    }
+  }
+}

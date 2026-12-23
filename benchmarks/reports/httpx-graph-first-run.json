@@ -1,0 +1,4291 @@
+{
+  "details": {
+    "Repository": "https://github.com/encode/httpx",
+    "Commit": "`26d48e0634e6ee9cdc0533996db289ce4b430177`",
+    "Trace": "1280 pieces of code ran, 3776 distinct calls",
+    "Date": "2026-10-06"
+  },
+  "recall": {
+    "observed": 1731,
+    "found": 1398,
+    "recall": 0.8076256499133448,
+    "found_by": {
+      "exact": 269,
+      "import": 856,
+      "name": 273
+    },
+    "observed_outside_tests": 501,
+    "found_outside_tests": 350,
+    "recall_outside_tests": 0.6986027944111777,
+    "implicit_calls_left_out": 1260,
+    "missed_from_code_into_tests": 62
+  },
+  "precision": {
+    "exact": {
+      "edges": 387,
+      "confirmed": 308,
+      "contradicted": 12,
+      "line_not_run": 1,
+      "not_observable": 66,
+      "precision": 0.9625
+    },
+    "import": {
+      "edges": 1067,
+      "confirmed": 1030,
+      "contradicted": 2,
+      "line_not_run": 18,
+      "not_observable": 17,
+      "precision": 0.998062015503876
+    },
+    "name": {
+      "edges": 738,
+      "confirmed": 401,
+      "contradicted": 306,
+      "line_not_run": 2,
+      "not_observable": 29,
+      "precision": 0.5671852899575672
+    }
+  },
+  "missed": [
+    {
+      "caller": "httpx._api.request",
+      "callee": "httpx._client.Client.request",
+      "path": "httpx/_api.py",
+      "line": 109
+    },
+    {
+      "caller": "httpx._auth.FunctionAuth.auth_flow",
+      "callee": "tests.client.test_auth.test_custom_auth.auth",
+      "path": "httpx/_auth.py",
+      "line": 123
+    },
+    {
+      "caller": "httpx._auth.DigestAuth._build_auth_header",
+      "callee": "tests.test_auth.test_digest_auth_rfc_7616_md5.mock_get_client_nonce",
+      "path": "httpx/_auth.py",
+      "line": 271
+    },
+    {
+      "caller": "httpx._auth.DigestAuth._build_auth_header",
+      "callee": "tests.test_auth.test_digest_auth_rfc_7616_sha_256.mock_get_client_nonce",
+      "path": "httpx/_auth.py",
+      "line": 271
+    },
+    {
+      "caller": "httpx._client.BoundSyncStream.close",
+      "callee": "httpx._transports.default.ResponseStream.close",
+      "path": "httpx/_client.py",
+      "line": 159
+    },
+    {
+      "caller": "httpx._client.BoundSyncStream.close",
+      "callee": "httpx._transports.wsgi.WSGIByteStream.close",
+      "path": "httpx/_client.py",
+      "line": 159
+    },
+    {
+      "caller": "httpx._client.BoundAsyncStream.aclose",
+      "callee": "httpx._transports.default.AsyncResponseStream.aclose",
+      "path": "httpx/_client.py",
+      "line": 182
+    },
+    {
+      "caller": "httpx._client.BoundAsyncStream.aclose",
+      "callee": "httpx._types.AsyncByteStream.aclose",
+      "path": "httpx/_client.py",
+      "line": 182
+    },
+    {
+      "caller": "httpx._client.BoundAsyncStream.aclose",
+      "callee": "tests.client.test_async_client.test_cancellation_during_stream.response_with_cancel_during_stream.CancelledStream.aclose",
+      "path": "httpx/_client.py",
+      "line": 182
+    },
+    {
+      "caller": "httpx._client.BaseClient.headers",
+      "callee": "httpx._models.Headers.update",
+      "path": "httpx/_client.py",
+      "line": 315
+    },
+    {
+      "caller": "httpx._client.BaseClient._merge_cookies",
+      "callee": "httpx._models.Cookies.update",
+      "path": "httpx/_client.py",
+      "line": 420
+    },
+    {
+      "caller": "httpx._client.BaseClient._merge_headers",
+      "callee": "httpx._models.Headers.update",
+      "path": "httpx/_client.py",
+      "line": 430
+    },
+    {
+      "caller": "httpx._client.BaseClient._redirect_url",
+      "callee": "httpx._urls.URL.join",
+      "path": "httpx/_client.py",
+      "line": 538
+    },
+    {
+      "caller": "httpx._client.Client.stream",
+      "callee": "httpx._models.Response.close",
+      "path": "httpx/_client.py",
+      "line": 877
+    },
+    {
+      "caller": "httpx._client.Client.send",
+      "callee": "httpx._models.Response.close",
+      "path": "httpx/_client.py",
+      "line": 927
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_auth",
+      "callee": "httpx._models.Response.close",
+      "path": "httpx/_client.py",
+      "line": 959
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_event_hooks.on_request",
+      "path": "httpx/_client.py",
+      "line": 977
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_event_hooks_with_redirect.on_request",
+      "path": "httpx/_client.py",
+      "line": 977
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_event_hooks.on_response",
+      "path": "httpx/_client.py",
+      "line": 982
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_event_hooks_raising_exception.raise_on_4xx_5xx",
+      "path": "httpx/_client.py",
+      "line": 982
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_event_hooks_with_redirect.on_response",
+      "path": "httpx/_client.py",
+      "line": 982
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_redirects",
+      "callee": "httpx._models.Response.close",
+      "path": "httpx/_client.py",
+      "line": 998
+    },
+    {
+      "caller": "httpx._client.Client._send_single_request",
+      "callee": "tests.client.test_redirects.ConsumeBodyTransport.handle_request",
+      "path": "httpx/_client.py",
+      "line": 1014
+    },
+    {
+      "caller": "httpx._client.Client.close",
+      "callee": "httpx._transports.base.BaseTransport.close",
+      "path": "httpx/_client.py",
+      "line": 1270
+    },
+    {
+      "caller": "httpx._client.AsyncClient.stream",
+      "callee": "httpx._models.Response.aclose",
+      "path": "httpx/_client.py",
+      "line": 1592
+    },
+    {
+      "caller": "httpx._client.AsyncClient.send",
+      "callee": "httpx._models.Response.aclose",
+      "path": "httpx/_client.py",
+      "line": 1642
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_auth",
+      "callee": "httpx._models.Response.aclose",
+      "path": "httpx/_client.py",
+      "line": 1674
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_async_event_hooks.on_request",
+      "path": "httpx/_client.py",
+      "line": 1692
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_async_event_hooks_with_redirect.on_request",
+      "path": "httpx/_client.py",
+      "line": 1692
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_async_event_hooks.on_response",
+      "path": "httpx/_client.py",
+      "line": 1697
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_async_event_hooks_raising_exception.raise_on_4xx_5xx",
+      "path": "httpx/_client.py",
+      "line": 1697
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_redirects",
+      "callee": "tests.client.test_event_hooks.test_async_event_hooks_with_redirect.on_response",
+      "path": "httpx/_client.py",
+      "line": 1697
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_redirects",
+      "callee": "httpx._models.Response.aclose",
+      "path": "httpx/_client.py",
+      "line": 1714
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_single_request",
+      "callee": "tests.client.test_auth.ConsumeBodyTransport.handle_async_request",
+      "path": "httpx/_client.py",
+      "line": 1730
+    },
+    {
+      "caller": "httpx._client.AsyncClient.aclose",
+      "callee": "httpx._transports.base.AsyncBaseTransport.aclose",
+      "path": "httpx/_client.py",
+      "line": 1985
+    },
+    {
+      "caller": "httpx._content.AsyncIteratorByteStream.__aiter__",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "httpx/_content.py",
+      "line": 85
+    },
+    {
+      "caller": "httpx._decoders.DeflateDecoder.decode",
+      "callee": "httpx._decoders.DeflateDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 75
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.decode",
+      "callee": "httpx._decoders.BrotliDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 218
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.decode",
+      "callee": "httpx._decoders.DeflateDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 218
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.decode",
+      "callee": "httpx._decoders.GZipDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 218
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.decode",
+      "callee": "httpx._decoders.IdentityDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 218
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.flush",
+      "callee": "httpx._decoders.BrotliDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 224
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.flush",
+      "callee": "httpx._decoders.BrotliDecoder.flush",
+      "path": "httpx/_decoders.py",
+      "line": 224
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.flush",
+      "callee": "httpx._decoders.DeflateDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 224
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.flush",
+      "callee": "httpx._decoders.DeflateDecoder.flush",
+      "path": "httpx/_decoders.py",
+      "line": 224
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.flush",
+      "callee": "httpx._decoders.GZipDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 224
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.flush",
+      "callee": "httpx._decoders.GZipDecoder.flush",
+      "path": "httpx/_decoders.py",
+      "line": 224
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.flush",
+      "callee": "httpx._decoders.IdentityDecoder.decode",
+      "path": "httpx/_decoders.py",
+      "line": 224
+    },
+    {
+      "caller": "httpx._decoders.MultiDecoder.flush",
+      "callee": "httpx._decoders.IdentityDecoder.flush",
+      "path": "httpx/_decoders.py",
+      "line": 224
+    },
+    {
+      "caller": "httpx._main.get_lexer_for_response",
+      "callee": "httpx._models.Headers.get",
+      "path": "httpx/_main.py",
+      "line": 104
+    },
+    {
+      "caller": "httpx._main.download_response",
+      "callee": "httpx._models.Headers.get",
+      "path": "httpx/_main.py",
+      "line": 254
+    },
+    {
+      "caller": "httpx._models.Headers.update",
+      "callee": "httpx._models.Headers.keys",
+      "path": "httpx/_models.py",
+      "line": 276
+    },
+    {
+      "caller": "httpx._models.Request.__init__",
+      "callee": "httpx._models.Headers.get",
+      "path": "httpx/_models.py",
+      "line": 407
+    },
+    {
+      "caller": "httpx._models.Response.text",
+      "callee": "httpx._decoders.TextDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 649
+    },
+    {
+      "caller": "httpx._models.Response.text",
+      "callee": "httpx._decoders.TextDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 649
+    },
+    {
+      "caller": "httpx._models.Response.encoding",
+      "callee": "tests.client.test_client.autodetect",
+      "path": "httpx/_models.py",
+      "line": 670
+    },
+    {
+      "caller": "httpx._models.Response.encoding",
+      "callee": "tests.models.test_responses.autodetect",
+      "path": "httpx/_models.py",
+      "line": 670
+    },
+    {
+      "caller": "httpx._models.Response.encoding",
+      "callee": "tests.test_decoders.test_text_decoder_with_autodetect.autodetect",
+      "path": "httpx/_models.py",
+      "line": 670
+    },
+    {
+      "caller": "httpx._models.Response.charset_encoding",
+      "callee": "httpx._models.Headers.get",
+      "path": "httpx/_models.py",
+      "line": 693
+    },
+    {
+      "caller": "httpx._models.Response._get_content_decoder",
+      "callee": "httpx._decoders.BrotliDecoder",
+      "path": "httpx/_models.py",
+      "line": 711
+    },
+    {
+      "caller": "httpx._models.Response._get_content_decoder",
+      "callee": "httpx._decoders.DeflateDecoder",
+      "path": "httpx/_models.py",
+      "line": 711
+    },
+    {
+      "caller": "httpx._models.Response._get_content_decoder",
+      "callee": "httpx._decoders.GZipDecoder",
+      "path": "httpx/_models.py",
+      "line": 711
+    },
+    {
+      "caller": "httpx._models.Response._get_content_decoder",
+      "callee": "httpx._decoders.ZStandardDecoder",
+      "path": "httpx/_models.py",
+      "line": 711
+    },
+    {
+      "caller": "httpx._models.Response.links",
+      "callee": "httpx._models.Headers.get",
+      "path": "httpx/_models.py",
+      "line": 846
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.BrotliDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 898
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.DeflateDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 898
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.GZipDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 898
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.IdentityDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 898
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.MultiDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 898
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.ZStandardDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 898
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.ByteChunker.decode",
+      "path": "httpx/_models.py",
+      "line": 899
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.BrotliDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 901
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.DeflateDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 901
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.GZipDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 901
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.IdentityDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 901
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.MultiDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 901
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.ZStandardDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 901
+    },
+    {
+      "caller": "httpx._models.Response.iter_bytes",
+      "callee": "httpx._decoders.ByteChunker.flush",
+      "path": "httpx/_models.py",
+      "line": 904
+    },
+    {
+      "caller": "httpx._models.Response.iter_text",
+      "callee": "httpx._decoders.TextDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 917
+    },
+    {
+      "caller": "httpx._models.Response.iter_text",
+      "callee": "httpx._decoders.TextDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 920
+    },
+    {
+      "caller": "httpx._models.Response.iter_text",
+      "callee": "httpx._decoders.TextChunker.decode",
+      "path": "httpx/_models.py",
+      "line": 921
+    },
+    {
+      "caller": "httpx._models.Response.iter_text",
+      "callee": "httpx._decoders.TextChunker.flush",
+      "path": "httpx/_models.py",
+      "line": 923
+    },
+    {
+      "caller": "httpx._models.Response.iter_lines",
+      "callee": "httpx._decoders.LineDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 930
+    },
+    {
+      "caller": "httpx._models.Response.iter_lines",
+      "callee": "httpx._decoders.LineDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 932
+    },
+    {
+      "caller": "httpx._models.Response.iter_raw",
+      "callee": "httpx._decoders.ByteChunker.decode",
+      "path": "httpx/_models.py",
+      "line": 953
+    },
+    {
+      "caller": "httpx._models.Response.iter_raw",
+      "callee": "httpx._decoders.ByteChunker.flush",
+      "path": "httpx/_models.py",
+      "line": 956
+    },
+    {
+      "caller": "httpx._models.Response.close",
+      "callee": "httpx._client.BoundSyncStream.close",
+      "path": "httpx/_models.py",
+      "line": 972
+    },
+    {
+      "caller": "httpx._models.Response.close",
+      "callee": "httpx._types.SyncByteStream.close",
+      "path": "httpx/_models.py",
+      "line": 972
+    },
+    {
+      "caller": "httpx._models.Response.aiter_bytes",
+      "callee": "httpx._decoders.GZipDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 998
+    },
+    {
+      "caller": "httpx._models.Response.aiter_bytes",
+      "callee": "httpx._decoders.IdentityDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 998
+    },
+    {
+      "caller": "httpx._models.Response.aiter_bytes",
+      "callee": "httpx._decoders.ByteChunker.decode",
+      "path": "httpx/_models.py",
+      "line": 999
+    },
+    {
+      "caller": "httpx._models.Response.aiter_bytes",
+      "callee": "httpx._decoders.GZipDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 1001
+    },
+    {
+      "caller": "httpx._models.Response.aiter_bytes",
+      "callee": "httpx._decoders.IdentityDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 1001
+    },
+    {
+      "caller": "httpx._models.Response.aiter_bytes",
+      "callee": "httpx._decoders.ByteChunker.flush",
+      "path": "httpx/_models.py",
+      "line": 1004
+    },
+    {
+      "caller": "httpx._models.Response.aiter_text",
+      "callee": "httpx._decoders.TextDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 1019
+    },
+    {
+      "caller": "httpx._models.Response.aiter_text",
+      "callee": "httpx._decoders.TextChunker.decode",
+      "path": "httpx/_models.py",
+      "line": 1020
+    },
+    {
+      "caller": "httpx._models.Response.aiter_text",
+      "callee": "httpx._decoders.TextDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 1022
+    },
+    {
+      "caller": "httpx._models.Response.aiter_text",
+      "callee": "httpx._decoders.TextChunker.flush",
+      "path": "httpx/_models.py",
+      "line": 1025
+    },
+    {
+      "caller": "httpx._models.Response.aiter_lines",
+      "callee": "httpx._decoders.LineDecoder.decode",
+      "path": "httpx/_models.py",
+      "line": 1032
+    },
+    {
+      "caller": "httpx._models.Response.aiter_lines",
+      "callee": "httpx._decoders.LineDecoder.flush",
+      "path": "httpx/_models.py",
+      "line": 1034
+    },
+    {
+      "caller": "httpx._models.Response.aiter_raw",
+      "callee": "httpx._decoders.ByteChunker.decode",
+      "path": "httpx/_models.py",
+      "line": 1057
+    },
+    {
+      "caller": "httpx._models.Response.aiter_raw",
+      "callee": "httpx._decoders.ByteChunker.flush",
+      "path": "httpx/_models.py",
+      "line": 1060
+    },
+    {
+      "caller": "httpx._models.Response.aclose",
+      "callee": "httpx._client.BoundAsyncStream.aclose",
+      "path": "httpx/_models.py",
+      "line": 1076
+    },
+    {
+      "caller": "httpx._models.Response.aclose",
+      "callee": "httpx._types.AsyncByteStream.aclose",
+      "path": "httpx/_models.py",
+      "line": 1076
+    },
+    {
+      "caller": "httpx._models.Cookies._CookieCompatRequest.__init__",
+      "callee": "httpx._models.Headers.keys",
+      "path": "httpx/_models.py",
+      "line": 1252
+    },
+    {
+      "caller": "httpx._multipart._format_form_param",
+      "callee": "httpx._multipart._format_form_param.replacer",
+      "path": "httpx/_multipart.py",
+      "line": 41
+    },
+    {
+      "caller": "httpx._multipart.FileField.render_data",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "httpx/_multipart.py",
+      "line": 214
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "tests.test_asgi.echo_body",
+      "path": "httpx/_transports/asgi.py",
+      "line": 170
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "tests.test_asgi.echo_headers",
+      "path": "httpx/_transports/asgi.py",
+      "line": 170
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "tests.test_asgi.echo_path",
+      "path": "httpx/_transports/asgi.py",
+      "line": 170
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "tests.test_asgi.echo_raw_path",
+      "path": "httpx/_transports/asgi.py",
+      "line": 170
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "tests.test_asgi.hello_world",
+      "path": "httpx/_transports/asgi.py",
+      "line": 170
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "tests.test_asgi.raise_exc",
+      "path": "httpx/_transports/asgi.py",
+      "line": 170
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "tests.test_asgi.raise_exc_after_response",
+      "path": "httpx/_transports/asgi.py",
+      "line": 170
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "tests.test_asgi.test_asgi_disconnect_after_response_complete.read_body",
+      "path": "httpx/_transports/asgi.py",
+      "line": 170
+    },
+    {
+      "caller": "httpx._transports.base.BaseTransport.__exit__",
+      "callee": "tests.client.test_client.test_context_managed_transport.Transport.close",
+      "path": "httpx/_transports/base.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.base.BaseTransport.__exit__",
+      "callee": "tests.client.test_client.test_context_managed_transport_and_mount.Transport.close",
+      "path": "httpx/_transports/base.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.base.AsyncBaseTransport.__aexit__",
+      "callee": "tests.client.test_async_client.test_context_managed_transport.Transport.aclose",
+      "path": "httpx/_transports/base.py",
+      "line": 75
+    },
+    {
+      "caller": "httpx._transports.base.AsyncBaseTransport.__aexit__",
+      "callee": "tests.client.test_async_client.test_context_managed_transport_and_mount.Transport.aclose",
+      "path": "httpx/_transports/base.py",
+      "line": 75
+    },
+    {
+      "caller": "httpx._transports.default.map_httpcore_exceptions",
+      "callee": "httpx._exceptions.RequestError",
+      "path": "httpx/_transports/default.py",
+      "line": 118
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_client.echo_raw_headers",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_client.hello_world",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_client.mounted",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_client.test_client_decode_text_using_autodetect.cp1252_but_no_content_type",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_client.test_client_decode_text_using_explicit_encoding.cp1252_but_no_content_type",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_client.unmounted",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_cookies.get_and_set_cookies",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_event_hooks.app",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_headers.echo_headers",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_headers.echo_repeated_headers_items",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_headers.echo_repeated_headers_multi_items",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_queryparams.hello_world",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_redirects.cookie_sessions",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.client.test_redirects.redirects",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.test_auth.set_cookies",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "tests.test_multipart.echo_request_content",
+      "path": "httpx/_transports/mock.py",
+      "line": 24
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_async_request",
+      "callee": "tests.client.test_async_client.hello_world",
+      "path": "httpx/_transports/mock.py",
+      "line": 34
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_async_request",
+      "callee": "tests.client.test_async_client.mounted",
+      "path": "httpx/_transports/mock.py",
+      "line": 34
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_async_request",
+      "callee": "tests.client.test_async_client.test_cancellation_during_stream.response_with_cancel_during_stream",
+      "path": "httpx/_transports/mock.py",
+      "line": 34
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_async_request",
+      "callee": "tests.client.test_async_client.unmounted",
+      "path": "httpx/_transports/mock.py",
+      "line": 34
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_async_request",
+      "callee": "tests.client.test_event_hooks.app",
+      "path": "httpx/_transports/mock.py",
+      "line": 34
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_async_request",
+      "callee": "tests.client.test_redirects.redirects",
+      "path": "httpx/_transports/mock.py",
+      "line": 34
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_async_request",
+      "callee": "tests.client.test_async_client.test_async_mock_transport.hello_world",
+      "path": "httpx/_transports/mock.py",
+      "line": 41
+    },
+    {
+      "caller": "httpx._transports.wsgi.WSGITransport.handle_request",
+      "callee": "tests.test_wsgi.echo_body",
+      "path": "httpx/_transports/wsgi.py",
+      "line": 134
+    },
+    {
+      "caller": "httpx._transports.wsgi.WSGITransport.handle_request",
+      "callee": "tests.test_wsgi.echo_body_with_response_stream",
+      "path": "httpx/_transports/wsgi.py",
+      "line": 134
+    },
+    {
+      "caller": "httpx._transports.wsgi.WSGITransport.handle_request",
+      "callee": "tests.test_wsgi.log_to_wsgi_log_buffer",
+      "path": "httpx/_transports/wsgi.py",
+      "line": 134
+    },
+    {
+      "caller": "httpx._transports.wsgi.WSGITransport.handle_request",
+      "callee": "tests.test_wsgi.raise_exc",
+      "path": "httpx/_transports/wsgi.py",
+      "line": 134
+    },
+    {
+      "caller": "httpx._transports.wsgi.WSGITransport.handle_request",
+      "callee": "tests.test_wsgi.test_wsgi_server_port.app",
+      "path": "httpx/_transports/wsgi.py",
+      "line": 134
+    },
+    {
+      "caller": "httpx._transports.wsgi.WSGITransport.handle_request",
+      "callee": "tests.test_wsgi.test_wsgi_server_protocol.app",
+      "path": "httpx/_transports/wsgi.py",
+      "line": 134
+    },
+    {
+      "caller": "httpx._urls.URL.copy_add_param",
+      "callee": "httpx._urls.QueryParams.add",
+      "path": "httpx/_urls.py",
+      "line": 346
+    },
+    {
+      "caller": "httpx._urls.URL.copy_remove_param",
+      "callee": "httpx._urls.QueryParams.remove",
+      "path": "httpx/_urls.py",
+      "line": 349
+    },
+    {
+      "caller": "tests.client.test_async_client.test_get",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_async_client.py",
+      "line": 15
+    },
+    {
+      "caller": "tests.client.test_async_client.test_get_invalid_url",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_async_client.py",
+      "line": 36
+    },
+    {
+      "caller": "tests.client.test_async_client.test_build_request",
+      "callee": "httpx._models.Headers.update",
+      "path": "tests/client/test_async_client.py",
+      "line": 45
+    },
+    {
+      "caller": "tests.client.test_async_client.test_raise_for_status",
+      "callee": "httpx._client.AsyncClient.request",
+      "path": "tests/client/test_async_client.py",
+      "line": 118
+    },
+    {
+      "caller": "tests.client.test_async_client.test_client_closed_state_using_implicit_open",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_async_client.py",
+      "line": 264
+    },
+    {
+      "caller": "tests.client.test_async_client.test_client_closed_state_using_implicit_open",
+      "callee": "httpx._client.AsyncClient.aclose",
+      "path": "tests/client/test_async_client.py",
+      "line": 267
+    },
+    {
+      "caller": "tests.client.test_async_client.test_client_closed_state_using_with_block",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_async_client.py",
+      "line": 284
+    },
+    {
+      "caller": "tests.client.test_async_client.test_mounted_transport",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_async_client.py",
+      "line": 311
+    },
+    {
+      "caller": "tests.client.test_async_client.test_async_mock_transport",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_async_client.py",
+      "line": 324
+    },
+    {
+      "caller": "tests.client.test_async_client.test_cancellation_during_stream",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_async_client.py",
+      "line": 365
+    },
+    {
+      "caller": "tests.client.test_async_client.test_server_extensions",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_async_client.py",
+      "line": 373
+    },
+    {
+      "caller": "tests.client.test_auth.App.__call__",
+      "callee": "httpx._models.Headers.get",
+      "path": "tests/client/test_auth.py",
+      "line": 34
+    },
+    {
+      "caller": "tests.client.test_auth.DigestApp.__call__",
+      "callee": "httpx._models.Headers.get",
+      "path": "tests/client/test_auth.py",
+      "line": 56
+    },
+    {
+      "caller": "tests.client.test_auth.test_basic_auth",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 169
+    },
+    {
+      "caller": "tests.client.test_auth.test_basic_auth_in_url",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 200
+    },
+    {
+      "caller": "tests.client.test_auth.test_basic_auth_on_session",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 215
+    },
+    {
+      "caller": "tests.client.test_auth.test_custom_auth",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 231
+    },
+    {
+      "caller": "tests.client.test_auth.test_netrc_auth_credentials_exist",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_auth.py",
+      "line": 248
+    },
+    {
+      "caller": "tests.client.test_auth.test_netrc_auth_credentials_do_not_exist",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_auth.py",
+      "line": 267
+    },
+    {
+      "caller": "tests.client.test_auth.test_auth_disable_per_request",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 297
+    },
+    {
+      "caller": "tests.client.test_auth.test_auth_hidden_header",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 317
+    },
+    {
+      "caller": "tests.client.test_auth.test_auth_property",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 333
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_returns_no_auth_if_no_digest_header_in_response",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 363
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_returns_no_auth_if_alternate_auth_scheme",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_auth.py",
+      "line": 377
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_200_response_including_digest_auth_header",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 392
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_401_response_without_digest_auth_header",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 406
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 435
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_no_specified_qop",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 466
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_qop_including_spaces_and_auth_returns_auth",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 498
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_qop_auth_int_not_implemented",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 512
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_qop_must_be_auth_or_auth_int",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 523
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_incorrect_credentials",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 533
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_reuses_challenge",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 546
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_resets_nonce_count_after_401",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 563
+    },
+    {
+      "caller": "tests.client.test_auth.test_async_digest_auth_raises_protocol_error_on_malformed_header",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 613
+    },
+    {
+      "caller": "tests.client.test_auth.test_sync_digest_auth_raises_protocol_error_on_malformed_header",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_auth.py",
+      "line": 632
+    },
+    {
+      "caller": "tests.client.test_auth.test_async_auth_history",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 646
+    },
+    {
+      "caller": "tests.client.test_auth.test_sync_auth_history",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_auth.py",
+      "line": 672
+    },
+    {
+      "caller": "tests.client.test_auth.test_async_auth_reads_response_body",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 720
+    },
+    {
+      "caller": "tests.client.test_auth.test_sync_auth_reads_response_body",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_auth.py",
+      "line": 736
+    },
+    {
+      "caller": "tests.client.test_auth.test_async_auth",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_auth.py",
+      "line": 754
+    },
+    {
+      "caller": "tests.client.test_auth.test_sync_auth",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_auth.py",
+      "line": 769
+    },
+    {
+      "caller": "tests.client.test_client.test_get",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 19
+    },
+    {
+      "caller": "tests.client.test_client.test_get_invalid_url",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 44
+    },
+    {
+      "caller": "tests.client.test_client.test_build_request",
+      "callee": "httpx._models.Headers.update",
+      "path": "tests/client/test_client.py",
+      "line": 53
+    },
+    {
+      "caller": "tests.client.test_client.test_build_post_request",
+      "callee": "httpx._models.Headers.update",
+      "path": "tests/client/test_client.py",
+      "line": 68
+    },
+    {
+      "caller": "tests.client.test_client.test_raise_for_status",
+      "callee": "httpx._client.Client.request",
+      "path": "tests/client/test_client.py",
+      "line": 137
+    },
+    {
+      "caller": "tests.client.test_client.test_base_url",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 187
+    },
+    {
+      "caller": "tests.client.test_client.test_client_closed_state_using_implicit_open",
+      "callee": "httpx._client.Client.close",
+      "path": "tests/client/test_client.py",
+      "line": 312
+    },
+    {
+      "caller": "tests.client.test_client.test_client_closed_state_using_implicit_open",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 318
+    },
+    {
+      "caller": "tests.client.test_client.test_client_closed_state_using_with_block",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 333
+    },
+    {
+      "caller": "tests.client.test_client.test_raw_client_header",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 354
+    },
+    {
+      "caller": "tests.client.test_client.test_mounted_transport",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 387
+    },
+    {
+      "caller": "tests.client.test_client.test_all_mounted_transport",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 397
+    },
+    {
+      "caller": "tests.client.test_client.test_server_extensions",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 405
+    },
+    {
+      "caller": "tests.client.test_client.test_client_decode_text_using_autodetect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 430
+    },
+    {
+      "caller": "tests.client.test_client.test_client_decode_text_using_explicit_encoding",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_client.py",
+      "line": 457
+    },
+    {
+      "caller": "tests.client.test_cookies.get_and_set_cookies",
+      "callee": "httpx._models.Headers.get",
+      "path": "tests/client/test_cookies.py",
+      "line": 10
+    },
+    {
+      "caller": "tests.client.test_cookies.test_set_cookie",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_cookies.py",
+      "line": 28
+    },
+    {
+      "caller": "tests.client.test_cookies.test_set_per_request_cookie_is_deprecated",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_cookies.py",
+      "line": 43
+    },
+    {
+      "caller": "tests.client.test_cookies.test_set_cookie_with_cookiejar",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_cookies.py",
+      "line": 80
+    },
+    {
+      "caller": "tests.client.test_cookies.test_setting_client_cookies_to_cookiejar",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_cookies.py",
+      "line": 117
+    },
+    {
+      "caller": "tests.client.test_cookies.test_set_cookie_with_cookies_model",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_cookies.py",
+      "line": 134
+    },
+    {
+      "caller": "tests.client.test_cookies.test_get_cookie",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_cookies.py",
+      "line": 144
+    },
+    {
+      "caller": "tests.client.test_cookies.test_cookie_persistence",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_cookies.py",
+      "line": 157
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_event_hooks.on_request",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 20
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_event_hooks.on_response",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 23
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_event_hooks",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 30
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_event_hooks_raising_exception",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 61
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_async_event_hooks.on_request",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 71
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_async_event_hooks.on_response",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 74
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_async_event_hooks",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 81
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_async_event_hooks_raising_exception",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 113
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_event_hooks_with_redirect.on_request",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 126
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_event_hooks_with_redirect.on_response",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 129
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_event_hooks_with_redirect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 138
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_async_event_hooks_with_redirect.on_request",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 183
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_async_event_hooks_with_redirect.on_response",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 186
+    },
+    {
+      "caller": "tests.client.test_event_hooks.test_async_event_hooks_with_redirect",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_event_hooks.py",
+      "line": 195
+    },
+    {
+      "caller": "tests.client.test_headers.echo_headers",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_headers.py",
+      "line": 9
+    },
+    {
+      "caller": "tests.client.test_headers.echo_repeated_headers_items",
+      "callee": "httpx._models.Headers.items",
+      "path": "tests/client/test_headers.py",
+      "line": 19
+    },
+    {
+      "caller": "tests.client.test_headers.test_client_header",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 31
+    },
+    {
+      "caller": "tests.client.test_headers.test_header_merge",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 53
+    },
+    {
+      "caller": "tests.client.test_headers.test_header_merge_conflicting_headers",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 75
+    },
+    {
+      "caller": "tests.client.test_headers.test_header_update",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 93
+    },
+    {
+      "caller": "tests.client.test_headers.test_header_update",
+      "callee": "httpx._models.Headers.update",
+      "path": "tests/client/test_headers.py",
+      "line": 94
+    },
+    {
+      "caller": "tests.client.test_headers.test_header_repeated_items",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 126
+    },
+    {
+      "caller": "tests.client.test_headers.test_header_repeated_multi_items",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 143
+    },
+    {
+      "caller": "tests.client.test_headers.test_remove_default_header",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 161
+    },
+    {
+      "caller": "tests.client.test_headers.test_host_with_auth_and_port_in_url",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 197
+    },
+    {
+      "caller": "tests.client.test_headers.test_host_with_non_default_port_in_url",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_headers.py",
+      "line": 220
+    },
+    {
+      "caller": "tests.client.test_proxies.test_proxies_environ",
+      "callee": "httpx._client.AsyncClient",
+      "path": "tests/client/test_proxies.py",
+      "line": 230
+    },
+    {
+      "caller": "tests.client.test_proxies.test_proxies_environ",
+      "callee": "httpx._client.Client",
+      "path": "tests/client/test_proxies.py",
+      "line": 230
+    },
+    {
+      "caller": "tests.client.test_queryparams.test_client_queryparams_echo",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_queryparams.py",
+      "line": 32
+    },
+    {
+      "caller": "tests.client.test_redirects.redirects",
+      "callee": "httpx._urls.QueryParams.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 50
+    },
+    {
+      "caller": "tests.client.test_redirects.redirects",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/client/test_redirects.py",
+      "line": 76
+    },
+    {
+      "caller": "tests.client.test_redirects.test_redirect_303",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 134
+    },
+    {
+      "caller": "tests.client.test_redirects.test_relative_redirect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 184
+    },
+    {
+      "caller": "tests.client.test_redirects.test_malformed_redirect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 195
+    },
+    {
+      "caller": "tests.client.test_redirects.test_invalid_redirect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 206
+    },
+    {
+      "caller": "tests.client.test_redirects.test_no_scheme_redirect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 211
+    },
+    {
+      "caller": "tests.client.test_redirects.test_fragment_redirect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 221
+    },
+    {
+      "caller": "tests.client.test_redirects.test_multiple_redirects",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 231
+    },
+    {
+      "caller": "tests.client.test_redirects.test_async_too_many_redirects",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 247
+    },
+    {
+      "caller": "tests.client.test_redirects.test_sync_too_many_redirects",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 255
+    },
+    {
+      "caller": "tests.client.test_redirects.test_redirect_loop",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 263
+    },
+    {
+      "caller": "tests.client.test_redirects.test_cross_domain_redirect_with_auth_header",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 270
+    },
+    {
+      "caller": "tests.client.test_redirects.test_cross_domain_https_redirect_with_auth_header",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 279
+    },
+    {
+      "caller": "tests.client.test_redirects.test_cross_domain_redirect_with_auth",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 287
+    },
+    {
+      "caller": "tests.client.test_redirects.test_same_domain_redirect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 296
+    },
+    {
+      "caller": "tests.client.test_redirects.test_same_domain_https_redirect_with_auth_header",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 305
+    },
+    {
+      "caller": "tests.client.test_redirects.ConsumeBodyTransport.handle_request",
+      "callee": "tests.client.test_redirects.redirects",
+      "path": "tests/client/test_redirects.py",
+      "line": 349
+    },
+    {
+      "caller": "tests.client.test_redirects.test_cross_subdomain_redirect",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 366
+    },
+    {
+      "caller": "tests.client.test_redirects.cookie_sessions",
+      "callee": "httpx._models.Headers.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 372
+    },
+    {
+      "caller": "tests.client.test_redirects.test_redirect_cookie_behavior",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 419
+    },
+    {
+      "caller": "tests.client.test_redirects.test_async_invalid_redirect",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/client/test_redirects.py",
+      "line": 445
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_update",
+      "callee": "httpx._models.Cookies.update",
+      "path": "tests/models/test_cookies.py",
+      "line": 28
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_update",
+      "callee": "httpx._models.Cookies.get",
+      "path": "tests/models/test_cookies.py",
+      "line": 30
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_with_domain",
+      "callee": "httpx._models.Cookies.clear",
+      "path": "tests/models/test_cookies.py",
+      "line": 41
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_with_domain_and_path",
+      "callee": "httpx._models.Cookies.clear",
+      "path": "tests/models/test_cookies.py",
+      "line": 49
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers",
+      "callee": "httpx._models.Headers.get",
+      "path": "tests/models/test_headers.py",
+      "line": 15
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/models/test_headers.py",
+      "line": 18
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers",
+      "callee": "httpx._models.Headers.values",
+      "path": "tests/models/test_headers.py",
+      "line": 19
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers",
+      "callee": "httpx._models.Headers.items",
+      "path": "tests/models/test_headers.py",
+      "line": 20
+    },
+    {
+      "caller": "tests.models.test_headers.test_header_mutations",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/models/test_headers.py",
+      "line": 45
+    },
+    {
+      "caller": "tests.models.test_headers.test_copy_headers_method",
+      "callee": "httpx._models.Headers.copy",
+      "path": "tests/models/test_headers.py",
+      "line": 55
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers_insert_retains_ordering",
+      "callee": "httpx._models.Headers.values",
+      "path": "tests/models/test_headers.py",
+      "line": 69
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers_insert_appends_if_new",
+      "callee": "httpx._models.Headers.values",
+      "path": "tests/models/test_headers.py",
+      "line": 75
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers_insert_removes_all_existing",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/models/test_headers.py",
+      "line": 81
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers_delete_removes_all_existing",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/models/test_headers.py",
+      "line": 87
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers_decode_ascii",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/models/test_headers.py",
+      "line": 122
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers_decode_utf_8",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/models/test_headers.py",
+      "line": 132
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers_decode_iso_8859_1",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/models/test_headers.py",
+      "line": 142
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers_decode_explicit_encoding",
+      "callee": "httpx._models.Headers.keys",
+      "path": "tests/models/test_headers.py",
+      "line": 154
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparams",
+      "callee": "httpx._urls.QueryParams.get",
+      "path": "tests/models/test_queryparams.py",
+      "line": 22
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparams",
+      "callee": "httpx._urls.QueryParams.keys",
+      "path": "tests/models/test_queryparams.py",
+      "line": 26
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparams",
+      "callee": "httpx._urls.QueryParams.values",
+      "path": "tests/models/test_queryparams.py",
+      "line": 27
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparams",
+      "callee": "httpx._urls.QueryParams.items",
+      "path": "tests/models/test_queryparams.py",
+      "line": 28
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparam_update_is_hard_deprecated",
+      "callee": "httpx._urls.QueryParams.update",
+      "path": "tests/models/test_queryparams.py",
+      "line": 93
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparam_add",
+      "callee": "httpx._urls.QueryParams.add",
+      "path": "tests/models/test_queryparams.py",
+      "line": 110
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparam_remove",
+      "callee": "httpx._urls.QueryParams.remove",
+      "path": "tests/models/test_queryparams.py",
+      "line": 116
+    },
+    {
+      "caller": "tests.models.test_responses.test_close_on_async",
+      "callee": "httpx._models.Response.close",
+      "path": "tests/models/test_responses.py",
+      "line": 458
+    },
+    {
+      "caller": "tests.models.test_responses.test_aclose_on_sync",
+      "callee": "httpx._models.Response.aclose",
+      "path": "tests/models/test_responses.py",
+      "line": 517
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_read_after_response_closed",
+      "callee": "httpx._models.Response.close",
+      "path": "tests/models/test_responses.py",
+      "line": 752
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_aread_after_response_closed",
+      "callee": "httpx._models.Response.aclose",
+      "path": "tests/models/test_responses.py",
+      "line": 764
+    },
+    {
+      "caller": "tests.models.test_url.test_url_join",
+      "callee": "httpx._urls.URL.join",
+      "path": "tests/models/test_url.py",
+      "line": 489
+    },
+    {
+      "caller": "tests.models.test_url.test_relative_url_join",
+      "callee": "httpx._urls.URL.join",
+      "path": "tests/models/test_url.py",
+      "line": 498
+    },
+    {
+      "caller": "tests.models.test_url.test_url_join_rfc3986",
+      "callee": "httpx._urls.URL.join",
+      "path": "tests/models/test_url.py",
+      "line": 520
+    },
+    {
+      "caller": "tests.models.test_url.test_resolution_error_1833",
+      "callee": "httpx._urls.URL.join",
+      "path": "tests/models/test_url.py",
+      "line": 562
+    },
+    {
+      "caller": "tests.test_asgi.hello_world",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "path": "tests/test_asgi.py",
+      "line": 13
+    },
+    {
+      "caller": "tests.test_asgi.echo_path",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "path": "tests/test_asgi.py",
+      "line": 22
+    },
+    {
+      "caller": "tests.test_asgi.echo_raw_path",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "path": "tests/test_asgi.py",
+      "line": 31
+    },
+    {
+      "caller": "tests.test_asgi.echo_body",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "path": "tests/test_asgi.py",
+      "line": 39
+    },
+    {
+      "caller": "tests.test_asgi.echo_body",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.receive",
+      "path": "tests/test_asgi.py",
+      "line": 42
+    },
+    {
+      "caller": "tests.test_asgi.echo_headers",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "path": "tests/test_asgi.py",
+      "line": 55
+    },
+    {
+      "caller": "tests.test_asgi.raise_exc_after_response",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "path": "tests/test_asgi.py",
+      "line": 69
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_asgi.py",
+      "line": 97
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_urlencoded_path",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_asgi.py",
+      "line": 108
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_raw_path",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_asgi.py",
+      "line": 119
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_raw_path_should_not_include_querystring_portion",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_asgi.py",
+      "line": 133
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_headers",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_asgi.py",
+      "line": 153
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_exc",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_asgi.py",
+      "line": 172
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_exc_after_response",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_asgi.py",
+      "line": 180
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_disconnect_after_response_complete.read_body",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "path": "tests/test_asgi.py",
+      "line": 193
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_disconnect_after_response_complete.read_body",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request.receive",
+      "path": "tests/test_asgi.py",
+      "line": 198
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_exc_no_raise",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_asgi.py",
+      "line": 222
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_setting_cookie_in_request",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_auth.py",
+      "line": 130
+    },
+    {
+      "caller": "tests.test_timeouts.test_read_timeout",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_timeouts.py",
+      "line": 12
+    },
+    {
+      "caller": "tests.test_timeouts.test_pool_timeout",
+      "callee": "httpx._client.AsyncClient.get",
+      "path": "tests/test_timeouts.py",
+      "line": 44
+    },
+    {
+      "caller": "tests.test_utils.test_logging_request",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_utils.py",
+      "line": 56
+    },
+    {
+      "caller": "tests.test_utils.test_logging_redirect_chain",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_utils.py",
+      "line": 71
+    },
+    {
+      "caller": "tests.test_wsgi.echo_body",
+      "callee": "httpx._transports.wsgi.WSGITransport.handle_request.start_response",
+      "path": "tests/test_wsgi.py",
+      "line": 43
+    },
+    {
+      "caller": "tests.test_wsgi.echo_body_with_response_stream",
+      "callee": "httpx._transports.wsgi.WSGITransport.handle_request.start_response",
+      "path": "tests/test_wsgi.py",
+      "line": 55
+    },
+    {
+      "caller": "tests.test_wsgi.raise_exc",
+      "callee": "httpx._transports.wsgi.WSGITransport.handle_request.start_response",
+      "path": "tests/test_wsgi.py",
+      "line": 83
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_wsgi.py",
+      "line": 97
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_exc",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_wsgi.py",
+      "line": 122
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_http_error",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_wsgi.py",
+      "line": 129
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_generator",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_wsgi.py",
+      "line": 136
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_generator_empty",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_wsgi.py",
+      "line": 145
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_server_port",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_wsgi.py",
+      "line": 182
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_server_protocol.app",
+      "callee": "httpx._transports.wsgi.WSGITransport.handle_request.start_response",
+      "path": "tests/test_wsgi.py",
+      "line": 194
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_server_protocol",
+      "callee": "httpx._client.Client.get",
+      "path": "tests/test_wsgi.py",
+      "line": 199
+    }
+  ],
+  "contradicted": [
+    {
+      "caller": "httpx._status_codes.codes.get_reason_phrase",
+      "callee": "httpx._status_codes.codes",
+      "path": "httpx/_status_codes.py",
+      "line": 41,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_cannot_stream_sync_request",
+      "callee": "tests.client.test_async_client.test_cannot_stream_sync_request.hello_world",
+      "path": "tests/client/test_async_client.py",
+      "line": 111,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.client.test_client.test_cannot_stream_async_request",
+      "callee": "tests.client.test_client.test_cannot_stream_async_request.hello_world",
+      "path": "tests/client/test_client.py",
+      "line": 131,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.conftest.TestServer.serve",
+      "callee": "tests.conftest.TestServer.watch_restarts",
+      "path": "tests/conftest.py",
+      "line": 241,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.models.test_requests.test_generator_with_transfer_encoding_header",
+      "callee": "tests.models.test_requests.test_generator_with_transfer_encoding_header.content",
+      "path": "tests/models/test_requests.py",
+      "line": 37,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.models.test_requests.test_generator_with_content_length_header",
+      "callee": "tests.models.test_requests.test_generator_with_content_length_header.content",
+      "path": "tests/models/test_requests.py",
+      "line": 47,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.models.test_requests.test_cannot_access_streaming_content_without_read",
+      "callee": "tests.models.test_requests.test_cannot_access_streaming_content_without_read.streaming_body",
+      "path": "tests/models/test_requests.py",
+      "line": 106,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.models.test_requests.test_transfer_encoding_header",
+      "callee": "tests.models.test_requests.test_transfer_encoding_header.streaming_body",
+      "path": "tests/models/test_requests.py",
+      "line": 115,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.models.test_requests.test_ignore_transfer_encoding_header_if_content_length_exists",
+      "callee": "tests.models.test_requests.test_ignore_transfer_encoding_header_if_content_length_exists.streaming_body",
+      "path": "tests/models/test_requests.py",
+      "line": 131,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.models.test_requests.test_override_content_length_header",
+      "callee": "tests.models.test_requests.test_override_content_length_header.streaming_body",
+      "path": "tests/models/test_requests.py",
+      "line": 157,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.models.test_responses.test_generator_with_transfer_encoding_header",
+      "callee": "tests.models.test_responses.test_generator_with_transfer_encoding_header.content",
+      "path": "tests/models/test_responses.py",
+      "line": 945,
+      "confidence": "exact"
+    },
+    {
+      "caller": "tests.models.test_responses.test_generator_with_content_length_header",
+      "callee": "tests.models.test_responses.test_generator_with_content_length_header.content",
+      "path": "tests/models/test_responses.py",
+      "line": 954,
+      "confidence": "exact"
+    },
+    {
+      "caller": "httpx._transports.default.AsyncHTTPTransport.__init__",
+      "callee": "httpx._config.Proxy",
+      "path": "httpx/_transports/default.py",
+      "line": 296,
+      "confidence": "import"
+    },
+    {
+      "caller": "tests.test_status_codes.test_status_code_value_lookup",
+      "callee": "httpx._status_codes.codes",
+      "path": "tests/test_status_codes.py",
+      "line": 11,
+      "confidence": "import"
+    },
+    {
+      "caller": "httpx._auth.Auth.sync_auth_flow",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "httpx/_auth.py",
+      "line": 83,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._auth.Auth.sync_auth_flow",
+      "callee": "httpx._client.Client.send",
+      "path": "httpx/_auth.py",
+      "line": 83,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._auth.Auth.async_auth_flow",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "httpx/_auth.py",
+      "line": 108,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._auth.Auth.async_auth_flow",
+      "callee": "httpx._client.Client.send",
+      "path": "httpx/_auth.py",
+      "line": 108,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._auth.DigestAuth.auth_flow",
+      "callee": "httpx._urls.QueryParams.get_list",
+      "path": "httpx/_auth.py",
+      "line": 206,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.BaseClient._enforce_trailing_slash",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "httpx/_client.py",
+      "line": 237,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.BaseClient._merge_url",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "httpx/_client.py",
+      "line": 410,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.BaseClient._redirect_url",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "httpx/_client.py",
+      "line": 533,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.BaseClient._redirect_url",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "httpx/_client.py",
+      "line": 542,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.Client.send",
+      "callee": "httpx._models.Request.read",
+      "path": "httpx/_client.py",
+      "line": 922,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_auth",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "httpx/_client.py",
+      "line": 949,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_auth",
+      "callee": "httpx._client.Client.send",
+      "path": "httpx/_client.py",
+      "line": 949,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_auth",
+      "callee": "httpx._models.Request.read",
+      "path": "httpx/_client.py",
+      "line": 954,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.Client._send_handling_redirects",
+      "callee": "httpx._models.Request.read",
+      "path": "httpx/_client.py",
+      "line": 992,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.Client._send_single_request",
+      "callee": "httpx._transports.base.BaseTransport.handle_request",
+      "path": "httpx/_client.py",
+      "line": 1014,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.Client._send_single_request",
+      "callee": "httpx._models.Cookies._CookieCompatResponse.info",
+      "path": "httpx/_client.py",
+      "line": 1025,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.AsyncClient.send",
+      "callee": "httpx._models.Request.aread",
+      "path": "httpx/_client.py",
+      "line": 1637,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_auth",
+      "callee": "httpx._models.Request.aread",
+      "path": "httpx/_client.py",
+      "line": 1669,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_handling_redirects",
+      "callee": "httpx._models.Request.aread",
+      "path": "httpx/_client.py",
+      "line": 1708,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_single_request",
+      "callee": "httpx._transports.base.AsyncBaseTransport.handle_async_request",
+      "path": "httpx/_client.py",
+      "line": 1730,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._client.AsyncClient._send_single_request",
+      "callee": "httpx._models.Cookies._CookieCompatResponse.info",
+      "path": "httpx/_client.py",
+      "line": 1740,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._config.Proxy.__init__",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "httpx/_config.py",
+      "line": 219,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._content.IteratorByteStream.__iter__",
+      "callee": "httpx._models.Request.read",
+      "path": "httpx/_content.py",
+      "line": 57,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._content.IteratorByteStream.__iter__",
+      "callee": "httpx._models.Response.read",
+      "path": "httpx/_content.py",
+      "line": 57,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._content.IteratorByteStream.__iter__",
+      "callee": "httpx._models.Request.read",
+      "path": "httpx/_content.py",
+      "line": 60,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._content.IteratorByteStream.__iter__",
+      "callee": "httpx._models.Response.read",
+      "path": "httpx/_content.py",
+      "line": 60,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._content.AsyncIteratorByteStream.__aiter__",
+      "callee": "httpx._models.Request.aread",
+      "path": "httpx/_content.py",
+      "line": 82,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._content.AsyncIteratorByteStream.__aiter__",
+      "callee": "httpx._models.Response.aread",
+      "path": "httpx/_content.py",
+      "line": 82,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._content.AsyncIteratorByteStream.__aiter__",
+      "callee": "httpx._models.Request.aread",
+      "path": "httpx/_content.py",
+      "line": 85,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._content.AsyncIteratorByteStream.__aiter__",
+      "callee": "httpx._models.Response.aread",
+      "path": "httpx/_content.py",
+      "line": 85,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._main.main",
+      "callee": "httpx._models.Request.read",
+      "path": "httpx/_main.py",
+      "line": 497,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._models.Response._get_content_decoder",
+      "callee": "httpx._urls.QueryParams.get_list",
+      "path": "httpx/_models.py",
+      "line": 706,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._models.Cookies._CookieCompatResponse.info",
+      "callee": "httpx._urls.QueryParams.multi_items",
+      "path": "httpx/_models.py",
+      "line": 1272,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._multipart.FileField.render_data",
+      "callee": "httpx._models.Request.read",
+      "path": "httpx/_multipart.py",
+      "line": 214,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._multipart.FileField.render_data",
+      "callee": "httpx._models.Response.read",
+      "path": "httpx/_multipart.py",
+      "line": 214,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._multipart.FileField.render_data",
+      "callee": "httpx._models.Request.read",
+      "path": "httpx/_multipart.py",
+      "line": 217,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._multipart.FileField.render_data",
+      "callee": "httpx._models.Response.read",
+      "path": "httpx/_multipart.py",
+      "line": 217,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "callee": "httpx._models.Cookies.set",
+      "path": "httpx/_transports/asgi.py",
+      "line": 167,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request.send",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "httpx/_transports/asgi.py",
+      "line": 167,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "httpx._models.Cookies.set",
+      "path": "httpx/_transports/asgi.py",
+      "line": 175,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "httpx/_transports/asgi.py",
+      "line": 175,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.HTTPTransport.__enter__",
+      "callee": "httpx._client.Client.__enter__",
+      "path": "httpx/_transports/default.py",
+      "line": 218,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.HTTPTransport.__enter__",
+      "callee": "httpx._transports.base.BaseTransport.__enter__",
+      "path": "httpx/_transports/default.py",
+      "line": 218,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.HTTPTransport.__exit__",
+      "callee": "httpx._client.Client.__exit__",
+      "path": "httpx/_transports/default.py",
+      "line": 228,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.HTTPTransport.__exit__",
+      "callee": "httpx._transports.base.BaseTransport.__exit__",
+      "path": "httpx/_transports/default.py",
+      "line": 228,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.HTTPTransport.handle_request",
+      "callee": "httpx._transports.base.BaseTransport.handle_request",
+      "path": "httpx/_transports/default.py",
+      "line": 250,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.HTTPTransport.handle_request",
+      "callee": "httpx._transports.mock.MockTransport.handle_request",
+      "path": "httpx/_transports/default.py",
+      "line": 250,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.HTTPTransport.handle_request",
+      "callee": "httpx._transports.wsgi.WSGITransport.handle_request",
+      "path": "httpx/_transports/default.py",
+      "line": 250,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.AsyncHTTPTransport.__aenter__",
+      "callee": "httpx._client.AsyncClient.__aenter__",
+      "path": "httpx/_transports/default.py",
+      "line": 362,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.AsyncHTTPTransport.__aenter__",
+      "callee": "httpx._transports.base.AsyncBaseTransport.__aenter__",
+      "path": "httpx/_transports/default.py",
+      "line": 362,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.AsyncHTTPTransport.__aexit__",
+      "callee": "httpx._client.AsyncClient.__aexit__",
+      "path": "httpx/_transports/default.py",
+      "line": 372,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.AsyncHTTPTransport.__aexit__",
+      "callee": "httpx._transports.base.AsyncBaseTransport.__aexit__",
+      "path": "httpx/_transports/default.py",
+      "line": 372,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.AsyncHTTPTransport.handle_async_request",
+      "callee": "httpx._transports.asgi.ASGITransport.handle_async_request",
+      "path": "httpx/_transports/default.py",
+      "line": 394,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.AsyncHTTPTransport.handle_async_request",
+      "callee": "httpx._transports.base.AsyncBaseTransport.handle_async_request",
+      "path": "httpx/_transports/default.py",
+      "line": 394,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.default.AsyncHTTPTransport.handle_async_request",
+      "callee": "httpx._transports.mock.MockTransport.handle_async_request",
+      "path": "httpx/_transports/default.py",
+      "line": 394,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_request",
+      "callee": "httpx._models.Response.read",
+      "path": "httpx/_transports/mock.py",
+      "line": 23,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.mock.MockTransport.handle_async_request",
+      "callee": "httpx._models.Response.aread",
+      "path": "httpx/_transports/mock.py",
+      "line": 33,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._transports.wsgi.WSGITransport.handle_request",
+      "callee": "httpx._models.Response.read",
+      "path": "httpx/_transports/wsgi.py",
+      "line": 92,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._urls.URL.__init__",
+      "callee": "httpx._urls.URL.copy_with",
+      "path": "httpx/_urls.py",
+      "line": 119,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._urls.URL.copy_set_param",
+      "callee": "httpx._models.Cookies.set",
+      "path": "httpx/_urls.py",
+      "line": 343,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._urls.QueryParams.add",
+      "callee": "httpx._models.Headers.get_list",
+      "path": "httpx/_urls.py",
+      "line": 564,
+      "confidence": "name"
+    },
+    {
+      "caller": "httpx._urls.QueryParams.__eq__",
+      "callee": "httpx._models.Headers.multi_items",
+      "path": "httpx/_urls.py",
+      "line": 621,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_build_request",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/client/test_async_client.py",
+      "line": 41,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_build_request",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/client/test_async_client.py",
+      "line": 46,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_post",
+      "callee": "httpx._client.Client.post",
+      "path": "tests/client/test_async_client.py",
+      "line": 58,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_post_json",
+      "callee": "httpx._client.Client.post",
+      "path": "tests/client/test_async_client.py",
+      "line": 66,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_stream_response",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/client/test_async_client.py",
+      "line": 74,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_stream_response",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/client/test_async_client.py",
+      "line": 74,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_stream_request",
+      "callee": "httpx._client.Client.post",
+      "path": "tests/client/test_async_client.py",
+      "line": 99,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_cannot_stream_sync_request",
+      "callee": "httpx._client.Client.post",
+      "path": "tests/client/test_async_client.py",
+      "line": 111,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_raise_for_status",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/client/test_async_client.py",
+      "line": 119,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_options",
+      "callee": "httpx._client.Client.options",
+      "path": "tests/client/test_async_client.py",
+      "line": 133,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_head",
+      "callee": "httpx._client.Client.head",
+      "path": "tests/client/test_async_client.py",
+      "line": 141,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_put",
+      "callee": "httpx._client.Client.put",
+      "path": "tests/client/test_async_client.py",
+      "line": 149,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_patch",
+      "callee": "httpx._client.Client.patch",
+      "path": "tests/client/test_async_client.py",
+      "line": 156,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_delete",
+      "callee": "httpx._client.Client.delete",
+      "path": "tests/client/test_async_client.py",
+      "line": 163,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_delete",
+      "callee": "httpx._models.Cookies.delete",
+      "path": "tests/client/test_async_client.py",
+      "line": 163,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_100_continue",
+      "callee": "httpx._client.Client.post",
+      "path": "tests/client/test_async_client.py",
+      "line": 174,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_async_client.test_100_continue",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/client/test_async_client.py",
+      "line": 175,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_auth.test_basic_auth_with_stream",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/client/test_auth.py",
+      "line": 188,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_auth.test_basic_auth_with_stream",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/client/test_auth.py",
+      "line": 188,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_auth.test_digest_auth_unavailable_streaming_body",
+      "callee": "httpx._client.Client.post",
+      "path": "tests/client/test_auth.py",
+      "line": 706,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_build_request",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/client/test_client.py",
+      "line": 48,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_build_request",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/client/test_client.py",
+      "line": 54,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_build_post_request",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/client/test_client.py",
+      "line": 63,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_build_post_request",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/client/test_client.py",
+      "line": 69,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_post",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_client.py",
+      "line": 80,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_post_json",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_client.py",
+      "line": 87,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_stream_response",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/client/test_client.py",
+      "line": 95,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_stream_response",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/client/test_client.py",
+      "line": 95,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_cannot_stream_async_request",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_client.py",
+      "line": 131,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_raise_for_status",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/client/test_client.py",
+      "line": 138,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_options",
+      "callee": "httpx._client.AsyncClient.options",
+      "path": "tests/client/test_client.py",
+      "line": 151,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_head",
+      "callee": "httpx._client.AsyncClient.head",
+      "path": "tests/client/test_client.py",
+      "line": 158,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_put",
+      "callee": "httpx._client.AsyncClient.put",
+      "path": "tests/client/test_client.py",
+      "line": 165,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_patch",
+      "callee": "httpx._client.AsyncClient.patch",
+      "path": "tests/client/test_client.py",
+      "line": 172,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_delete",
+      "callee": "httpx._client.AsyncClient.delete",
+      "path": "tests/client/test_client.py",
+      "line": 179,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_delete",
+      "callee": "httpx._models.Cookies.delete",
+      "path": "tests/client/test_client.py",
+      "line": 179,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_client.test_server_extensions",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/client/test_client.py",
+      "line": 403,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_headers.echo_repeated_headers_multi_items",
+      "callee": "httpx._urls.QueryParams.multi_items",
+      "path": "tests/client/test_headers.py",
+      "line": 14,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_proxies.test_transport_for_request",
+      "callee": "httpx._client.AsyncClient._transport_for_url",
+      "path": "tests/client/test_proxies.py",
+      "line": 92,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_proxies.test_proxy_with_mounts",
+      "callee": "httpx._client.AsyncClient._transport_for_url",
+      "path": "tests/client/test_proxies.py",
+      "line": 264,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_redirect_301",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_redirects.py",
+      "line": 118,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_redirect_302",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_redirects.py",
+      "line": 126,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_next_request",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/client/test_redirects.py",
+      "line": 143,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_next_request",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/client/test_redirects.py",
+      "line": 148,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_async_next_request",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/client/test_redirects.py",
+      "line": 158,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_async_next_request",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/client/test_redirects.py",
+      "line": 163,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_head_redirect",
+      "callee": "httpx._client.AsyncClient.head",
+      "path": "tests/client/test_redirects.py",
+      "line": 174,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_body_redirect",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_redirects.py",
+      "line": 317,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_no_body_redirect",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_redirects.py",
+      "line": 330,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_cannot_redirect_streaming_body",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_redirects.py",
+      "line": 360,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_redirect_cookie_behavior",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_redirects.py",
+      "line": 414,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_redirect_cookie_behavior",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_redirects.py",
+      "line": 424,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.client.test_redirects.test_redirect_custom_scheme",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/client/test_redirects.py",
+      "line": 437,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_update",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "tests/models/test_cookies.py",
+      "line": 26,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_with_domain",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "tests/models/test_cookies.py",
+      "line": 35,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_with_domain",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "tests/models/test_cookies.py",
+      "line": 36,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_with_domain_and_path",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "tests/models/test_cookies.py",
+      "line": 47,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_with_domain_and_path",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "tests/models/test_cookies.py",
+      "line": 48,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_with_domain_and_path",
+      "callee": "httpx._client.AsyncClient.delete",
+      "path": "tests/models/test_cookies.py",
+      "line": 51,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_with_domain_and_path",
+      "callee": "httpx._client.Client.delete",
+      "path": "tests/models/test_cookies.py",
+      "line": 51,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_repr",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "tests/models/test_cookies.py",
+      "line": 92,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_cookies.test_cookies_repr",
+      "callee": "httpx._urls.QueryParams.set",
+      "path": "tests/models/test_cookies.py",
+      "line": 93,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers",
+      "callee": "httpx._urls.QueryParams.get_list",
+      "path": "tests/models/test_headers.py",
+      "line": 16,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_headers.test_headers",
+      "callee": "httpx._urls.QueryParams.multi_items",
+      "path": "tests/models/test_headers.py",
+      "line": 21,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_headers.test_multiple_headers",
+      "callee": "httpx._urls.QueryParams.get_list",
+      "path": "tests/models/test_headers.py",
+      "line": 163,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_headers.test_multiple_headers",
+      "callee": "httpx._urls.QueryParams.get_list",
+      "path": "tests/models/test_headers.py",
+      "line": 166,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparams",
+      "callee": "httpx._models.Headers.get_list",
+      "path": "tests/models/test_queryparams.py",
+      "line": 24,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_queryparams.test_queryparam_set",
+      "callee": "httpx._models.Cookies.set",
+      "path": "tests/models/test_queryparams.py",
+      "line": 104,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_url_encoded_data",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/models/test_requests.py",
+      "line": 54,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_url_encoded_data",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_requests.py",
+      "line": 54,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_json_encoded_data",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/models/test_requests.py",
+      "line": 62,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_json_encoded_data",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_requests.py",
+      "line": 62,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_read_and_stream_data",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/models/test_requests.py",
+      "line": 82,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_read_and_stream_data",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_requests.py",
+      "line": 82,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_aread_and_stream_data",
+      "callee": "httpx._models.Response.aread",
+      "path": "tests/models/test_requests.py",
+      "line": 94,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_aread_and_stream_data",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_requests.py",
+      "line": 94,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_request_async_streaming_content_picklable",
+      "callee": "httpx._models.Response.aread",
+      "path": "tests/models/test_requests.py",
+      "line": 206,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_request_async_streaming_content_picklable",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_requests.py",
+      "line": 206,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_request_async_streaming_content_picklable",
+      "callee": "httpx._models.Response.aread",
+      "path": "tests/models/test_requests.py",
+      "line": 209,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_request_async_streaming_content_picklable",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_requests.py",
+      "line": 209,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_request_generator_content_picklable",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/models/test_requests.py",
+      "line": 223,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_request_generator_content_picklable",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_requests.py",
+      "line": 223,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_request_generator_content_picklable",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/models/test_requests.py",
+      "line": 226,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_requests.test_request_generator_content_picklable",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_requests.py",
+      "line": 226,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_read",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/models/test_responses.py",
+      "line": 329,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_read",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_responses.py",
+      "line": 329,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_empty_read",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/models/test_responses.py",
+      "line": 344,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_empty_read",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_responses.py",
+      "line": 344,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_aread",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 363,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_aread",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 363,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_empty_aread",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 379,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_empty_aread",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 379,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_sync_streaming_response",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/models/test_responses.py",
+      "line": 693,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_sync_streaming_response",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_responses.py",
+      "line": 693,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_async_streaming_response",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 710,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_async_streaming_response",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 710,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_read_after_stream_consumed",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/models/test_responses.py",
+      "line": 728,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_read_after_stream_consumed",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_responses.py",
+      "line": 728,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_aread_after_stream_consumed",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 743,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_aread_after_stream_consumed",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 743,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_read_after_response_closed",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/models/test_responses.py",
+      "line": 754,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_read_after_response_closed",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/models/test_responses.py",
+      "line": 754,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_aread_after_response_closed",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 766,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_cannot_aread_after_response_closed",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 766,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_response_async_streaming_picklable",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 983,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_response_async_streaming_picklable",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 983,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_response_async_streaming_picklable",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 989,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_responses.test_response_async_streaming_picklable",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/models/test_responses.py",
+      "line": 989,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_copy_with",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 572,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_copy_with",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 575,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_copy_with",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 578,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_copy_with",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 581,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_authority_subcomponents",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 593,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_netloc",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 602,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_userinfo_subcomponents",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 612,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_invalid_component",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 622,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_invalid_component",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 624,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_urlencoded_path",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 629,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_query",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 637,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_raw_path",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 645,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_raw_path",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 651,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_raw_path",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 657,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_url_copywith_security",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 673,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.models.test_url.test_ipv6_url_copy_with_host",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/models/test_url.py",
+      "line": 859,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_api.test_stream",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/test_api.py",
+      "line": 77,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_api.test_stream",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_api.py",
+      "line": 77,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport",
+      "callee": "httpx._transports.base.AsyncBaseTransport.handle_async_request",
+      "path": "tests/test_asgi.py",
+      "line": 77,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport",
+      "callee": "httpx._transports.default.AsyncHTTPTransport.handle_async_request",
+      "path": "tests/test_asgi.py",
+      "line": 77,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport",
+      "callee": "httpx._transports.mock.MockTransport.handle_async_request",
+      "path": "tests/test_asgi.py",
+      "line": 77,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport",
+      "callee": "tests.client.test_auth.ConsumeBodyTransport.handle_async_request",
+      "path": "tests/test_asgi.py",
+      "line": 77,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/test_asgi.py",
+      "line": 78,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/test_asgi.py",
+      "line": 78,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport_no_body",
+      "callee": "httpx._transports.base.AsyncBaseTransport.handle_async_request",
+      "path": "tests/test_asgi.py",
+      "line": 87,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport_no_body",
+      "callee": "httpx._transports.default.AsyncHTTPTransport.handle_async_request",
+      "path": "tests/test_asgi.py",
+      "line": 87,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport_no_body",
+      "callee": "httpx._transports.mock.MockTransport.handle_async_request",
+      "path": "tests/test_asgi.py",
+      "line": 87,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport_no_body",
+      "callee": "tests.client.test_auth.ConsumeBodyTransport.handle_async_request",
+      "path": "tests/test_asgi.py",
+      "line": 87,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport_no_body",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/test_asgi.py",
+      "line": 88,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_transport_no_body",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/test_asgi.py",
+      "line": 88,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_urlencoded_path",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_asgi.py",
+      "line": 107,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_raw_path",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_asgi.py",
+      "line": 118,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_upload",
+      "callee": "httpx._client.Client.post",
+      "path": "tests/test_asgi.py",
+      "line": 143,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_asgi.test_asgi_disconnect_after_response_complete",
+      "callee": "httpx._client.Client.post",
+      "path": "tests/test_asgi.py",
+      "line": 212,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_basic_auth",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 26,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_basic_auth",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 26,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_200",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 41,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_200",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 41,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_401",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 60,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_401",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 60,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_401",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 66,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_401",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 66,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_401_nonce_counting",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 85,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_401_nonce_counting",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 85,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_401_nonce_counting",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 104,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_with_401_nonce_counting",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 104,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_setting_cookie_in_request",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 134,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_setting_cookie_in_request",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 134,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_setting_cookie_in_request",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 143,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_setting_cookie_in_request",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 143,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_2069",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 169,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_2069",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 169,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_2069",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 188,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_2069",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 188,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_7616_md5",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 220,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_7616_md5",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 220,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_7616_md5",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 248,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_7616_md5",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 248,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_7616_sha_256",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 280,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_7616_sha_256",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 280,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_7616_sha_256",
+      "callee": "httpx._client.AsyncClient.send",
+      "path": "tests/test_auth.py",
+      "line": 308,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_auth.test_digest_auth_rfc_7616_sha_256",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_auth.py",
+      "line": 308,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_zstd_multiframe",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/test_decoders.py",
+      "line": 140,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_zstd_multiframe",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_decoders.py",
+      "line": 140,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_streaming",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/test_decoders.py",
+      "line": 201,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_streaming",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/test_decoders.py",
+      "line": 201,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_decoders_empty_cases",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/test_decoders.py",
+      "line": 219,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_decoders_empty_cases",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_decoders.py",
+      "line": 219,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_text_decoder_with_autodetect",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/test_decoders.py",
+      "line": 255,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_text_decoder_with_autodetect",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/test_decoders.py",
+      "line": 255,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_text_decoder_known_encoding",
+      "callee": "httpx._models.Request.aread",
+      "path": "tests/test_decoders.py",
+      "line": 279,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_text_decoder_known_encoding",
+      "callee": "tests.test_content.test_async_bytesio_content.AsyncBytesIO.aread",
+      "path": "tests/test_decoders.py",
+      "line": 279,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_text_decoder_empty_cases",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/test_decoders.py",
+      "line": 288,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_decoders.test_text_decoder_empty_cases",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_decoders.py",
+      "line": 288,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_exceptions.test_httpcore_exception_mapping",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_exceptions.py",
+      "line": 45,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_exceptions.test_httpcore_exception_mapping",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_exceptions.py",
+      "line": 49,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_main.test_json",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_main.py",
+      "line": 40,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_main.test_binary",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_main.py",
+      "line": 57,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_main.test_redirects",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_main.py",
+      "line": 73,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_main.test_follow_redirects",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_main.py",
+      "line": 87,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_main.test_post",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_main.py",
+      "line": 107,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_main.test_download",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/test_main.py",
+      "line": 178,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_main.test_download",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_main.py",
+      "line": 178,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_main.test_download",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_main.py",
+      "line": 178,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_multipart.py",
+      "line": 23,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_explicit_boundary",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_multipart.py",
+      "line": 62,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_header_without_boundary",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_multipart.py",
+      "line": 91,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_invalid_key",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_multipart.py",
+      "line": 104,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_invalid_value",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_multipart.py",
+      "line": 120,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_file_tuple",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_multipart.py",
+      "line": 131,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_file_tuple_headers",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 163,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_file_tuple_headers",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 163,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_headers_include_content_type",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 193,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_headers_include_content_type",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 193,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 227,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 227,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_unicode_file_contents",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 257,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_unicode_file_contents",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 257,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_files_allows_filenames_as_none",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 278,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_files_allows_filenames_as_none",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 278,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_files_guesses_correct_content_type",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 308,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_files_guesses_correct_content_type",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 308,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_files_allows_bytes_content",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 329,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_files_allows_bytes_content",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 329,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_files_allows_str_content",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 351,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_files_allows_str_content",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 351,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_non_seekable_filelike",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 406,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_encode_non_seekable_filelike",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 406,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_rewinds_files",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_multipart.py",
+      "line": 431,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.test_multipart_rewinds_files",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_multipart.py",
+      "line": 437,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.TestHeaderParamHTML5Formatting.test_unicode",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 448,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.TestHeaderParamHTML5Formatting.test_unicode",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 448,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.TestHeaderParamHTML5Formatting.test_ascii",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 455,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.TestHeaderParamHTML5Formatting.test_ascii",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 455,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.TestHeaderParamHTML5Formatting.test_unicode_escape",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 462,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.TestHeaderParamHTML5Formatting.test_unicode_escape",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 462,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.TestHeaderParamHTML5Formatting.test_unicode_with_control_character",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_multipart.py",
+      "line": 469,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_multipart.TestHeaderParamHTML5Formatting.test_unicode_with_control_character",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_multipart.py",
+      "line": 469,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_timeouts.test_read_timeout",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_timeouts.py",
+      "line": 12,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_timeouts.test_write_timeout",
+      "callee": "httpx._client.Client.put",
+      "path": "tests/test_timeouts.py",
+      "line": 22,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_timeouts.test_write_timeout",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_timeouts.py",
+      "line": 22,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_timeouts.test_async_client_new_request_send_timeout",
+      "callee": "httpx._client.Client.send",
+      "path": "tests/test_timeouts.py",
+      "line": 53,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_timeouts.test_async_client_new_request_send_timeout",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_timeouts.py",
+      "line": 54,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_utils.test_logging_redirect_chain",
+      "callee": "httpx._urlparse.ParseResult.copy_with",
+      "path": "tests/test_utils.py",
+      "line": 71,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.echo_body",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/test_wsgi.py",
+      "line": 37,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.echo_body",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_wsgi.py",
+      "line": 37,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.echo_body",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_wsgi.py",
+      "line": 37,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.echo_body_with_response_stream.output_generator",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/test_wsgi.py",
+      "line": 59,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.echo_body_with_response_stream.output_generator",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_wsgi.py",
+      "line": 59,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.echo_body_with_response_stream.output_generator",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_wsgi.py",
+      "line": 59,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_upload",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_wsgi.py",
+      "line": 105,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.test_wsgi_upload_with_response_stream",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_wsgi.py",
+      "line": 113,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.test_logging",
+      "callee": "httpx._client.AsyncClient.post",
+      "path": "tests/test_wsgi.py",
+      "line": 154,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.test_logging",
+      "callee": "httpx._models.Request.read",
+      "path": "tests/test_wsgi.py",
+      "line": 157,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.test_logging",
+      "callee": "httpx._models.Response.read",
+      "path": "tests/test_wsgi.py",
+      "line": 157,
+      "confidence": "name"
+    },
+    {
+      "caller": "tests.test_wsgi.test_logging",
+      "callee": "tests.test_multipart.test_multipart_encode_non_seekable_filelike.IteratorIO.read",
+      "path": "tests/test_wsgi.py",
+      "line": 157,
+      "confidence": "name"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+# Retrieval benchmark for django/django.
+#
+# The same form as httpx.toml: each question lists the symbols that answer it,
+# and any one of them is a correct answer. There is no `docs` category, because
+# Django's documentation is reStructuredText (.txt), which the index does not read.
+#
+# The questions were written from knowledge of Django, not from what the search
+# returned, and the expected names were then only checked to exist in the index.
+# A few of the topics had been tried by hand before, in other words.
+# There are 36 of them, written by the author of the system: enough to see whether
+# the results carry over from httpx to a repository thirty times the size, not
+# enough to compare small differences.
+#
+# Categories:
+#   identifier   the query is just a name, as typed into a "go to symbol" box
+#   named        a question that mentions the name it is asking about
+#   concept      a question in plain words, with no identifier from the code
+#   hard         names that are easy to miss: short, similar to others, re-exported,
+#                misspelled, or written as separate words
+
+repository = "https://github.com/django/django"
+ref = "5.2.1"
+commit = "bc833e8883db4a333a6485d91637b78c85e2b13b"
+
+# --- identifier -------------------------------------------------------------
+
+[[questions]]
+id = "id-get-object-or-404"
+category = "identifier"
+question = "get_object_or_404"
+expected = ["django.shortcuts.get_object_or_404"]
+
+[[questions]]
+id = "id-jsonresponse"
+category = "identifier"
+question = "JsonResponse"
+expected = ["django.http.response.JsonResponse"]
+
+[[questions]]
+id = "id-bulk-create"
+category = "identifier"
+question = "QuerySet.bulk_create"
+expected = ["django.db.models.query.QuerySet.bulk_create"]
+
+[[questions]]
+id = "id-paginator"
+category = "identifier"
+question = "Paginator"
+expected = ["django.core.paginator.Paginator"]
+
+[[questions]]
+id = "id-slugify"
+category = "identifier"
+question = "slugify"
+expected = ["django.utils.text.slugify", "django.template.defaultfilters.slugify"]
+
+[[questions]]
+id = "id-csrfviewmiddleware"
+category = "identifier"
+question = "CsrfViewMiddleware"
+expected = ["django.middleware.csrf.CsrfViewMiddleware"]
+
+[[questions]]
+id = "id-check-password"
+category = "identifier"
+question = "check_password"
+expected = [
+    "django.contrib.auth.hashers.check_password",
+    "django.contrib.auth.base_user.AbstractBaseUser.check_password",
+]
+
+[[questions]]
+id = "id-migrationautodetector"
+category = "identifier"
+question = "MigrationAutodetector"
+expected = ["django.db.migrations.autodetector.MigrationAutodetector"]
+
+# --- hard -------------------------------------------------------------------
+
+[[questions]]
+id = "hard-models-model"
+category = "hard"
+question = "django.db.models.Model"
+expected = ["django.db.models.base.Model"]
+
+[[questions]]
+id = "hard-http-redirect"
+category = "hard"
+question = "django.http.HttpResponseRedirect"
+expected = ["django.http.response.HttpResponseRedirect"]
+
+[[questions]]
+id = "hard-render-to-string-typo"
+category = "hard"
+question = "render_to_strng"
+expected = ["django.template.loader.render_to_string"]
+
+[[questions]]
+id = "hard-q"
+category = "hard"
+question = "Q"
+expected = ["django.db.models.query_utils.Q"]
+
+[[questions]]
+id = "hard-f"
+category = "hard"
+question = "F"
+expected = ["django.db.models.expressions.F"]
+
+[[questions]]
+id = "hard-atomic"
+category = "hard"
+question = "atomic"
+expected = ["django.db.transaction.atomic", "django.db.transaction.Atomic"]
+
+[[questions]]
+id = "hard-login-required-words"
+category = "hard"
+question = "login required decorator"
+expected = ["django.contrib.auth.decorators.login_required"]
+
+# --- named ------------------------------------------------------------------
+
+[[questions]]
+id = "named-get-or-create"
+category = "named"
+question = "What does get_or_create do when the object already exists?"
+expected = ["django.db.models.query.QuerySet.get_or_create"]
+
+[[questions]]
+id = "named-login-required"
+category = "named"
+question = "How does login_required send an anonymous user to the login page?"
+expected = [
+    "django.contrib.auth.decorators.login_required",
+    "django.contrib.auth.decorators.user_passes_test",
+]
+
+[[questions]]
+id = "named-make-password"
+category = "named"
+question = "What does make_password return when the password is None?"
+expected = ["django.contrib.auth.hashers.make_password"]
+
+[[questions]]
+id = "named-send-mail"
+category = "named"
+question = "How does send_mail get the connection it sends the message through?"
+expected = ["django.core.mail.send_mail"]
+
+[[questions]]
+id = "named-cache-page"
+category = "named"
+question = "What does the cache_page decorator do?"
+expected = ["django.views.decorators.cache.cache_page"]
+
+[[questions]]
+id = "named-call-command"
+category = "named"
+question = "How does call_command find the command it has to run?"
+expected = ["django.core.management.call_command"]
+
+# --- concept ----------------------------------------------------------------
+
+[[questions]]
+id = "concept-csrf-compare"
+category = "concept"
+question = "Where is the anti-forgery token sent with a form compared with the expected one?"
+expected = [
+    "django.middleware.csrf.CsrfViewMiddleware._check_token",
+    "django.middleware.csrf._does_token_match",
+]
+
+[[questions]]
+id = "concept-url-matching"
+category = "concept"
+question = "How is the path of an incoming request matched against the configured routes to find the view?"
+expected = [
+    "django.urls.resolvers.URLResolver.resolve",
+    "django.urls.resolvers.URLPattern.resolve",
+]
+
+[[questions]]
+id = "concept-filter-to-sql"
+category = "concept"
+question = "How does the ORM turn the keyword arguments of a filter into conditions of the SQL query?"
+expected = [
+    "django.db.models.sql.query.Query.build_filter",
+    "django.db.models.sql.query.Query._add_q",
+    "django.db.models.sql.query.Query.add_q",
+]
+
+[[questions]]
+id = "concept-detect-model-changes"
+category = "concept"
+question = "How are changes to the models found, so that new migrations can be written for them?"
+expected = [
+    "django.db.migrations.autodetector.MigrationAutodetector._detect_changes",
+    "django.db.migrations.autodetector.MigrationAutodetector.changes",
+]
+
+[[questions]]
+id = "concept-password-check"
+category = "concept"
+question = "How is a password a user typed checked against the hash stored for them?"
+expected = [
+    "django.contrib.auth.hashers.check_password",
+    "django.contrib.auth.hashers.verify_password",
+]
+
+[[questions]]
+id = "concept-form-validation"
+category = "concept"
+question = "How is the data submitted to a form validated and cleaned?"
+expected = [
+    "django.forms.forms.BaseForm.full_clean",
+    "django.forms.forms.BaseForm._clean_fields",
+    "django.forms.forms.BaseForm.is_valid",
+]
+
+[[questions]]
+id = "concept-session-saved"
+category = "concept"
+question = "Where is the session saved and its cookie set on the response?"
+expected = ["django.contrib.sessions.middleware.SessionMiddleware.process_response"]
+
+[[questions]]
+id = "concept-upload-saved"
+category = "concept"
+question = "How is the content of an uploaded file written to disk?"
+expected = [
+    "django.core.files.storage.filesystem.FileSystemStorage._save",
+    "django.core.files.storage.base.Storage.save",
+]
+
+[[questions]]
+id = "concept-test-client"
+category = "concept"
+question = "How does the test client make a request without a running server?"
+expected = [
+    "django.test.client.Client.request",
+    "django.test.client.ClientHandler.__call__",
+    "django.test.client.RequestFactory.request",
+]
+
+[[questions]]
+id = "concept-template-variable"
+category = "concept"
+question = "How is a variable written in a template looked up in the context when the template is rendered?"
+expected = [
+    "django.template.base.Variable.resolve",
+    "django.template.base.Variable._resolve_lookup",
+]
+
+[[questions]]
+id = "concept-transaction-exit"
+category = "concept"
+question = "How is a database transaction committed or rolled back when the block it wraps ends?"
+expected = ["django.db.transaction.Atomic.__exit__"]
+
+[[questions]]
+id = "concept-signal-dispatch"
+category = "concept"
+question = "How are the functions listening for an event called when the event is sent?"
+expected = ["django.dispatch.dispatcher.Signal.send"]
+
+[[questions]]
+id = "concept-pagination"
+category = "concept"
+question = "How is a long list of objects split into pages?"
+expected = [
+    "django.core.paginator.Paginator.page",
+    "django.core.paginator.Paginator.get_page",
+    "django.core.paginator.Paginator",
+]
+
+[[questions]]
+id = "concept-admin-search"
+category = "concept"
+question = "How does the admin narrow the list of objects by what was typed into the search box?"
+expected = [
+    "django.contrib.admin.options.ModelAdmin.get_search_results",
+    "django.contrib.admin.views.main.ChangeList.get_queryset",
+]
+
+[[questions]]
+id = "concept-collectstatic"
+category = "concept"
+question = "How are the static files of all applications gathered into one directory for deployment?"
+expected = [
+    "django.contrib.staticfiles.management.commands.collectstatic.Command.collect",
+    "django.contrib.staticfiles.management.commands.collectstatic.Command.handle",
+]

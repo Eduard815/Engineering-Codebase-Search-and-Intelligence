@@ -1,0 +1,352 @@
+{
+  "repository": "https://github.com/encode/httpx",
+  "ref": "0.28.1",
+  "commit": "26d48e0634e6ee9cdc0533996db289ce4b430177",
+  "details": {
+    "Embedding model": "Qwen/Qwen3-Embedding-0.6B",
+    "Reranker": "Alibaba-NLP/gte-reranker-modernbert-base",
+    "Date": "2026-10-04"
+  },
+  "modes": {
+    "history": {
+      "median_seconds": 0.0933,
+      "overall": {
+        "questions": 15,
+        "recall": {
+          "1": 0.4666666666666667,
+          "5": 0.8666666666666667,
+          "10": 1.0
+        },
+        "mrr": 0.6456349206349207,
+        "file_recall": {
+          "1": 0.4666666666666667,
+          "5": 0.8666666666666667,
+          "10": 1.0
+        }
+      },
+      "by_category": {
+        "history": {
+          "questions": 15,
+          "recall": {
+            "1": 0.4666666666666667,
+            "5": 0.8666666666666667,
+            "10": 1.0
+          },
+          "mrr": 0.6456349206349207,
+          "file_recall": {
+            "1": 0.4666666666666667,
+            "5": 0.8666666666666667,
+            "10": 1.0
+          }
+        }
+      },
+      "questions": {
+        "history-cert-without-verify": {
+          "rank": 7,
+          "file_rank": 7,
+          "top": [
+            "issue:1224:0-0 Document client side certificate support",
+            "issue:554:0-0 Drop per-request `cert`/`verify`/`trust_env`",
+            "issue:2748:0-0 Client Side Certificate: support for passing certificate and private key as the actual raw string & I/O stream object "
+          ]
+        },
+        "history-at-sign-in-password": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "issue:328:0-0 Can't handle URLs with @ character in userinfo section",
+            "commit:7fda99fcefcd0301fab3e5268919ad463352d4c6:0-0 Correctly handle ipv6 addresses as a part of URL (#1349)",
+            "pull:2986:0-0 Allow URLs where username or password contains unescaped '@'."
+          ]
+        },
+        "history-digest-cookies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "commit:88e84314378b31336027363af862619c519a4a3a:0-0 Add cookies to the retried request when performing digest authentication. (#2846)",
+            "pull:2463:0-0 reuse the digest auth state to avoid unnecessary requests",
+            "issue:1467:0-0 Keep digest authentication state, and reuse for following requests."
+          ]
+        },
+        "history-rfc3986-removed": {
+          "rank": 8,
+          "file_rank": 8,
+          "top": [
+            "pull:2175:0-0 Support rfc3986 v2",
+            "pull:2576:0-0 Remove rfc3986 from Chinese readme",
+            "pull:2391:0-0 Update rfc3986[idna2008] requirement from <2,>=1.3 to >=1.3,<3"
+          ]
+        },
+        "history-dict-content": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "pull:2510:0-0 Version 0.23.2",
+            "pull:2241:0-0 Drop RawURL",
+            "pull:2495:0-0 Raise TypeError if content is passed a 'dict' instance."
+          ]
+        },
+        "history-brotlicffi": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "commit:760af43b4f555a2e7927420c3fbfeb8e0b386d8c:0-0 Update brotli support to use the brotlicffi package (#1605)",
+            "pull:1618:0-0 Use either brotli or brotlicffi.",
+            "pull:1605:0-0 Update brotli support to use the brotlicffi package"
+          ]
+        },
+        "history-default-ports": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "commit:0a8b44e67d470239f9659b6c3127af990303491f:0-0 Perform port normalization for http, https, ws, wss, and ftp schemes (#1603)",
+            "commit:02a692aba574a8e1ea7abd6fdfbfa77258ad8e6e:0-0 Handle default ports in WSGITransport (#1469)",
+            "pull:1603:0-0 Perform port normalization for `http`, `https`, `ws`, `wss`, and `ftp` schemes."
+          ]
+        },
+        "history-stream-closed-rename": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "pull:1584:0-0 `httpx.ResponseClosed` -> `httpx.StreamClosed`",
+            "commit:3350d7e6831e2d942f68653b2f58cfa5ecb0bacd:0-0 Close responses when on cancellations occur during reading. (#2156)",
+            "pull:2407:0-0 Drop `.read`/`.aread` from `SyncByteStream`/`AsyncByteStream`"
+          ]
+        },
+        "history-header-case": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "pull:1338:0-0 Preserve header casing",
+            "pull:760:0-0 Preserve header casing",
+            "issue:3306:0-0 Support DigestAuth with \"x-www-authenticate\" in first response header"
+          ]
+        },
+        "history-zero-content-length": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "issue:987:0-0 Content-Length header is missing in POST/DELETE/PUT/PATCH requests without body",
+            "issue:960:0-0 has_content attribute for response object?",
+            "issue:1168:0-0 User-provided Content-Length header is missing from streaming requests"
+          ]
+        },
+        "history-streaming-multipart": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "pull:115:0-0 Support for streaming Multipart and files",
+            "pull:857:0-0 Implement streaming multipart uploads",
+            "pull:1948:0-0 Read upload files using `read(CHUNK_SIZE)` rather than `iter()`."
+          ]
+        },
+        "history-elapsed": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "issue:655:0-0 Make `.elapsed` reflect the entire response time.",
+            "commit:6a1ee0eb97a373ff6d9ff3413f417b675914e489:0-0 response.elapsed now reflects entire request/response time. (#692)",
+            "pull:687:0-0 Changed behaviour of elapsed on response"
+          ]
+        },
+        "history-wsgi-close": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "commit:0d3fcc74a56b32663ad97888eaea1315e28f78f4:0-0 Close WSGI iterable when WSGIByteStream is closed (#1830)",
+            "pull:887:0-0 Fix support for generator-based WSGI apps",
+            "pull:1830:0-0 Close WSGI iterable when WSGIByteStream is closed"
+          ]
+        },
+        "history-base-url-slashes": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "commit:9005bd5df6019580c696788b769ba0faeb9053e5:0-0 Properly encoded slashes when using `base_url` (#1407)",
+            "pull:1407:0-0 Properly preserve encoded slashes when using `base_url`",
+            "pull:1117:0-0 Fixed base_url behavior when base_url has a path and also the URL has own relative path."
+          ]
+        },
+        "history-form-spaces": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "pull:3373:0-0 Review urlescape percent-safe set, and use + behavior for form spaces.",
+            "issue:3413:0-0 Prevent encoding '+' sign",
+            "commit:ba2e51215e4e619540f2a24282b84ed8a738e6fd:0-0 Review urlescape percent-safe set, and use + behavior for form spaces. (#3373)"
+          ]
+        }
+      }
+    },
+    "history + rerank": {
+      "median_seconds": 0.6199,
+      "overall": {
+        "questions": 15,
+        "recall": {
+          "1": 0.5333333333333333,
+          "5": 1.0,
+          "10": 1.0
+        },
+        "mrr": 0.7055555555555556,
+        "file_recall": {
+          "1": 0.5333333333333333,
+          "5": 1.0,
+          "10": 1.0
+        }
+      },
+      "by_category": {
+        "history": {
+          "questions": 15,
+          "recall": {
+            "1": 0.5333333333333333,
+            "5": 1.0,
+            "10": 1.0
+          },
+          "mrr": 0.7055555555555556,
+          "file_recall": {
+            "1": 0.5333333333333333,
+            "5": 1.0,
+            "10": 1.0
+          }
+        }
+      },
+      "questions": {
+        "history-cert-without-verify": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "issue:797:0-0 Httpx ignore `cert` param if setup param `verify=False`",
+            "pull:796:0-0 Forward `cert` param to SSLConf if `verify=False`",
+            "pull:3442:0-0 Fix `verify=False`, `cert=...` case."
+          ]
+        },
+        "history-at-sign-in-password": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "issue:2985:0-0 Allow URLs where username or password contains unescaped '@'.",
+            "issue:328:0-0 Can't handle URLs with @ character in userinfo section",
+            "pull:2986:0-0 Allow URLs where username or password contains unescaped '@'."
+          ]
+        },
+        "history-digest-cookies": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "pull:2846:0-0 Add cookies to the retried request when performing digest authentication.",
+            "commit:88e84314378b31336027363af862619c519a4a3a:0-0 Add cookies to the retried request when performing digest authentication. (#2846)",
+            "issue:1467:0-0 Keep digest authentication state, and reuse for following requests."
+          ]
+        },
+        "history-rfc3986-removed": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "pull:2252:0-0 Drop `rfc3986` requirement.",
+            "pull:2576:0-0 Remove rfc3986 from Chinese readme",
+            "commit:57daabf673705954afa94686c0002801c93d31f3:0-0 Drop `rfc3986` requirement. (#2252)"
+          ]
+        },
+        "history-dict-content": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "commit:a8dd079be7028b2bf4cdbbbc3a6793a5f78ecc85:0-0 Raise TypeError if content is passed a 'dict' instance. (#2495)",
+            "pull:2495:0-0 Raise TypeError if content is passed a 'dict' instance.",
+            "pull:2510:0-0 Version 0.23.2"
+          ]
+        },
+        "history-brotlicffi": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "pull:1605:0-0 Update brotli support to use the brotlicffi package",
+            "pull:1618:0-0 Use either brotli or brotlicffi.",
+            "commit:760af43b4f555a2e7927420c3fbfeb8e0b386d8c:0-0 Update brotli support to use the brotlicffi package (#1605)"
+          ]
+        },
+        "history-default-ports": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "pull:649:0-0 Fix Host header and HSTS when the default port is in URL.",
+            "pull:1080:0-0 URL.port becomes Optional[int]",
+            "commit:0a8b44e67d470239f9659b6c3127af990303491f:0-0 Perform port normalization for http, https, ws, wss, and ftp schemes (#1603)"
+          ]
+        },
+        "history-stream-closed-rename": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "pull:1584:0-0 `httpx.ResponseClosed` -> `httpx.StreamClosed`",
+            "commit:7d3a5347a9717169c00c73b71ba7c560e9a04443:0-0 update eerror docs to use StreamClosed instead of old ResponseClosed (#1913)",
+            "commit:9b8f5af7596ab2208375a4d26b5b585d51b82b01:0-0 `httpx.ResponseClosed` -> `httpx.StreamClosed` (#1584)"
+          ]
+        },
+        "history-header-case": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "commit:c725387b2deee4035bab43c564df0bbccaf99c52:0-0 Preserve header casing (#1338)",
+            "pull:1338:0-0 Preserve header casing",
+            "issue:728:0-0 Header Normalization"
+          ]
+        },
+        "history-zero-content-length": {
+          "rank": 3,
+          "file_rank": 3,
+          "top": [
+            "pull:1001:0-0 Version 0.13.2",
+            "issue:987:0-0 Content-Length header is missing in POST/DELETE/PUT/PATCH requests without body",
+            "pull:995:0-0 Add \"Content-Length: 0\" on POST, PUT, PATCH if required."
+          ]
+        },
+        "history-streaming-multipart": {
+          "rank": 4,
+          "file_rank": 4,
+          "top": [
+            "pull:1948:0-0 Read upload files using `read(CHUNK_SIZE)` rather than `iter()`.",
+            "pull:2382:0-0 Streaming multipart support",
+            "commit:a58be59adb880e9c98072c4a72617509b8559c3d:0-0 Add note on streaming uploads (#973)"
+          ]
+        },
+        "history-elapsed": {
+          "rank": 2,
+          "file_rank": 2,
+          "top": [
+            "pull:687:0-0 Changed behaviour of elapsed on response",
+            "commit:6a1ee0eb97a373ff6d9ff3413f417b675914e489:0-0 response.elapsed now reflects entire request/response time. (#692)",
+            "commit:befa57c6f9f9fd0489a5ed738c1280f23a4c6bb7:0-0 Fix response.elapsed (#1313)"
+          ]
+        },
+        "history-wsgi-close": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "commit:0d3fcc74a56b32663ad97888eaea1315e28f78f4:0-0 Close WSGI iterable when WSGIByteStream is closed (#1830)",
+            "pull:1830:0-0 Close WSGI iterable when WSGIByteStream is closed",
+            "pull:1890:0-0 Version 0.20"
+          ]
+        },
+        "history-base-url-slashes": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "commit:9005bd5df6019580c696788b769ba0faeb9053e5:0-0 Properly encoded slashes when using `base_url` (#1407)",
+            "pull:1407:0-0 Properly preserve encoded slashes when using `base_url`",
+            "commit:d293374b6603816420a2bb8e7f4fe5a5f09cbfcc:0-0 Review URL percent escaping sets, from whatwg. (#3371)"
+          ]
+        },
+        "history-form-spaces": {
+          "rank": 1,
+          "file_rank": 1,
+          "top": [
+            "pull:3373:0-0 Review urlescape percent-safe set, and use + behavior for form spaces.",
+            "commit:ba2e51215e4e619540f2a24282b84ed8a738e6fd:0-0 Review urlescape percent-safe set, and use + behavior for form spaces. (#3373)",
+            "issue:3413:0-0 Prevent encoding '+' sign"
+          ]
+        }
+      }
+    }
+  }
+}

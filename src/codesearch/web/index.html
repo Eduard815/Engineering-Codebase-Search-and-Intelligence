@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Codebase Search</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <h1>Codebase Search</h1>
+      <label class="repo">
+        <span>Repository</span>
+        <select id="repo" aria-describedby="repo-commit"></select>
+      </label>
+      <span id="repo-commit" class="muted"></span>
+      <span id="status" class="status" role="status">Checking services…</span>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="What to do">
+      <button role="tab" id="tab-ask" aria-controls="panel-ask" aria-selected="true">Ask</button>
+      <button role="tab" id="tab-search" aria-controls="panel-search" aria-selected="false">Search</button>
+      <button role="tab" id="tab-impact" aria-controls="panel-impact" aria-selected="false">Impact</button>
+      <button role="tab" id="tab-history" aria-controls="panel-history" aria-selected="false">History</button>
+    </nav>
+
+    <main>
+      <section id="panel-ask" role="tabpanel" aria-labelledby="tab-ask">
+        <form id="ask-form" class="query">
+          <label class="visually-hidden" for="ask-input">Question</label>
+          <input id="ask-input" type="text" autocomplete="off" required
+                 placeholder="Ask about the code, what depends on something, or why it changed" />
+          <button type="submit">Ask</button>
+        </form>
+        <p class="hint">
+          Answered by a language model from retrieved sources. Every citation is checked against
+          those sources; one that matches none is removed.
+        </p>
+        <div id="ask-output" class="output" aria-live="polite"></div>
+      </section>
+
+      <section id="panel-search" role="tabpanel" aria-labelledby="tab-search" hidden>
+        <form id="search-form" class="query">
+          <label class="visually-hidden" for="search-input">Search</label>
+          <input id="search-input" type="text" autocomplete="off" required
+                 placeholder="A symbol name or a question" />
+          <label class="visually-hidden" for="search-mode">Mode</label>
+          <select id="search-mode">
+            <option value="hybrid">Hybrid + rerank</option>
+            <option value="symbol">Symbol</option>
+            <option value="keyword">Keyword</option>
+            <option value="semantic">Semantic</option>
+          </select>
+          <button type="submit">Search</button>
+        </form>
+        <div id="search-output" class="output" aria-live="polite"></div>
+      </section>
+
+      <section id="panel-impact" role="tabpanel" aria-labelledby="tab-impact" hidden>
+        <form id="impact-form" class="query">
+          <label class="visually-hidden" for="impact-input">Symbol</label>
+          <input id="impact-input" type="text" autocomplete="off" required
+                 placeholder="A function, method or class name" />
+          <label class="inline">Depth
+            <select id="impact-depth">
+              <option>1</option><option selected>2</option><option>3</option><option>4</option>
+            </select>
+          </label>
+          <label class="inline"><input id="impact-explain" type="checkbox" /> Explain</label>
+          <button type="submit">Analyse</button>
+        </form>
+        <p class="hint">
+          What depends on a symbol, by walking the dependency graph backwards from it. Each
+          dependency says how it was established: <b>exact</b> (same file), <b>import</b>
+          (followed into another file), <b>override</b> (what a subclass may run instead) or
+          <b>name</b> (guessed from a method name).
+        </p>
+        <div id="impact-output" class="output" aria-live="polite"></div>
+      </section>
+
+      <section id="panel-history" role="tabpanel" aria-labelledby="tab-history" hidden>
+        <form id="history-form" class="query">
+          <label class="visually-hidden" for="history-input">History query</label>
+          <input id="history-input" type="text" autocomplete="off" required
+                 placeholder="Search commits, pull requests and issues" />
+          <button type="submit">Search history</button>
+        </form>
+        <form id="log-form" class="query">
+          <label class="visually-hidden" for="log-input">Symbol</label>
+          <input id="log-input" type="text" autocomplete="off" required
+                 placeholder="A symbol, to list the commits that changed it" />
+          <button type="submit">Show its commits</button>
+        </form>
+        <div id="history-output" class="output" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <dialog id="viewer" aria-labelledby="viewer-title">
+      <header>
+        <h2 id="viewer-title"></h2>
+        <button id="viewer-close" type="button" aria-label="Close">Close</button>
+      </header>
+      <div id="viewer-body"></div>
+    </dialog>
+
+    <script type="module" src="/static/app.js"></script>
+  </body>
+</html>

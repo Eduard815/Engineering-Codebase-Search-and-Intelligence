@@ -1,0 +1,45 @@
+README.md:1-3 doc Shop
+README.md:5-8 doc Shop > Authentication
+README.md:10-12 doc Shop > Pricing
+docs/auth.md:1-3 doc Authentication
+docs/auth.md:5-8 doc Authentication > Token format
+docs/auth.md:10-13 doc Authentication > Expiry
+scripts/seed.py:1-14 module seed
+scripts/seed.py:7-10 function seed.main
+shop/__init__.py:1-6 module shop
+shop/api.py:1-27 module shop.api
+shop/api.py:10-14 function shop.api.checkout
+shop/api.py:17-21 function shop.api.make_app
+shop/api.py:24-27 function shop.api.refresh
+shop/auth/middleware.py:1-28 module shop.auth.middleware
+shop/auth/middleware.py:10-28 class shop.auth.middleware.AuthMiddleware
+shop/auth/middleware.py:15-16 method shop.auth.middleware.AuthMiddleware.__init__
+shop/auth/middleware.py:18-24 method shop.auth.middleware.AuthMiddleware.process
+shop/auth/middleware.py:26-28 method shop.auth.middleware.AuthMiddleware._extract_token
+shop/auth/tokens.py:1-40 module shop.auth.tokens
+shop/auth/tokens.py:10-11 class shop.auth.tokens.TokenError
+shop/auth/tokens.py:14-15 class shop.auth.tokens.TokenExpiredError
+shop/auth/tokens.py:18-20 function shop.auth.tokens._sign
+shop/auth/tokens.py:23-27 function shop.auth.tokens.create_access_token
+shop/auth/tokens.py:30-40 function shop.auth.tokens.validate_access_token
+shop/config.py:1-7 module shop.config
+shop/models.py:1-31 module shop.models
+shop/models.py:6-10 class shop.models.User
+shop/models.py:13-17 class shop.models.OrderLine
+shop/models.py:20-31 class shop.models.Order
+shop/models.py:29-31 method shop.models.Order.is_empty
+shop/services/base.py:1-11 module shop.services.base
+shop/services/base.py:4-11 class shop.services.base.BaseService
+shop/services/base.py:7-8 method shop.services.base.BaseService.__init__
+shop/services/base.py:10-11 method shop.services.base.BaseService.audit
+shop/services/payment.py:1-39 module shop.services.payment
+shop/services/payment.py:11-12 class shop.services.payment.PaymentError
+shop/services/payment.py:15-34 class shop.services.payment.PaymentService
+shop/services/payment.py:18-20 method shop.services.payment.PaymentService.__init__
+shop/services/payment.py:22-29 method shop.services.payment.PaymentService.charge
+shop/services/payment.py:31-34 method shop.services.payment.PaymentService.supported_currencies
+shop/services/payment.py:37-39 class shop.services.payment.Gateway
+shop/services/payment.py:38-39 method shop.services.payment.Gateway.submit
+shop/services/pricing.py:1-28 module shop.services.pricing
+shop/services/pricing.py:12-15 function shop.services.pricing.apply_discount
+shop/services/pricing.py:18-28 function shop.services.pricing.calculate_price

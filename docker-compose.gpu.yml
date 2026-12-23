@@ -1,0 +1,39 @@
+# Run the application's own models (embedding and reranking) on an NVIDIA card.
+#
+#   docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile app up -d --build
+#
+# The host needs the card's driver and the NVIDIA container toolkit (Docker
+# Desktop on Windows has it built in). The image is built with the CUDA build of
+# PyTorch and is several gigabytes larger than the CPU one.
+#
+# Each process loads its own copy of the models when it first needs them: the
+# API the embedding and the reranking model, the worker the embedding model,
+# and the `ollama` service the language model.
+
+x-gpu-build: &gpu-build
+  context: .
+  args:
+    TORCH: cu126
+
+x-gpu: &gpu
+  resources:
+    reservations:
+      devices:
+        - driver: nvidia
+          count: all
+          capabilities: [gpu]
+
+services:
+  migrate:
+    image: codesearch:gpu
+    build: *gpu-build
+
+  api:
+    image: codesearch:gpu
+    build: *gpu-build
+    deploy: *gpu
+
+  worker:
+    image: codesearch:gpu
+    build: *gpu-build
+    deploy: *gpu

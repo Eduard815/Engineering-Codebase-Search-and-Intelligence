@@ -1,0 +1,10 @@
+# Everything is left out except what the image is built from.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!alembic.ini
+!src
+!migrations
+**/__pycache__
+**/*.py[oc]
